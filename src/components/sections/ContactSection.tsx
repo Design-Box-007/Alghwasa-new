@@ -13,6 +13,55 @@ interface ContactSectionProps {
   detectorAlt?: string;
 }
 
+const CATEGORY_OPTIONS: Record<string, string[]> = {
+  Gastec: [
+    "Gas Sampling Pump GV-100S / GV-100LS / GV-110S",
+    "H2S Data Logger GHS-8AT-EX",
+    "GASTEC Compressed Breathing Air Measurement Kit CG-1",
+    "Toxic Gas Detection Kit TG-1",
+    "Automatic Air Sampling Pump GSP-501FT",
+    "Permeater PD-1C (Gas Generator)",
+    "Dosimeter Tubes – TWA",
+    "Gas Detector Tube System",
+    "351A Extension Hoses",
+    "Fumigation Probe 380",
+    "Pyrotec Pyrolyzer 860",
+    "Extension Pole 350BP-2",
+    "Twin Tube Holder GV500",
+  ],
+  "Newson Gale": [
+    "Earth-Rite® PLUS Static Ground Monitoring System",
+    "Cen-Stat™ Static Grounding Cable Reels",
+    "Bond-Rite® Self-Testing Grounding Clamps",
+    "Earth-Rite® RTR Road Tanker Grounding",
+    "Drum, Tote & IBC Static Grounding Kits",
+  ],
+  Fraser: [
+    "NEOS 20 Long Range 24V Static Eliminator Bar",
+    "1250 / 1250-S AC Static Eliminators",
+    "Static Elimination Blowers & Air Knives",
+    "Static Generators & Charging Systems",
+    "Static Meters & Field Sensors",
+  ],
+  IEP: [
+    "HRD (High Rate Discharge) Explosion Suppressor",
+    "Spark Detector SD300-EX and SDF300-EX",
+    "Explosion Venting Panels",
+    "Chemical & Mechanical Isolation Valves",
+  ],
+  Hydrorex: [
+    "HPU-700 Portable Hydrostatic Test Rig",
+    "Circular Chart Recorder Papers & Pens",
+    "Air-Driven Hydraulic Power Packs",
+    "High-Pressure Manifolds & Gauges",
+  ],
+  Shimada: [
+    "EX-Proof Conduits",
+    "EX-Proof Junction Boxes",
+    "EX-proof Cable Glands",
+  ],
+};
+
 export function ContactSection({
   id = "contact",
   className = "",
@@ -24,12 +73,14 @@ export function ContactSection({
   const [formData, setFormData] = useState({
     fullName: "",
     companyName: "",
-    phone: "",
     email: "",
-    country: "",
-    enquiryType: "",
-    message: "",
+    phone: "",
+    category: "",
+    subCategory: "",
+    requirement: "",
   });
+
+  const subCategories = formData.category ? CATEGORY_OPTIONS[formData.category] || [] : [];
 
   // Track scroll position across the top banner
   const { scrollYProgress } = useScroll({
@@ -88,10 +139,10 @@ export function ContactSection({
         <RevealAnimation backgroundClass="bg-[#0F2E53]" direction="bottom" outerClass="mb-8 sm:mb-10 mx-auto">
           <div className="text-center flex flex-col items-center justify-center">
             <h2 className="font-normal text-[28px] md:text-[30px] lg:text-[48px] leading-[1.3] text-white mb-2 text-center mx-auto tracking-tight">
-              Get in Touch with Our Gas Detection Specialists
+              Request a Quote
             </h2>
             <p className="font-normal text-xs sm:text-sm md:text-base text-gray-200 leading-relaxed max-w-3xl text-center mx-auto">
-              Have questions, need a quote, or require product guidance across the GCC? Fill in the form below and our technical team will respond promptly.
+              Tell us a little about your requirement.
             </p>
           </div>
         </RevealAnimation>
@@ -107,35 +158,52 @@ export function ContactSection({
                 Thank you!
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 mt-1.5 max-w-sm mx-auto">
-                Your enquiry has been submitted successfully. An Al Ghwasa gas detection specialist will respond promptly.
+                Your quote request has been submitted successfully. Our technical team will respond promptly.
               </p>
               <button
                 type="button"
-                onClick={() => setSubmitted(false)}
+                onClick={() => {
+                  setSubmitted(false);
+                  setFormData({
+                    fullName: "",
+                    companyName: "",
+                    email: "",
+                    phone: "",
+                    category: "",
+                    subCategory: "",
+                    requirement: "",
+                  });
+                }}
                 className="mt-5 rounded-full bg-[#0F2E53] text-white px-5 py-2 text-xs font-semibold hover:bg-[#163f70] transition-colors cursor-pointer"
               >
-                Submit Another Enquiry
+                Submit Another Request
               </button>
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-5">
-              {/* Row 1: Full Name & Company Name */}
+              {/* Row 1: Full name* & Company name* */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
+                  <label className="block text-xs font-semibold text-[#0F2E53] mb-1.5">
+                    Full name<span className="text-red-500">*</span>
+                  </label>
                   <input
                     type="text"
                     required
-                    placeholder="Your Full Name"
+                    placeholder="Full name"
                     value={formData.fullName}
                     onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
                     className="w-full px-4 py-3.5 rounded-lg border border-gray-300 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:border-[#0F2E53] focus:ring-1 focus:ring-[#0F2E53]"
                   />
                 </div>
                 <div>
+                  <label className="block text-xs font-semibold text-[#0F2E53] mb-1.5">
+                    Company name<span className="text-red-500">*</span>
+                  </label>
                   <input
                     type="text"
                     required
-                    placeholder="Company Name"
+                    placeholder="Company name"
                     value={formData.companyName}
                     onChange={(e) => setFormData({ ...formData, companyName: e.target.value })}
                     className="w-full px-4 py-3.5 rounded-lg border border-gray-300 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:border-[#0F2E53] focus:ring-1 focus:ring-[#0F2E53]"
@@ -143,76 +211,112 @@ export function ContactSection({
                 </div>
               </div>
 
-              {/* Row 2: Phone & Email */}
+              {/* Row 2: Business email* & Phone / WhatsApp */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <input
-                    type="tel"
-                    required
-                    placeholder="+971"
-                    value={formData.phone}
-                    onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                    className="w-full px-4 py-3.5 rounded-lg border border-gray-300 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:border-[#0F2E53] focus:ring-1 focus:ring-[#0F2E53]"
-                  />
-                </div>
-                <div>
+                  <label className="block text-xs font-semibold text-[#0F2E53] mb-1.5">
+                    Business email<span className="text-red-500">*</span>
+                  </label>
                   <input
                     type="email"
                     required
-                    placeholder="Enter your email"
+                    placeholder="Business email"
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                     className="w-full px-4 py-3.5 rounded-lg border border-gray-300 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:border-[#0F2E53] focus:ring-1 focus:ring-[#0F2E53]"
                   />
                 </div>
+                <div>
+                  <label className="block text-xs font-semibold text-[#0F2E53] mb-1.5">
+                    Phone / WhatsApp
+                  </label>
+                  <input
+                    type="tel"
+                    placeholder="Phone / WhatsApp"
+                    value={formData.phone}
+                    onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                    className="w-full px-4 py-3.5 rounded-lg border border-gray-300 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:border-[#0F2E53] focus:ring-1 focus:ring-[#0F2E53]"
+                  />
+                </div>
               </div>
 
-              {/* Row 3: Country & Enquiry Type */}
+              {/* Row 3: Category* & Sub category* */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div className="relative">
-                  <select
-                    required
-                    value={formData.country}
-                    onChange={(e) => setFormData({ ...formData, country: e.target.value })}
-                    className="w-full px-4 py-3.5 rounded-lg border border-gray-300 text-sm text-gray-900 focus:outline-none focus:border-[#0F2E53] focus:ring-1 focus:ring-[#0F2E53] bg-white appearance-none cursor-pointer"
-                  >
-                    <option value="" disabled>Country</option>
-                    <option value="United Arab Emirates">United Arab Emirates</option>
-                    <option value="Saudi Arabia">Saudi Arabia</option>
-                    <option value="Qatar">Qatar</option>
-                    <option value="Oman">Oman</option>
-                    <option value="Kuwait">Kuwait</option>
-                    <option value="Bahrain">Bahrain</option>
-                    <option value="South Africa">South Africa</option>
-                    <option value="Other">Other</option>
-                  </select>
-                  <ChevronDown className="w-4 h-4 text-gray-400 pointer-events-none absolute right-4 top-1/2 -translate-y-1/2" />
+                <div>
+                  <label className="block text-xs font-semibold text-[#0F2E53] mb-1.5">
+                    Category<span className="text-red-500">*</span>
+                  </label>
+                  <div className="relative">
+                    <select
+                      required
+                      value={formData.category}
+                      onChange={(e) =>
+                        setFormData({
+                          ...formData,
+                          category: e.target.value,
+                          subCategory: "",
+                        })
+                      }
+                      className={`w-full px-4 py-3.5 rounded-lg border border-gray-300 text-sm focus:outline-none focus:border-[#0F2E53] focus:ring-1 focus:ring-[#0F2E53] bg-white appearance-none cursor-pointer ${
+                        formData.category ? "text-gray-900" : "text-gray-400"
+                      }`}
+                    >
+                      <option value="" disabled>
+                        Select category
+                      </option>
+                      {Object.keys(CATEGORY_OPTIONS).map((cat) => (
+                        <option key={cat} value={cat} className="text-gray-900">
+                          {cat}
+                        </option>
+                      ))}
+                    </select>
+                    <ChevronDown className="w-4 h-4 text-gray-400 pointer-events-none absolute right-4 top-1/2 -translate-y-1/2" />
+                  </div>
                 </div>
 
-                <div className="relative">
-                  <select
-                    required
-                    value={formData.enquiryType}
-                    onChange={(e) => setFormData({ ...formData, enquiryType: e.target.value })}
-                    className="w-full px-4 py-3.5 rounded-lg border border-gray-300 text-sm text-gray-900 focus:outline-none focus:border-[#0F2E53] focus:ring-1 focus:ring-[#0F2E53] bg-white appearance-none cursor-pointer"
-                  >
-                    <option value="" disabled>Enquiry Type</option>
-                    <option value="Products">Products</option>
-                    <option value="Services">Services</option>
-                    <option value="Customized Solutions">Customized Solutions</option>
-                  </select>
-                  <ChevronDown className="w-4 h-4 text-gray-400 pointer-events-none absolute right-4 top-1/2 -translate-y-1/2" />
+                <div>
+                  <label className="block text-xs font-semibold text-[#0F2E53] mb-1.5">
+                    Sub category<span className="text-red-500">*</span>
+                  </label>
+                  <div className="relative">
+                    <select
+                      required
+                      disabled={!formData.category}
+                      value={formData.subCategory}
+                      onChange={(e) => setFormData({ ...formData, subCategory: e.target.value })}
+                      className={`w-full px-4 py-3.5 rounded-lg border border-gray-300 text-sm focus:outline-none focus:border-[#0F2E53] focus:ring-1 focus:ring-[#0F2E53] bg-white appearance-none ${
+                        !formData.category
+                          ? "cursor-not-allowed bg-gray-50 text-gray-400"
+                          : formData.subCategory
+                          ? "cursor-pointer text-gray-900"
+                          : "cursor-pointer text-gray-400"
+                      }`}
+                    >
+                      <option value="" disabled>
+                        {formData.category ? "Select sub category" : "Select category first"}
+                      </option>
+                      {subCategories.map((sub) => (
+                        <option key={sub} value={sub} className="text-gray-900">
+                          {sub}
+                        </option>
+                      ))}
+                    </select>
+                    <ChevronDown className="w-4 h-4 text-gray-400 pointer-events-none absolute right-4 top-1/2 -translate-y-1/2" />
+                  </div>
                 </div>
               </div>
 
-              {/* Row 4: Message */}
+              {/* Row 4: Product details / requirement* */}
               <div>
+                <label className="block text-xs font-semibold text-[#0F2E53] mb-1.5">
+                  Product details / requirement<span className="text-red-500">*</span>
+                </label>
                 <textarea
                   rows={3}
                   required
-                  placeholder="Equiry details (eg: Model, brand, quantity and other requirements)"
-                  value={formData.message}
-                  onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                  placeholder="Product details / requirement"
+                  value={formData.requirement}
+                  onChange={(e) => setFormData({ ...formData, requirement: e.target.value })}
                   className="w-full px-4 py-3.5 rounded-lg border border-gray-300 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:border-[#0F2E53] focus:ring-1 focus:ring-[#0F2E53] resize-none"
                 />
               </div>
@@ -223,7 +327,7 @@ export function ContactSection({
                   type="submit"
                   className="px-8 py-3.5 rounded-md bg-[#0F2E53] text-white font-semibold text-sm shadow-sm hover:bg-[#163f70] transition-colors cursor-pointer"
                 >
-                  Send Enquiry
+                  Request a Quote
                 </button>
               </div>
             </form>
