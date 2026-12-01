@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import { BRANDS } from "@/lib/data/brands";
 import { BLOGS } from "@/lib/data/blogs";
+import { PRODUCTS } from "@/lib/data/products";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.ghwasa.com";
@@ -58,5 +59,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticRoutes, ...brandRoutes, ...blogRoutes];
+  const productRoutes: MetadataRoute.Sitemap = PRODUCTS.map((product) => ({
+    url: `${siteUrl}/products/${product.slug}`,
+    lastModified: "2026-12-01",
+    changeFrequency: "monthly",
+    priority: 0.7,
+  }));
+
+  return [...staticRoutes, ...brandRoutes, ...productRoutes, ...blogRoutes];
 }

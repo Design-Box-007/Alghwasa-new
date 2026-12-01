@@ -238,7 +238,12 @@ export function MobileNavigation() {
                                 <span>Browse All Products</span>
                                 <ChevronRight className="w-3.5 h-3.5 text-[#0F2E53]" />
                               </Link>
-                              {BRANDS.map((b) => {
+                              {[
+                                BRANDS.find((b) => b.slug === "gastec"),
+                                ...BRANDS.filter((b) => b.slug !== "gastec"),
+                              ]
+                                .filter((b): b is (typeof BRANDS)[number] => Boolean(b))
+                                .map((b) => {
                                 const isBrandActive = pathname === `/brands/${b.slug}`;
                                 return (
                                   <Link
