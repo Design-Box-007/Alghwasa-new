@@ -1,3 +1,7 @@
+import { IEP_RANGE_PRODUCTS } from "./iep-products";
+import { NG_RANGE_PRODUCTS } from "./newson-gale-products";
+import { FRASER_RANGE_PRODUCTS } from "./fraser-products";
+
 export interface BrandProduct {
   name: string;
   category: string;
@@ -125,49 +129,8 @@ export const BRANDS: Brand[] = [
     ],
     rangeTitle: "Inside the Newson Gale Range",
     rangeSubtitle:
-      "Explore ATEX & IECEx certified static grounding systems, self-testing clamps, and retractable cable reels.",
-    rangeProducts: [
-      {
-        slug: "earth-rite-plus",
-        name: "Earth-Rite® PLUS Static Ground Monitor",
-        subLabel: "Ground Monitoring System",
-        description:
-          "Continuous ground loop monitoring with interlock capabilities for tankers and process vessels.",
-        footerTag: "ATEX Zone 0/20",
-        imageUrl:
-          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_02_37_14_PM_eoqjcf_CPs9Dx3-M.png",
-      },
-      {
-        slug: "cen-stat-static-grounding-reels",
-        name: "Cen-Stat™ Static Grounding Cable Reels",
-        subLabel: "Retractable Grounding Reels",
-        description:
-          "Self-retracting spring-driven drum reels with Hytrel® coated spiral cable up to 30m.",
-        footerTag: "Ex-Stock Dubai",
-        imageUrl:
-          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_02_37_14_PM_eoqjcf_CPs9Dx3-M.png",
-      },
-      {
-        slug: "bond-rite-clamps",
-        name: "Bond-Rite® Self-Testing Clamps",
-        subLabel: "Portable Grounding Clamps",
-        description:
-          "Battery-powered stainless steel grounding clamp with flashing green LED ground confirmation.",
-        footerTag: "Intrinsically Safe",
-        imageUrl:
-          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_02_37_14_PM_eoqjcf_CPs9Dx3-M.png",
-      },
-      {
-        slug: "earth-rite-rtr",
-        name: "Earth-Rite® RTR Road Tanker System",
-        subLabel: "Tri-Mode Tanker Grounding",
-        description:
-          "Verifies tanker capacitance and static ground path simultaneously at loading gantries.",
-        footerTag: "IECEx Certified",
-        imageUrl:
-          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_02_37_14_PM_eoqjcf_CPs9Dx3-M.png",
-      },
-    ],
+      "Explore all 18 Newson Gale static grounding monitors, self-testing clamps, cable reels, and personnel earthing systems.",
+    rangeProducts: NG_RANGE_PRODUCTS,
     featuredProduct: {
       name: "Earth-Rite® PLUS Static Ground Monitoring System",
       category: "Grounding Systems",
@@ -319,49 +282,8 @@ export const BRANDS: Brand[] = [
     ],
     rangeTitle: "Inside the Fraser Range",
     rangeSubtitle:
-      "Explore intelligent 24V DC static eliminator bars, AC ionisers, blowers, and static meters.",
-    rangeProducts: [
-      {
-        slug: "neos-20-static-eliminator-bar",
-        name: "NEOS 20 Long Range 24V Static Bar",
-        subLabel: "24V DC Ionising Bar",
-        description:
-          "Intelligent industrial ionising bar with built-in electronics effective up to 1500mm.",
-        footerTag: "24V Integrated",
-        imageUrl:
-          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_02_08_21_PM_tmdx20_xr7rIclgG.png",
-      },
-      {
-        slug: "1250-ac-static-eliminators",
-        name: "1250 / 1250-S AC Static Eliminators",
-        subLabel: "AC Static Eliminator",
-        description:
-          "Shockless titanium-emitter static bar in custom lengths for close-range web control.",
-        footerTag: "IP66 Sealed",
-        imageUrl:
-          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_02_08_21_PM_tmdx20_xr7rIclgG.png",
-      },
-      {
-        slug: "ionising-blowers-air-knives",
-        name: "Ionising Blowers & Air Knives",
-        subLabel: "Air-Assisted Neutralisation",
-        description:
-          "High-velocity ionised air streams for 3D moulded parts, conveyors, and sheet separation.",
-        footerTag: "Cleanroom Ready",
-        imageUrl:
-          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_02_08_21_PM_tmdx20_xr7rIclgG.png",
-      },
-      {
-        slug: "static-meters-field-sensors",
-        name: "Static Meters & Field Sensors",
-        subLabel: "Measurement & Auditing",
-        description:
-          "Non-contact handheld meters for measuring surface static voltage and troubleshooting lines.",
-        footerTag: "Precision Sensor",
-        imageUrl:
-          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_02_08_21_PM_tmdx20_xr7rIclgG.png",
-      },
-    ],
+      "Explore all 63 Fraser Anti-Static Techniques eliminators, ionised air knives, blowers, generators, and static meters.",
+    rangeProducts: FRASER_RANGE_PRODUCTS,
     featuredProduct: {
       name: "NEOS 20 Long Range 24V Static Eliminator Bar",
       category: "Static Elimination",
@@ -452,49 +374,8 @@ export const BRANDS: Brand[] = [
     ],
     rangeTitle: "Inside the IEP Technologies Range",
     rangeSubtitle:
-      "Explore active explosion suppressors, optical spark detectors, venting panels, and isolation valves.",
-    rangeProducts: [
-      {
-        slug: "hrd-explosion-suppressor",
-        name: "HRD High Rate Discharge Suppressor",
-        subLabel: "Active Suppression",
-        description:
-          "Ultra-fast unit discharging extinguishing powder within milliseconds of deflagration detection.",
-        footerTag: "NFPA / ATEX",
-        imageUrl:
-          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_11_14_58_AM_wgyktx_X5II5f9U0.png",
-      },
-      {
-        slug: "spark-detector-sd300-ex",
-        name: "Spark Detector SD300-EX & SDF300-EX",
-        subLabel: "Atexon® Spark Detection",
-        description:
-          "180° panoramic VIS/NIR/IR sensor detecting hot embers through dense material flows.",
-        footerTag: "Zone 20 Rated",
-        imageUrl:
-          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_11_14_58_AM_wgyktx_X5II5f9U0.png",
-      },
-      {
-        slug: "explosion-venting-panels",
-        name: "Explosion Venting Panels",
-        subLabel: "Passive Pressure Relief",
-        description:
-          "Precision-engineered rupture panels for safe outdoor and indoor flameless venting.",
-        footerTag: "EN 14797",
-        imageUrl:
-          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_11_14_58_AM_wgyktx_X5II5f9U0.png",
-      },
-      {
-        slug: "chemical-mechanical-isolation",
-        name: "Chemical & Mechanical Isolation",
-        subLabel: "Propagation Barriers",
-        description:
-          "Fast-acting flap valves and chemical barriers blocking flame travel through ductwork.",
-        footerTag: "EN 16447",
-        imageUrl:
-          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_11_14_58_AM_wgyktx_X5II5f9U0.png",
-      },
-    ],
+      "Explore all 19 IEP Technologies explosion suppression, venting, isolation, spark detection, and control systems.",
+    rangeProducts: IEP_RANGE_PRODUCTS,
     featuredProduct: {
       name: "HRD (High Rate Discharge) Explosion Suppressor",
       category: "Explosion Suppression",
@@ -585,47 +466,57 @@ export const BRANDS: Brand[] = [
     ],
     rangeTitle: "Inside the Hydrorex Range",
     rangeSubtitle:
-      "Explore hydrostatic test rigs, air-driven power packs, calibrated charts, and recorder pens.",
+      "Explore Hydrorex circular charts & pens, digital & mechanical chart recorders, and electric hydrostatic test pumps.",
     rangeProducts: [
       {
-        slug: "hpu-700-hydrostatic-test-rig",
-        name: "HPU-700 Portable Hydrostatic Test Rig",
-        subLabel: "Hydrostatic Test Unit",
+        slug: "charts-pens",
+        name: "Charts & Pens",
+        subLabel: "Hydrorex",
         description:
-          "Self-contained air-driven liquid pressure testing unit generating up to 10,000 PSI.",
-        footerTag: "Air-Driven Pump",
+          "12\" circular chart recorder papers up to 30,000 PSI (1h & 24h rotations, 100/box).",
+        footerTag: "Up to 30,000 PSI",
         imageUrl:
           "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_19_2026_02_25_34_PM_vxf4pk_4JNK3Tx0f.png",
       },
       {
-        slug: "circular-chart-recorder-papers-pens",
-        name: "Circular Chart Recorder Papers & Pens",
-        subLabel: "Pressure Recording Media",
+        slug: "digital-pressure-temperature-chart-recorder-esi-series",
+        name: "Digital Pressure & Temperature Chart Recorder ESI Series",
+        subLabel: "Hydrorex",
         description:
-          "Calibrated 8\" and 12\" circular charts & fiber pens for Barton, Palmer & Hydrorex drives.",
-        footerTag: "Boxed in 100s",
+          "12\" Windows touchscreen panel PC chart recorder up to 60,000 PSI in a weatherproof case.",
+        footerTag: "Up to 60,000 PSI",
         imageUrl:
-          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_19_2026_02_25_34_PM_vxf4pk_4JNK3Tx0f.png",
+          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/image_1_ocerb6_3GAgSgCHs.png",
       },
       {
-        slug: "air-driven-hydraulic-power-packs",
-        name: "Air-Driven Hydraulic Power Packs",
-        subLabel: "High-Pressure Power Units",
+        slug: "pressure-chart-recorder",
+        name: "Pressure Chart Recorder",
+        subLabel: "Hydrorex, Oil & Gas Measurement",
         description:
-          "Compact pneumatic-to-hydraulic boosters for safe operation in hazardous oilfield zones.",
-        footerTag: "Up to 30K PSI",
+          "MCR Series 12\" mechanical circular chart recorder with 1, 2, or 3 pen options.",
+        footerTag: "Up to 30,000 PSI",
         imageUrl:
-          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_19_2026_02_25_34_PM_vxf4pk_4JNK3Tx0f.png",
+          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/image_1_ubjwrk_ISL5WaziS.png",
       },
       {
-        slug: "high-pressure-manifolds-gauges",
-        name: "High-Pressure Manifolds & Gauges",
-        subLabel: "Test Instrumentation",
+        slug: "re-chargeable-digital-pressure-chart-recorder-esi-series",
+        name: "Re-Chargeable Digital Pressure Chart Recorder | ESI Series",
+        subLabel: "Hydrorex",
         description:
-          "Stainless steel needle valves, bleed manifolds, and glycerine-filled test gauges.",
-        footerTag: "Calibrated",
+          "Rechargeable digital pressure & temperature recorder up to 70,000 PSI with ±0.15% accuracy.",
+        footerTag: "Up to 70,000 PSI",
         imageUrl:
-          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_19_2026_02_25_34_PM_vxf4pk_4JNK3Tx0f.png",
+          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/image_1_da9zfo_fdyshfwFI.png",
+      },
+      {
+        slug: "electric-hydrostatic-test-pump",
+        name: "Electric Hydrostatic Test Pump",
+        subLabel: "Hydrorex",
+        description:
+          "M12 Series triplex plunger electric hydrostatic test pump with stainless flow up to 20,000 PSI.",
+        footerTag: "Up to 20,000 PSI",
+        imageUrl:
+          "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/image_1_n7rjtp_rtJ7rH423.png",
       },
     ],
     featuredProduct: {

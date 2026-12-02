@@ -28,32 +28,32 @@ const PRODUCT_CATEGORIES: ProductCategory[] = [
     name: "Newson Gale",
     href: "/brands/newson-gale",
     products: [
-      { name: "Earth-Rite® PLUS Ground Monitoring", href: "/products/earth-rite-plus" },
-      { name: "Cen-Stat™ Static Grounding Reels", href: "/products/cen-stat-static-grounding-reels" },
+      { name: "Bond-Rite® CLAMP", href: "/products/bond-rite-clamp" },
+      { name: "Cen-Stat™ Cable Reels", href: "/products/cen-stat-cable-reels" },
     ],
   },
   {
     name: "Fraser",
     href: "/brands/fraser-anti-static-techniques",
     products: [
-      { name: "NEOS 20 24V Static Eliminator Bar", href: "/products/neos-20-static-eliminator-bar" },
-      { name: "1250 / 1250-S AC Static Eliminators", href: "/products/1250-ac-static-eliminators" },
+      { name: "NEOS 20 Intelligent Static Eliminator", href: "/products/neos-20-intelligent-static-eliminator" },
+      { name: "1250 / 1250-S Static Eliminators", href: "/products/1250-1250-s-static-eliminators" },
     ],
   },
   {
     name: "IEP",
     href: "/brands/iep-technologies",
     products: [
-      { name: "HRD Explosion Suppressor", href: "/products/hrd-explosion-suppressor" },
-      { name: "Spark Detector SD300-EX", href: "/products/spark-detector-sd300-ex" },
+      { name: "PHRD Suppressor", href: "/products/phrd-suppressor" },
+      { name: "Spark Detector- SD300-EX and SDF300-EX", href: "/products/spark-detector-sd300-ex-and-sdf300-ex" },
     ],
   },
   {
     name: "Hydrorex",
     href: "/brands/hydrorex",
     products: [
-      { name: "HPU-700 Hydrostatic Test Rig", href: "/products/hpu-700-hydrostatic-test-rig" },
-      { name: "Circular Chart Recorder Papers & Pens", href: "/products/circular-chart-recorder-papers-pens" },
+      { name: "Charts & Pens", href: "/products/charts-pens" },
+      { name: "Digital Pressure & Temp Chart Recorder", href: "/products/digital-pressure-temperature-chart-recorder-esi-series" },
     ],
   },
   {
