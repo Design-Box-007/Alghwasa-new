@@ -198,120 +198,120 @@ export const FRASER_PRODUCTS: ProductItem[] = [
   {
     "slug": "5000-5100-ionised-air-knives",
     "name": "5000 / 5100 Ionised Air Knives",
-    "model": "Non-turbulent laminar airflow",
+    "model": "5000 / 5100 Series",
     "brand": "Fraser Anti-Static Techniques",
     "brandSlug": "fraser-anti-static-techniques",
-    "categoryLabel": "Anti-Static & Surface Cleaning",
-    "heroBannerTitle": "Fraser Anti-Static Techniques — 5000 / 5100 Ionised Air Knives",
+    "categoryLabel": "Anti-Static & Surface Cleaning · Ionised Air Knives",
+    "heroBannerTitle": "Fraser 5000 / 5100 High-Speed Laminar Ionised Air Knives",
     "images": [
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/image1_vsf9j0_uOhMjLkZ-.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/image1_vsf9j0_uOhMjLkZ-.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/image1_vsf9j0_uOhMjLkZ-.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/image1_vsf9j0_uOhMjLkZ-.png"
     ],
-    "overviewTitle": "5000.\nBuilt for Control.",
-    "overviewDescription": "The 5000 and 5100 Ionised Air Knives generate high-speed laminar ionised airflow for simultaneous static neutralisation and surface cleaning. They are designed for industrial applications requiring efficient removal of dust, particles, and electrostatic charges from moving or stationary materials.",
+    "overviewTitle": "Laminar Airflow.\nSimultaneous Cleaning.",
+    "overviewDescription": "The 5000 and 5100 Ionised Air Knives generate high-speed laminar ionised airflow for simultaneous static neutralisation and surface cleaning. The system uses a 1250-S Static Eliminator bar combined with a compressed air knife to produce a controlled, non-turbulent ionised air stream that improves cleaning performance and reduces static-related contamination.",
     "statCircles": [
       {
-        "value": "Aluminium a…",
-        "label": "Construction"
-      },
-      {
-        "value": "5000: 150–9…",
-        "label": "Available Leng…"
+        "value": "20 : 1",
+        "label": "Amplification"
       },
       {
         "value": "Up to 6 kV",
-        "label": "Ionising Volta…"
+        "label": "Ionising Voltage"
       },
       {
-        "value": "Non-turbule…",
-        "label": "Air Flow Type"
+        "value": "100–150 mm",
+        "label": "Optimal Dist"
+      },
+      {
+        "value": "65 dB(A)",
+        "label": "At 1 m"
       }
     ],
     "highlights": [
       {
-        "title": "Construction",
-        "description": "Aluminium air knife with 1250-S Static Eliminator bar"
+        "title": "Laminar Ionised Airflow",
+        "description": "High-speed non-turbulent airflow for simultaneous static neutralisation and cleaning"
       },
       {
-        "title": "Available Lengths",
+        "title": "20:1 Air Amplification",
+        "description": "Air amplification up to 20:1 for energy-efficient compressed air usage"
+      },
+      {
+        "title": "1250-S Static Bar",
+        "description": "Aluminium air knife combined with 1250-S Static Eliminator bar"
+      },
+      {
+        "title": "Standard & Custom Lengths",
         "description": "5000: 150–900 mm; 5100: 80–1300 mm (custom up to 2500 mm)"
       },
       {
-        "title": "Ionising Voltage",
-        "description": "Up to 6 kV"
+        "title": "Shockless Safety",
+        "description": "Max 5 mA from power unit; <50 µA emitter current limit; CE certified"
       },
       {
-        "title": "Air Flow Type",
-        "description": "Non-turbulent laminar airflow"
-      },
-      {
-        "title": "Optimal Operating Distance",
-        "description": "100 – 150 mm"
-      },
-      {
-        "title": "Cable Type",
-        "description": "Hi-Flex 30 kV screened cable"
+        "title": "ATEX & 24V DC Options",
+        "description": "Compatible with AC, 24V DC, and ATEX-certified hazardous area configurations"
       }
     ],
-    "diagramTitle": "Engineered Precision.\nStatic-Free Lines.",
+    "diagramTitle": "Engineered Precision.\nStatic-Free Cleaning.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Construction",
-        "description": "Aluminium air knife with 1250-S Static Eliminator bar"
+        "title": "1250-S + Air Knife",
+        "description": "Aluminium air knife integrated with Fraser 1250-S Static Eliminator bar."
       },
       {
         "num": "02",
-        "title": "Available Lengths",
-        "description": "5000: 150–900 mm; 5100: 80–1300 mm (custom up to 2500 mm)"
+        "title": "20:1 Amplification",
+        "description": "Non-turbulent laminar airflow with optimal distance of 100 – 150 mm."
       },
       {
         "num": "03",
-        "title": "Ionising Voltage",
-        "description": "Up to 6 kV"
+        "title": "Hi-Flex 30 kV Cable",
+        "description": "2 m standard screened cable with 70 mm bend radius to 5.5/6 kV power unit."
       },
       {
         "num": "04",
-        "title": "Air Flow Type",
-        "description": "Non-turbulent laminar airflow"
+        "title": "Compressed Air Entry",
+        "description": "¼\" BSP female connection with push-fit for 8 mm OD tubing (clean dry air)."
       },
       {
         "num": "05",
-        "title": "Optimal Operating Distance",
-        "description": "100 – 150 mm"
+        "title": "Quiet 65 dB(A) Output",
+        "description": "Low 65 dB(A) noise level at 1 m; max 60 °C and 70% RH non-condensing."
       },
       {
         "num": "06",
-        "title": "Cable Type",
-        "description": "Hi-Flex 30 kV screened cable"
+        "title": "ATEX & 24V Options",
+        "description": "Optional ATEX version for hazardous areas and 24 V DC bar configurations."
       }
     ],
     "benefitCards": [
       {
-        "title": "Web & Film Lines",
-        "description": "Eliminates static clinging, tearing, and winding defects on production lines."
+        "title": "Sheet Separation Systems",
+        "description": "Separates stacked sheets cleanly using laminar ionised air."
       },
       {
-        "title": "Printing & Converting",
-        "description": "Prevents ink misting, misregistration, and solvent spark hazards."
+        "title": "Dust & Particle Removal",
+        "description": "Removes static-bound dust and particulates from moving or stationary surfaces."
       },
       {
-        "title": "Plastics & Packaging",
-        "description": "Keeps sheets, bags, and moulded parts moving smoothly without jams."
+        "title": "Automotive Mouldings",
+        "description": "Pre-paint and assembly cleaning for automotive mouldings and components."
       },
       {
-        "title": "Cleanroom & Pharma",
-        "description": "Maintains dust-free surfaces and compliant pharmaceutical packaging."
+        "title": "Medical Device Cleaning",
+        "description": "Precision static neutralisation and contamination control for medical parts."
       },
       {
-        "title": "Shockless Safety",
-        "description": "Engineered for safe continuous operation around operators and PLCs."
+        "title": "Packaging & Converting",
+        "description": "High-speed static and debris control on packaging and converting lines."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Supplied by Al Ghwasa with selection guidance across UAE & GCC."
+        "title": "Surface Preparation",
+        "description": "General industrial surface preparation prior to printing, coating, or bonding."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
@@ -319,18 +319,18 @@ export const FRASER_PRODUCTS: ProductItem[] = [
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "Aluminium air knife …",
-        "description": "Construction: Aluminium air knife with 1250-S Static Eliminator bar"
+        "value": "20 : 1",
+        "description": "Air amplification ratio delivering energy-efficient laminar ionised airflow"
       },
       {
         "badge": "Did you know?",
-        "value": "5000: 150–900 mm; 51…",
-        "description": "Available Lengths: 5000: 150–900 mm; 5100: 80–1300 mm (custom up to 2500 mm)"
+        "value": "80–2500 mm",
+        "description": "Available lengths across 5000 (150–900 mm) and 5100 (up to 2500 mm custom)"
       },
       {
         "badge": "Did you know?",
-        "value": "Up to 6 kV",
-        "description": "Ionising Voltage: Up to 6 kV"
+        "value": "65 dB(A)",
+        "description": "Quiet operation at 1 m with <50 µA shockless emitter current limit"
       }
     ],
     "specsTableTitle": "The Specifications",
@@ -350,7 +350,7 @@ export const FRASER_PRODUCTS: ProductItem[] = [
       },
       {
         "parameter": "Air Flow Type",
-        "value": "Non-turbulent laminar airflow"
+        "value": "Non-turbulent laminar airflow (Air amplification up to 20:1)"
       },
       {
         "parameter": "Optimal Operating Distance",
@@ -358,23 +358,11 @@ export const FRASER_PRODUCTS: ProductItem[] = [
       },
       {
         "parameter": "Cable Type",
-        "value": "Hi-Flex 30 kV screened cable"
-      },
-      {
-        "parameter": "Standard Cable Length",
-        "value": "2 m"
-      },
-      {
-        "parameter": "Bend Radius",
-        "value": "70 mm"
+        "value": "Hi-Flex 30 kV screened cable (Standard 2 m, 70 mm bend radius)"
       },
       {
         "parameter": "Air Connection",
-        "value": "¼” BSP female with push-fit for 8 mm OD tubing"
-      },
-      {
-        "parameter": "Air Supply",
-        "value": "Clean, dry compressed air required"
+        "value": "¼” BSP female with push-fit for 8 mm OD tubing (Clean, dry compressed air)"
       },
       {
         "parameter": "Noise Level",
@@ -389,22 +377,26 @@ export const FRASER_PRODUCTS: ProductItem[] = [
         "value": "Fraser 5.5 kV and 6 kV power units"
       },
       {
-        "parameter": "Operating Temperature",
-        "value": "Max 60 °C"
+        "parameter": "Operating Temperature / Humidity",
+        "value": "Max 60 °C; 70% RH non-condensing max"
       },
       {
-        "parameter": "Humidity",
-        "value": "70% RH non-condensing max"
+        "parameter": "Certification",
+        "value": "CE"
+      },
+      {
+        "parameter": "Options",
+        "value": "ATEX-certified version for hazardous areas; 24 V DC configurations; Custom lengths (5100 series)"
       }
     ],
     "faqs": [
       {
-        "question": "What is the Fraser 5000 / 5100 Ionised Air Knives used for?",
-        "answer": "The 5000 and 5100 Ionised Air Knives generate high-speed laminar ionised airflow for simultaneous static neutralisation and surface cleaning. They are designed for industrial applications requiring efficient removal of dust, particles, and electrostatic charges from moving or stationary materials."
+        "question": "What is the difference between the 5000 and 5100 series?",
+        "answer": "The 5000 series covers lengths from 150–900 mm, while the 5100 series covers 80–1300 mm with custom lengths up to 2500 mm."
       },
       {
-        "question": "Does Al Ghwasa supply genuine Fraser Anti-Static equipment in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised distributor of Fraser Anti-Static Techniques across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "Are ATEX and 24 V DC versions available?",
+        "answer": "Yes, both ATEX-certified hazardous area versions and 24 V DC static eliminator configurations are available."
       }
     ]
   },
@@ -839,144 +831,156 @@ export const FRASER_PRODUCTS: ProductItem[] = [
   {
     "slug": "fraser-ioniser-cleaning-kit",
     "name": "Fraser Ioniser Cleaning Kit",
-    "model": "Non-conductive solvent-based cleaning formula",
+    "model": "81220",
     "brand": "Fraser Anti-Static Techniques",
     "brandSlug": "fraser-anti-static-techniques",
-    "categoryLabel": "Anti-Static & Surface Cleaning",
-    "heroBannerTitle": "Fraser Anti-Static Techniques — Fraser Ioniser Cleaning Kit",
+    "categoryLabel": "Anti-Static & Surface Cleaning · Maintenance",
+    "heroBannerTitle": "Fraser Ioniser Cleaning Kit (Part No. 81220)",
     "images": [
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/Fraser_Ioniser_Cleaning_Kit_2_aim9ne_YVxUCqCtF.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/Fraser_Ioniser_Cleaning_Kit_2_aim9ne_YVxUCqCtF.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/Fraser_Ioniser_Cleaning_Kit_2_aim9ne_YVxUCqCtF.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/Fraser_Ioniser_Cleaning_Kit_2_aim9ne_YVxUCqCtF.png"
     ],
-    "overviewTitle": "Fraser Ioniser Cleaning .\nBuilt for Control.",
-    "overviewDescription": "The Fraser Ioniser Cleaning Kit is designed for maintenance and cleaning of static control equipment to ensure consistent ionisation performance and extended equipment life. The kit includes a specially developed cleaning fluid and a heavy-duty cleaning brush suitable for Fraser static eliminators, including ionising bars, blowers, air guns, nozzles, and air knives. Regular cleaning helps remove conductive contamination caused by airborne dust, coating materials, inks, and process residues that can reduce ionisation efficiency.",
+    "overviewTitle": "Preventive Care.\nPeak Ionisation.",
+    "overviewDescription": "The Fraser Ioniser Cleaning Kit (81220) is designed for maintenance and cleaning of static control equipment to ensure consistent ionisation performance and extended equipment life. It includes a specially developed non-conductive solvent-based cleaning fluid and a heavy-duty brush for Fraser ionising bars, blowers, air guns, nozzles, and air knives.",
     "statCircles": [
       {
-        "value": "Cleaning an…",
-        "label": "Application"
+        "value": "81220",
+        "label": "Part Number"
       },
       {
-        "value": "Ionising ba…",
-        "label": "Compatible Equ…"
+        "value": "Zero Residue",
+        "label": "Evaporation"
       },
       {
-        "value": "100 × 50 × …",
-        "label": "Brush Dimensio…"
+        "value": "Water-Free",
+        "label": "Solvent Fluid"
       },
       {
-        "value": "Nylon filam…",
-        "label": "Brush Material"
+        "value": "0.4 mm",
+        "label": "Nylon Brush"
       }
     ],
     "highlights": [
       {
-        "title": "Application",
-        "description": "Cleaning and maintenance of static control equipment"
+        "title": "Consistent Ionisation",
+        "description": "Removes conductive contamination from dust, coatings, inks, and residues"
       },
       {
-        "title": "Compatible Equipment",
-        "description": "Ionising bars, blowers, air guns, nozzles, air knives"
+        "title": "All Fraser Ionisers",
+        "description": "Compatible with ionising bars, blowers, air guns, nozzles, and air knives"
       },
       {
-        "title": "Brush Dimensions",
-        "description": "100 × 50 × 48 mm (W × H × D)"
+        "title": "Heavy-Duty Nylon Brush",
+        "description": "100 × 50 × 48 mm brush with 20 mm nylon filaments protects hands from sharp emitters"
       },
       {
-        "title": "Brush Material",
-        "description": "Nylon filaments"
+        "title": "Non-Conductive Solvent",
+        "description": "Water-free, non-conductive solvent-based cleaning formulation"
       },
       {
-        "title": "Filament Diameter",
-        "description": "0.4 mm"
+        "title": "Zero Residue",
+        "description": "Cleaning fluid evaporates completely without leaving any residue"
       },
       {
-        "title": "Filament Length",
-        "description": "20 mm"
+        "title": "Use Undiluted",
+        "description": "Ready-to-use formulation for regular preventive maintenance"
       }
     ],
-    "diagramTitle": "Engineered Precision.\nStatic-Free Lines.",
+    "diagramTitle": "Safe Maintenance.\nExtended Equipment Life.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Application",
-        "description": "Cleaning and maintenance of static control equipment"
+        "title": "Equipment & Part No",
+        "description": "Fraser Ioniser Cleaning Kit — Type / Model / Part no: 81220."
       },
       {
         "num": "02",
         "title": "Compatible Equipment",
-        "description": "Ionising bars, blowers, air guns, nozzles, air knives"
+        "description": "Ionising bars, blowers, air guns, nozzles, and air knives."
       },
       {
         "num": "03",
-        "title": "Brush Dimensions",
-        "description": "100 × 50 × 48 mm (W × H × D)"
+        "title": "Heavy-Duty Brush",
+        "description": "100 × 50 × 48 mm (W × H × D) brush protects operators from sharp emitters."
       },
       {
         "num": "04",
-        "title": "Brush Material",
-        "description": "Nylon filaments"
+        "title": "Nylon Filaments",
+        "description": "0.4 mm diameter, 20 mm length nylon filaments dislodge stubborn buildup."
       },
       {
         "num": "05",
-        "title": "Filament Diameter",
-        "description": "0.4 mm"
+        "title": "Water-Free Fluid",
+        "description": "Non-conductive solvent-based formulation used undiluted."
       },
       {
         "num": "06",
-        "title": "Filament Length",
-        "description": "20 mm"
+        "title": "Zero Evaporation Residue",
+        "description": "Evaporates cleanly with zero residue to maintain peak ion output."
       }
     ],
     "benefitCards": [
       {
-        "title": "Web & Film Lines",
-        "description": "Eliminates static clinging, tearing, and winding defects on production lines."
+        "title": "Ionising Bars",
+        "description": "Keeps AC and 24V DC emitter pins clean for maximum static decay."
       },
       {
-        "title": "Printing & Converting",
-        "description": "Prevents ink misting, misregistration, and solvent spark hazards."
+        "title": "Blowers & Air Knives",
+        "description": "Removes airborne dust and coating mist from emitter assemblies."
       },
       {
-        "title": "Plastics & Packaging",
-        "description": "Keeps sheets, bags, and moulded parts moving smoothly without jams."
+        "title": "Air Guns & Nozzles",
+        "description": "Maintains clean ionisation heads on handheld and inline nozzles."
       },
       {
-        "title": "Cleanroom & Pharma",
-        "description": "Maintains dust-free surfaces and compliant pharmaceutical packaging."
+        "title": "Operator Hand Safety",
+        "description": "Heavy-duty brush handle keeps fingers safely away from sharp emitter pins."
       },
       {
-        "title": "Shockless Safety",
-        "description": "Engineered for safe continuous operation around operators and PLCs."
+        "title": "Ink & Coating Removal",
+        "description": "Dissolves conductive process residues on printing and converting lines."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Supplied by Al Ghwasa with selection guidance across UAE & GCC."
+        "title": "Zero Drying Delays",
+        "description": "Water-free solvent evaporates rapidly without leaving conductive films."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for Fraser Fraser Ioniser Cleaning Kit.",
+    "specsCalloutSubtitle": "Official specifications for the Fraser Ioniser Cleaning Kit (81220).",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "Cleaning and mainten…",
-        "description": "Application: Cleaning and maintenance of static control equipment"
+        "value": "Part 81220",
+        "description": "Includes heavy-duty nylon cleaning brush and Fraser Anti-Static cleaning fluid"
       },
       {
         "badge": "Did you know?",
-        "value": "Ionising bars",
-        "description": "Compatible Equipment: Ionising bars, blowers, air guns, nozzles, air knives"
+        "value": "Zero Residue",
+        "description": "Water-free, non-conductive solvent formulation used undiluted"
       },
       {
         "badge": "Did you know?",
-        "value": "100 × 50 × 48 mm (W …",
-        "description": "Brush Dimensions: 100 × 50 × 48 mm (W × H × D)"
+        "value": "100×50×48 mm",
+        "description": "Heavy-duty brush with 0.4 mm / 20 mm nylon filaments protecting operators"
       }
     ],
     "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for Fraser Fraser Ioniser Cleaning Kit.",
+    "specsTableSubtitle": "Complete technical specifications for Fraser Ioniser Cleaning Kit (81220).",
     "specifications": [
+      {
+        "parameter": "Equipment",
+        "value": "Fraser Ioniser Cleaning Kit"
+      },
+      {
+        "parameter": "Manufacturer",
+        "value": "Fraser Anti-Static Techniques"
+      },
+      {
+        "parameter": "Type / Model / Part no",
+        "value": "81220"
+      },
       {
         "parameter": "Application",
         "value": "Cleaning and maintenance of static control equipment"
@@ -991,15 +995,7 @@ export const FRASER_PRODUCTS: ProductItem[] = [
       },
       {
         "parameter": "Brush Material",
-        "value": "Nylon filaments"
-      },
-      {
-        "parameter": "Filament Diameter",
-        "value": "0.4 mm"
-      },
-      {
-        "parameter": "Filament Length",
-        "value": "20 mm"
+        "value": "Nylon filaments (0.4 mm diameter, 20 mm length)"
       },
       {
         "parameter": "Cleaning Fluid Type",
@@ -1016,16 +1012,20 @@ export const FRASER_PRODUCTS: ProductItem[] = [
       {
         "parameter": "Usage",
         "value": "Use undiluted"
+      },
+      {
+        "parameter": "Included Components",
+        "value": "Heavy-duty cleaning brush; Fraser Anti-Static cleaning fluid"
       }
     ],
     "faqs": [
       {
-        "question": "What is the Fraser Fraser Ioniser Cleaning Kit used for?",
-        "answer": "The Fraser Ioniser Cleaning Kit is designed for maintenance and cleaning of static control equipment to ensure consistent ionisation performance and extended equipment life. The kit includes a specially developed cleaning fluid and a heavy-duty cleaning brush suitable for Fraser static eliminators, including ionising bars, blowers, air guns, nozzles, and air knives. Regular cleaning helps remove conductive contamination caused by airborne dust, coating materials, inks, and process residues that can reduce ionisation efficiency."
+        "question": "What is included in the Fraser Ioniser Cleaning Kit (81220)?",
+        "answer": "It includes a heavy-duty nylon cleaning brush (100 × 50 × 48 mm) and Fraser Anti-Static non-conductive, water-free cleaning fluid."
       },
       {
-        "question": "Does Al Ghwasa supply genuine Fraser Anti-Static equipment in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised distributor of Fraser Anti-Static Techniques across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "Does the cleaning fluid need to be diluted?",
+        "answer": "No, it should be used undiluted and evaporates completely without leaving any residue."
       }
     ]
   },
@@ -1442,179 +1442,179 @@ export const FRASER_PRODUCTS: ProductItem[] = [
   {
     "slug": "2050-series-ionised-air-blowers",
     "name": "2050 Series Ionised Air Blowers",
-    "model": "Length",
+    "model": "2050 / 2052 / 2053 / 2054",
     "brand": "Fraser Anti-Static Techniques",
     "brandSlug": "fraser-anti-static-techniques",
-    "categoryLabel": "Anti-Static & Surface Cleaning",
-    "heroBannerTitle": "Fraser Anti-Static Techniques — 2050 Series Ionised Air Blowers",
+    "categoryLabel": "Anti-Static & Surface Cleaning · Ionised Air Blowers",
+    "heroBannerTitle": "Fraser 2050 Series Balanced Ionised Air Blowers",
     "images": [
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/2050_Series_Ionised_Air_Blowers_3_dpuazm_qjZ0aLzPe.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/2050_Series_Ionised_Air_Blowers_3_dpuazm_qjZ0aLzPe.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/2050_Series_Ionised_Air_Blowers_3_dpuazm_qjZ0aLzPe.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/2050_Series_Ionised_Air_Blowers_3_dpuazm_qjZ0aLzPe.png"
     ],
-    "overviewTitle": "2050 Series Ionised Air .\nBuilt for Control.",
-    "overviewDescription": "The 2050 Series Ionised Air Blowers are high-specification static elimination systems designed for industrial and technology applications requiring controlled ionised airflow. The range includes four compact blower models with integrated power units and controls, suitable for electronics, medical, pharmaceutical, and RFID industries.",
+    "overviewTitle": "Balanced ±30 V.\n120,000-Hour Fans.",
+    "overviewDescription": "The 2050 Series Ionised Air Blowers are high-specification static elimination systems designed for electronics, medical, pharmaceutical, and RFID industries. The range includes four compact blower models (1 to 4 fans) with integrated power units, balanced ±30 V ionisation, adjustable airflow, and high-voltage fault alarms.",
     "statCircles": [
       {
-        "value": "Aluminium b…",
-        "label": "Construction"
-      },
-      {
-        "value": "Factory set…",
+        "value": "±30 V",
         "label": "Ion Balance"
       },
       {
-        "value": "Adjustable …",
-        "label": "Air Flow Per F…"
+        "value": "170 m³/hr",
+        "label": "Per Fan"
       },
       {
-        "value": "45 dB",
-        "label": "Noise Level"
+        "value": "120,000h",
+        "label": "Fan Life"
+      },
+      {
+        "value": "200–600mm",
+        "label": "Range"
       }
     ],
     "highlights": [
       {
-        "title": "Construction",
-        "description": "Aluminium body with adjustable stainless steel stand"
+        "title": "4 Fan Configurations",
+        "description": "2050 (1 fan), 2052 (2 fans), 2053 (3 fans), and 2054 (4 fans)"
       },
       {
-        "title": "Ion Balance",
-        "description": "Factory set to ±30 V"
+        "title": "Balanced ±30 V Output",
+        "description": "Factory set to ±30 V; fine-adjustable using a 2 mm screwdriver"
       },
       {
-        "title": "Air Flow Per Fan",
-        "description": "Adjustable up to 170 m³/hr (100 cfm)"
+        "title": "170 m³/hr Per Fan",
+        "description": "Adjustable airflow up to 170 m³/hr (100 cfm) per fan; 45–56 dB"
       },
       {
-        "title": "Noise Level",
-        "description": "45 dB (low speed), 56 dB (high speed)"
+        "title": "120,000-Hour Fans",
+        "description": "Long-life ball-bearing fans rated at 120,000 hours at 40 °C"
       },
       {
-        "title": "Electrical Input",
-        "description": "12 V DC"
+        "title": "Visual HV Fault Alarm",
+        "description": "Integrated power unit with visual alarm for high-voltage faults"
       },
       {
-        "title": "Power Supply",
-        "description": "90 – 250 V AC, 50/60 Hz mains adapter supplied"
+        "title": "Replaceable Emitters",
+        "description": "Replaceable tungsten emitters in an aluminium body with SS stand"
       }
     ],
-    "diagramTitle": "Engineered Precision.\nStatic-Free Lines.",
+    "diagramTitle": "Compact Precision.\nBalanced Airflow.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Construction",
-        "description": "Aluminium body with adjustable stainless steel stand"
+        "title": "Integrated Power",
+        "description": "12 V DC input via supplied 90–250 V AC, 50/60 Hz mains adapter."
       },
       {
         "num": "02",
-        "title": "Ion Balance",
-        "description": "Factory set to ±30 V"
+        "title": "±30 V Ion Balance",
+        "description": "Factory balanced to ±30 V (adjustable with 2 mm screwdriver)."
       },
       {
         "num": "03",
-        "title": "Air Flow Per Fan",
-        "description": "Adjustable up to 170 m³/hr (100 cfm)"
+        "title": "1 to 4 Fan Models",
+        "description": "2050 (165mm), 2052 (505mm), 2053 (775mm), 2054 (1045mm) lengths."
       },
       {
         "num": "04",
-        "title": "Noise Level",
-        "description": "45 dB (low speed), 56 dB (high speed)"
+        "title": "Quiet 45–56 dB Flow",
+        "description": "Adjustable speed: 45 dB (low) to 56 dB (high) up to 170 m³/hr/fan."
       },
       {
         "num": "05",
-        "title": "Electrical Input",
-        "description": "12 V DC"
+        "title": "HV Fault Alarm",
+        "description": "Visual high-voltage fault alarm and replaceable tungsten emitters."
       },
       {
         "num": "06",
-        "title": "Power Supply",
-        "description": "90 – 250 V AC, 50/60 Hz mains adapter supplied"
+        "title": "Portable or Fixed",
+        "description": "Aluminium body with adjustable stainless steel stand; optional filter."
       }
     ],
     "benefitCards": [
       {
-        "title": "Web & Film Lines",
-        "description": "Eliminates static clinging, tearing, and winding defects on production lines."
+        "title": "Electronics Manufacturing",
+        "description": "Balanced ±30 V ionisation protects sensitive PCBs and ESD assemblies."
       },
       {
-        "title": "Printing & Converting",
-        "description": "Prevents ink misting, misregistration, and solvent spark hazards."
+        "title": "Medical Device Production",
+        "description": "Controlled static neutralisation and particle control on assembly benches."
       },
       {
-        "title": "Plastics & Packaging",
-        "description": "Keeps sheets, bags, and moulded parts moving smoothly without jams."
+        "title": "Pharmaceutical Lines",
+        "description": "Compact overhead or benchtop static control with optional air filter."
       },
       {
-        "title": "Cleanroom & Pharma",
-        "description": "Maintains dust-free surfaces and compliant pharmaceutical packaging."
+        "title": "RFID Production",
+        "description": "Fast charge reduction prevents ESD damage during inlay and tag assembly."
       },
       {
-        "title": "Shockless Safety",
-        "description": "Engineered for safe continuous operation around operators and PLCs."
+        "title": "Precision Cleaning",
+        "description": "200–600 mm operating distance covers wide work zones cleanly."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Supplied by Al Ghwasa with selection guidance across UAE & GCC."
+        "title": "Long-Life Reliability",
+        "description": "Ball-bearing fans rated for 120,000 hours continuous duty at 40 °C."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for Fraser 2050 Series Ionised Air Blowers.",
+    "specsCalloutSubtitle": "Official specifications for Fraser 2050, 2052, 2053, and 2054 Ionised Air Blowers.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "Aluminium body with …",
-        "description": "Construction: Aluminium body with adjustable stainless steel stand"
+        "value": "120,000 hrs",
+        "description": "Long-life ball-bearing fan rating at 40 °C across all 4 models"
       },
       {
         "badge": "Did you know?",
-        "value": "Factory set to ±30 V",
-        "description": "Ion Balance: Factory set to ±30 V"
+        "value": "±30 V",
+        "description": "Factory-balanced ionisation ideal for electronics, medical & RFID"
       },
       {
         "badge": "Did you know?",
-        "value": "Adjustable up to 170…",
-        "description": "Air Flow Per Fan: Adjustable up to 170 m³/hr (100 cfm)"
+        "value": "170 m³/hr",
+        "description": "Adjustable airflow (100 cfm) per fan with 45 dB low / 56 dB high noise"
       }
     ],
     "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for Fraser 2050 Series Ionised Air Blowers.",
+    "specsTableSubtitle": "Complete technical specifications and model dimensions for Fraser 2050 Series.",
     "specifications": [
+      {
+        "parameter": "Available Models",
+        "value": "2050 (1 fan), 2052 (2 fans), 2053 (3 fans), 2054 (4 fans)"
+      },
       {
         "parameter": "Construction",
         "value": "Aluminium body with adjustable stainless steel stand"
       },
       {
         "parameter": "Ion Balance",
-        "value": "Factory set to ±30 V"
+        "value": "Factory set to ±30 V (adjustable via 2 mm screwdriver)"
       },
       {
         "parameter": "Air Flow Per Fan",
         "value": "Adjustable up to 170 m³/hr (100 cfm)"
       },
       {
+        "parameter": "Fan Life",
+        "value": "120,000 hours at 40 °C (ball-bearing)"
+      },
+      {
         "parameter": "Noise Level",
         "value": "45 dB (low speed), 56 dB (high speed)"
       },
       {
-        "parameter": "Electrical Input",
-        "value": "12 V DC"
-      },
-      {
-        "parameter": "Power Supply",
-        "value": "90 – 250 V AC, 50/60 Hz mains adapter supplied"
+        "parameter": "Electrical Input / Supply",
+        "value": "12 V DC (90 – 250 V AC, 50/60 Hz mains adapter supplied)"
       },
       {
         "parameter": "Operating Distance",
         "value": "200 – 600 mm"
       },
       {
-        "parameter": "Operating Temperature",
-        "value": "0 – 60 °C"
-      },
-      {
-        "parameter": "Humidity",
-        "value": "70% RH non-condensing max"
+        "parameter": "Operating Temperature / Humidity",
+        "value": "0 – 60 °C; 70% RH non-condensing max"
       },
       {
         "parameter": "Safety Feature",
@@ -1625,243 +1625,231 @@ export const FRASER_PRODUCTS: ProductItem[] = [
         "value": "CE"
       },
       {
-        "parameter": "Model",
-        "value": "Length"
+        "parameter": "Model Dimensions (L × H × D)",
+        "value": "2050: 165×200–250×113 mm; 2052: 505×168–213×113 mm; 2053: 775×168–213×113 mm; 2054: 1045×168–213×113 mm"
       },
       {
-        "parameter": "2050",
-        "value": "165 mm"
-      },
-      {
-        "parameter": "2052",
-        "value": "505 mm"
-      },
-      {
-        "parameter": "2053",
-        "value": "775 mm"
+        "parameter": "Additional Information",
+        "value": "2050 single-fan model must be earthed using supplied earth lead; optional filter with replaceable element available"
       }
     ],
     "faqs": [
       {
-        "question": "What is the Fraser 2050 Series Ionised Air Blowers used for?",
-        "answer": "The 2050 Series Ionised Air Blowers are high-specification static elimination systems designed for industrial and technology applications requiring controlled ionised airflow. The range includes four compact blower models with integrated power units and controls, suitable for electronics, medical, pharmaceutical, and RFID industries."
+        "question": "What models are in the 2050 Series?",
+        "answer": "2050 (single fan, 165 mm), 2052 (dual fan, 505 mm), 2053 (triple fan, 775 mm), and 2054 (four fan, 1045 mm)."
       },
       {
-        "question": "Does Al Ghwasa supply genuine Fraser Anti-Static equipment in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised distributor of Fraser Anti-Static Techniques across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "Can the ion balance be adjusted?",
+        "answer": "Yes, it is factory set to ±30 V and can be adjusted using a 2 mm screwdriver."
       }
     ]
   },
   {
     "slug": "2010-ionised-air-blower",
     "name": "2010 Ionised Air Blower",
-    "model": "Fraser Anti-Static",
+    "model": "2010",
     "brand": "Fraser Anti-Static Techniques",
     "brandSlug": "fraser-anti-static-techniques",
-    "categoryLabel": "Anti-Static & Surface Cleaning",
-    "heroBannerTitle": "Fraser Anti-Static Techniques — 2010 Ionised Air Blower",
+    "categoryLabel": "Anti-Static & Surface Cleaning · Long-Range Blowers",
+    "heroBannerTitle": "Fraser 2010 Long-Range High-Volume Ionised Air Blower",
     "images": [
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/EX-HPSD_101___201_EX_Static_Dischargers_3_dlzzb1_AtXL9xduA.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/EX-HPSD_101___201_EX_Static_Dischargers_3_dlzzb1_AtXL9xduA.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/EX-HPSD_101___201_EX_Static_Dischargers_3_dlzzb1_AtXL9xduA.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/EX-HPSD_101___201_EX_Static_Dischargers_3_dlzzb1_AtXL9xduA.png"
     ],
-    "overviewTitle": "2010 Ionised Air Blower.\nBuilt for Control.",
-    "overviewDescription": "The 2010 Ionised Air Blower is an industrial static elimination system designed to provide long-range neutralisation of static charges using high-volume ionised airflow. The unit is suitable for applications with significant ambient air movement where conventional static eliminators may be less effective. Integrated ionising bars and variable-speed fans deliver wide-area static control for industrial processes such as winding, converting, packaging, and material handling operations.",
+    "overviewTitle": "200–1500 mm Range.\nHigh-Volume Control.",
+    "overviewDescription": "The 2010 Ionised Air Blower is an industrial static elimination system designed for long-range neutralisation using high-volume ionised airflow. Dual integrated 1250-S Static Eliminators and variable-speed axial fans deliver wide-area static control up to 1500 mm, even in environments with significant ambient air movement.",
     "statCircles": [
       {
-        "value": "200 – 1500 …",
-        "label": "Operating Dist…"
+        "value": "200–1500mm",
+        "label": "Operating Dist"
       },
       {
-        "value": "Aluminium f…",
-        "label": "Construction"
+        "value": "5600 L/min",
+        "label": "Per Fan"
       },
       {
-        "value": "244 × 198 mm",
-        "label": "Dimensions"
+        "value": "50,000h",
+        "label": "Fan Life"
       },
       {
-        "value": "305 mm mini…",
-        "label": "Available Leng…"
+        "value": "< 50 µA",
+        "label": "Shockless"
       }
     ],
     "highlights": [
       {
-        "title": "Operating Distance",
-        "description": "200 – 1500 mm"
+        "title": "Dual 1250-S Bars",
+        "description": "Dual integrated 1250-S Static Eliminators with front-access removal"
       },
       {
-        "title": "Construction",
-        "description": "Aluminium frame"
+        "title": "200–1500 mm Range",
+        "description": "Long-range neutralisation ideal for high ambient air movement"
       },
       {
-        "title": "Dimensions",
-        "description": "244 × 198 mm (H × D)"
+        "title": "Modular Lengths",
+        "description": "305 mm min, then 500 mm to 2000 mm in 250 mm increments"
       },
       {
-        "title": "Available Lengths",
-        "description": "305 mm minimum, then 500 mm to 2000 mm in 250 mm increments"
+        "title": "5600 L/min Per Fan",
+        "description": "One axial fan per 250 mm section with 15° air expansion angle"
       },
       {
-        "title": "Total Length",
-        "description": "Order length + 73 mm"
+        "title": "Integrated Power Unit",
+        "description": "120 V or 230 V AC (50/60 Hz) with IEC connector and 2 m cable"
       },
       {
-        "title": "Ionisation System",
-        "description": "Dual integrated 1250-S Static Eliminators"
+        "title": "Shockless Safety",
+        "description": "Emitter current limited to <50 µA; swivel mounting brackets"
       }
     ],
-    "diagramTitle": "Engineered Precision.\nStatic-Free Lines.",
+    "diagramTitle": "Modular Airflow.\nWide-Area Reach.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Operating Distance",
-        "description": "200 – 1500 mm"
+        "title": "Dual 1250-S Ionisers",
+        "description": "Front-access removable ionising bars simplify routine maintenance."
       },
       {
         "num": "02",
-        "title": "Construction",
-        "description": "Aluminium frame"
+        "title": "5600 L/min Fans",
+        "description": "One 50,000-hour axial fan per 250 mm section with variable speed."
       },
       {
         "num": "03",
-        "title": "Dimensions",
-        "description": "244 × 198 mm (H × D)"
+        "title": "Up to 2000 mm Length",
+        "description": "305 mm or 500–2000 mm in 250 mm steps (Total = order length + 73 mm)."
       },
       {
         "num": "04",
-        "title": "Available Lengths",
-        "description": "305 mm minimum, then 500 mm to 2000 mm in 250 mm increments"
+        "title": "200–1500 mm Distance",
+        "description": "Approx. 15° air expansion angle covers wide winding and converting zones."
       },
       {
         "num": "05",
-        "title": "Total Length",
-        "description": "Order length + 73 mm"
+        "title": "Integrated AC Power",
+        "description": "120V/230V AC (305mm: 80W; 500mm: 120W; +40W per extra 250mm)."
       },
       {
         "num": "06",
-        "title": "Ionisation System",
-        "description": "Dual integrated 1250-S Static Eliminators"
+        "title": "Swivel Brackets",
+        "description": "Aluminium frame (244 × 198 mm H × D) with optional air filters."
       }
     ],
     "benefitCards": [
       {
-        "title": "Web & Film Lines",
-        "description": "Eliminates static clinging, tearing, and winding defects on production lines."
+        "title": "Winding & Unwinding",
+        "description": "Controls static on large-diameter reels up to 1500 mm away."
       },
       {
-        "title": "Printing & Converting",
-        "description": "Prevents ink misting, misregistration, and solvent spark hazards."
+        "title": "Converting & Packaging",
+        "description": "Overcomes ambient plant drafts where passive bars fall short."
       },
       {
-        "title": "Plastics & Packaging",
-        "description": "Keeps sheets, bags, and moulded parts moving smoothly without jams."
+        "title": "Material Handling",
+        "description": "Wide-area ionisation across conveyors, stackers, and sheet feeders."
       },
       {
-        "title": "Cleanroom & Pharma",
-        "description": "Maintains dust-free surfaces and compliant pharmaceutical packaging."
+        "title": "Easy Bar Maintenance",
+        "description": "Front-access removable 1250-S bars speed up cleaning."
       },
       {
-        "title": "Shockless Safety",
-        "description": "Engineered for safe continuous operation around operators and PLCs."
+        "title": "Flexible Aiming",
+        "description": "Swivel mounting brackets direct airflow precisely across the web."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Supplied by Al Ghwasa with selection guidance across UAE & GCC."
+        "title": "Shockless Operation",
+        "description": "Emitter current limited to <50 µA for continuous operator safety."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for Fraser 2010 Ionised Air Blower.",
+    "specsCalloutSubtitle": "Official technical specifications for the Fraser 2010 Ionised Air Blower.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "200 – 1500 mm",
-        "description": "Operating Distance: 200 – 1500 mm"
+        "value": "200–1500 mm",
+        "description": "Long-range operating distance with approx. 15° air expansion angle"
       },
       {
         "badge": "Did you know?",
-        "value": "Aluminium frame",
-        "description": "Construction: Aluminium frame"
+        "value": "5600 L/min",
+        "description": "High-volume airflow per 250 mm fan section (rated 50,000 hours)"
       },
       {
         "badge": "Did you know?",
-        "value": "244 × 198 mm (H × D)",
-        "description": "Dimensions: 244 × 198 mm (H × D)"
+        "value": "Up to 2000 mm",
+        "description": "Modular aluminium frame with dual front-access 1250-S bars"
       }
     ],
     "specsTableTitle": "The Specifications",
     "specsTableSubtitle": "Complete technical specifications for Fraser 2010 Ionised Air Blower.",
     "specifications": [
       {
+        "parameter": "Equipment",
+        "value": "2010 Ionised Air Blower"
+      },
+      {
+        "parameter": "Manufacturer",
+        "value": "Fraser Anti-Static Techniques"
+      },
+      {
+        "parameter": "Type / Model / Part no",
+        "value": "2010"
+      },
+      {
         "parameter": "Operating Distance",
         "value": "200 – 1500 mm"
       },
       {
-        "parameter": "Construction",
-        "value": "Aluminium frame"
-      },
-      {
-        "parameter": "Dimensions",
-        "value": "244 × 198 mm (H × D)"
+        "parameter": "Construction & Dimensions",
+        "value": "Aluminium frame; 244 × 198 mm (H × D)"
       },
       {
         "parameter": "Available Lengths",
-        "value": "305 mm minimum, then 500 mm to 2000 mm in 250 mm increments"
-      },
-      {
-        "parameter": "Total Length",
-        "value": "Order length + 73 mm"
+        "value": "305 mm min, then 500 mm to 2000 mm in 250 mm increments (Total = order length + 73 mm)"
       },
       {
         "parameter": "Ionisation System",
         "value": "Dual integrated 1250-S Static Eliminators"
       },
       {
-        "parameter": "Fan Configuration",
-        "value": "One axial fan per 250 mm section"
-      },
-      {
-        "parameter": "Airflow Rate",
-        "value": "5600 L/min per fan / 250 mm"
-      },
-      {
-        "parameter": "Fan Life",
-        "value": "Rated 50,000 hours"
+        "parameter": "Fan Configuration & Airflow",
+        "value": "One axial fan per 250 mm section; 5600 L/min per fan / 250 mm (50,000 hours)"
       },
       {
         "parameter": "Air Expansion Angle",
         "value": "Approx. 15°"
       },
       {
-        "parameter": "Cable",
-        "value": "IEC connector with 2 m mains cable"
-      },
-      {
-        "parameter": "Electrical Input",
-        "value": "120 V or 230 V AC, 50/60 Hz"
+        "parameter": "Electrical Input & Cable",
+        "value": "120 V or 230 V AC, 50/60 Hz; IEC connector with 2 m mains cable"
       },
       {
         "parameter": "Power Consumption",
-        "value": "305 mm: 80 W, 500 mm: 120 W, +40 W per additional 250 mm"
+        "value": "305 mm: 80 W; 500 mm: 120 W; +40 W per additional 250 mm"
       },
       {
         "parameter": "Safety Design",
-        "value": "Shockless operation with emitter current limited to <50 µA"
+        "value": "Shockless operation (<50 µA emitter current limit)"
       },
       {
-        "parameter": "Power Unit",
-        "value": "Integrated"
+        "parameter": "Environmental Limits",
+        "value": "Max 60 °C, max 70% RH non-condensing"
+      },
+      {
+        "parameter": "Optional Accessories",
+        "value": "Air filters"
       }
     ],
     "faqs": [
       {
-        "question": "What is the Fraser 2010 Ionised Air Blower used for?",
-        "answer": "The 2010 Ionised Air Blower is an industrial static elimination system designed to provide long-range neutralisation of static charges using high-volume ionised airflow. The unit is suitable for applications with significant ambient air movement where conventional static eliminators may be less effective. Integrated ionising bars and variable-speed fans deliver wide-area static control for industrial processes such as winding, converting, packaging, and material handling operations."
+        "question": "How many fans does the 2010 blower have?",
+        "answer": "It uses one axial fan (5600 L/min) per 250 mm section across lengths from 305 mm up to 2000 mm."
       },
       {
-        "question": "Does Al Ghwasa supply genuine Fraser Anti-Static equipment in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised distributor of Fraser Anti-Static Techniques across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "Is the power unit built in?",
+        "answer": "Yes, the 2010 has an integrated power unit accepting 120 V or 230 V AC (50/60 Hz)."
       }
     ]
   },
@@ -2080,149 +2068,149 @@ export const FRASER_PRODUCTS: ProductItem[] = [
   {
     "slug": "neos-30-intelligent-static-eliminator",
     "name": "NEOS 30 Intelligent Static Eliminator",
-    "model": "Fraser Anti-Static",
+    "model": "NEOS 30 (30 kV)",
     "brand": "Fraser Anti-Static Techniques",
     "brandSlug": "fraser-anti-static-techniques",
-    "categoryLabel": "Anti-Static & Surface Cleaning",
-    "heroBannerTitle": "Fraser Anti-Static Techniques — NEOS 30 Intelligent Static Eliminator",
+    "categoryLabel": "Anti-Static & Surface Cleaning · Intelligent Bars",
+    "heroBannerTitle": "Fraser NEOS 30 — 30 kV Long-Range Intelligent Static Eliminator",
     "images": [
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_11_56_45_AM_g1sic1_g22_SmPwC.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_11_59_05_AM_xkw6lh_4A5EtExOE.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_12_01_28_PM_ovfsaj_2fPEZjQFv.png"
     ],
-    "overviewTitle": "NEOS 30 Intelligent Stat.\nBuilt for Control.",
-    "overviewDescription": "The NEOS 30 is a long-range intelligent pulsed DC static eliminator designed for wide-area industrial applications. It delivers 30 kV of integrated ionisation power with adaptive control, making it suitable for large winding, unwinding, and converting processes where stable long-distance neutralisation is required.",
+    "overviewTitle": "30 kV Pulsed DC.\n200–1500 mm Reach.",
+    "overviewDescription": "The NEOS 30 is a long-range intelligent pulsed DC static eliminator designed for wide-area industrial applications. It delivers 30 kV of integrated ionisation power with NEOS adaptive control, making it ideal for large winding, unwinding, and converting processes requiring stable long-distance neutralisation.",
     "statCircles": [
       {
-        "value": "200 – 1500 …",
-        "label": "Operating dist…"
-      },
-      {
         "value": "30 kV",
-        "label": "Output voltage"
+        "label": "Output Voltage"
       },
       {
-        "value": "Reinforced …",
-        "label": "Construction"
+        "value": "200–1500mm",
+        "label": "Range"
       },
       {
-        "value": "Tungsten",
-        "label": "Emitters"
+        "value": "IP67",
+        "label": "Protection"
+      },
+      {
+        "value": "CE / CB / UL",
+        "label": "Certified"
       }
     ],
     "highlights": [
       {
-        "title": "Operating distance",
-        "description": "200 – 1500 mm"
+        "title": "30 kV Integrated DC",
+        "description": "Integrated pulsed DC power with no external HV cables"
       },
       {
-        "title": "Output voltage",
-        "description": "30 kV (integrated)"
+        "title": "NEOS Adaptive Control",
+        "description": "Automatic charge optimisation plus manual performance modes"
       },
       {
-        "title": "Construction",
+        "title": "200–1500 mm Range",
+        "description": "Long-range neutralisation for wide webs and large machinery"
+      },
+      {
+        "title": "PLC Remote Monitoring",
+        "description": "M12 5-pin connector for remote on/off, standby & PLC alerts"
+      },
+      {
+        "title": "LED Clean-Me & Faults",
+        "description": "Clear LED status indication with clean-me and fault alerts"
+      },
+      {
+        "title": "IP67 Encapsulated",
         "description": "Reinforced FR-ABS extrusion with epoxy resin encapsulation"
-      },
-      {
-        "title": "Emitters",
-        "description": "Tungsten, resistively coupled, replaceable"
-      },
-      {
-        "title": "Available lengths",
-        "description": "From 600 mm, then in 250 mm steps to 5000 mm"
-      },
-      {
-        "title": "Weight",
-        "description": "3.6 kg/m"
       }
     ],
-    "diagramTitle": "Engineered Precision.\nStatic-Free Lines.",
+    "diagramTitle": "Adaptive Intelligence.\nLong-Range Power.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Operating distance",
-        "description": "200 – 1500 mm"
+        "title": "30 kV Pulsed DC",
+        "description": "Integrated 30 kV power across 600 mm to 5000 mm lengths (250 mm steps)."
       },
       {
         "num": "02",
-        "title": "Output voltage",
-        "description": "30 kV (integrated)"
+        "title": "200–1500 mm Distance",
+        "description": "Full-length effective ionisation for large winders and unwinders."
       },
       {
         "num": "03",
-        "title": "Construction",
-        "description": "Reinforced FR-ABS extrusion with epoxy resin encapsulation"
+        "title": "24 V DC M12 Input",
+        "description": "24 V DC (21–28 V, max 2.5 A) via standard M12 5-pin connector."
       },
       {
         "num": "04",
-        "title": "Emitters",
-        "description": "Tungsten, resistively coupled, replaceable"
+        "title": "Replaceable Emitters",
+        "description": "Tungsten, resistively coupled replaceable emitters for long life."
       },
       {
         "num": "05",
-        "title": "Available lengths",
-        "description": "From 600 mm, then in 250 mm steps to 5000 mm"
+        "title": "IP67 & 3.6 kg/m",
+        "description": "33.6 × 76 mm reinforced FR-ABS epoxy-encapsulated profile."
       },
       {
         "num": "06",
-        "title": "Weight",
-        "description": "3.6 kg/m"
+        "title": "CE, CB, UL Certified",
+        "description": "Rated 0–55 °C, 70% RH non-condensing with PLC remote outputs."
       }
     ],
     "benefitCards": [
       {
-        "title": "Web & Film Lines",
-        "description": "Eliminates static clinging, tearing, and winding defects on production lines."
+        "title": "Large Winders & Unwinders",
+        "description": "Maintains neutralisation as reel diameters change up to 1500 mm."
       },
       {
-        "title": "Printing & Converting",
-        "description": "Prevents ink misting, misregistration, and solvent spark hazards."
+        "title": "Wide Web Converting",
+        "description": "Available up to 5000 mm in 250 mm steps for wide industrial webs."
       },
       {
-        "title": "Plastics & Packaging",
-        "description": "Keeps sheets, bags, and moulded parts moving smoothly without jams."
+        "title": "PLC Automation",
+        "description": "Remote on/off, standby control, and clean-me / fault PLC signals."
       },
       {
-        "title": "Cleanroom & Pharma",
-        "description": "Maintains dust-free surfaces and compliant pharmaceutical packaging."
+        "title": "Adaptive Output",
+        "description": "NEOS intelligence automatically optimises output to web charge."
       },
       {
-        "title": "Shockless Safety",
-        "description": "Engineered for safe continuous operation around operators and PLCs."
+        "title": "Washdown & Dust Safe",
+        "description": "IP67 epoxy-encapsulated body resists harsh production floors."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Supplied by Al Ghwasa with selection guidance across UAE & GCC."
+        "title": "Low Maintenance",
+        "description": "Replaceable tungsten emitters extend service life effortlessly."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for Fraser NEOS 30 Intelligent Static Eliminator.",
+    "specsCalloutSubtitle": "Official specifications for the Fraser NEOS 30 Intelligent Static Eliminator.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "200 – 1500 mm",
-        "description": "Operating distance: 200 – 1500 mm"
+        "value": "30 kV",
+        "description": "Integrated pulsed DC output voltage for 200–1500 mm long-range control"
       },
       {
         "badge": "Did you know?",
-        "value": "30 kV (integrated)",
-        "description": "Output voltage: 30 kV (integrated)"
+        "value": "600–5000 mm",
+        "description": "Available bar lengths in 250 mm increments with IP67 protection"
       },
       {
         "badge": "Did you know?",
-        "value": "Reinforced FR-ABS ex…",
-        "description": "Construction: Reinforced FR-ABS extrusion with epoxy resin encapsulation"
+        "value": "CE, CB, UL",
+        "description": "Certified 24 V DC bar with M12 5-pin PLC monitoring and standby"
       }
     ],
     "specsTableTitle": "The Specifications",
     "specsTableSubtitle": "Complete technical specifications for Fraser NEOS 30 Intelligent Static Eliminator.",
     "specifications": [
       {
-        "parameter": "Operating distance",
+        "parameter": "Operating Distance",
         "value": "200 – 1500 mm"
       },
       {
-        "parameter": "Output voltage",
+        "parameter": "Output Voltage",
         "value": "30 kV (integrated)"
       },
       {
@@ -2234,28 +2222,20 @@ export const FRASER_PRODUCTS: ProductItem[] = [
         "value": "Tungsten, resistively coupled, replaceable"
       },
       {
-        "parameter": "Available lengths",
+        "parameter": "Available Lengths",
         "value": "From 600 mm, then in 250 mm steps to 5000 mm"
       },
       {
-        "parameter": "Weight",
-        "value": "3.6 kg/m"
+        "parameter": "Weight & Dimensions",
+        "value": "3.6 kg/m; 33.6 mm × 76 mm"
       },
       {
-        "parameter": "Dimensions",
-        "value": "33.6 mm × 76 mm"
+        "parameter": "Electrical Input & Connector",
+        "value": "24 V DC (21–28 V), max 2.5 A; M12 5-pin"
       },
       {
-        "parameter": "Electrical input",
-        "value": "24 V DC (21–28 V), max 2.5 A"
-      },
-      {
-        "parameter": "Connector",
-        "value": "M12 5-pin"
-      },
-      {
-        "parameter": "Environmental rating",
-        "value": "0–55 °C, 70 % RH non-condensing"
+        "parameter": "Environmental Rating",
+        "value": "0–55 °C, 70% RH non-condensing"
       },
       {
         "parameter": "Protection",
@@ -2268,12 +2248,12 @@ export const FRASER_PRODUCTS: ProductItem[] = [
     ],
     "faqs": [
       {
-        "question": "What is the Fraser NEOS 30 Intelligent Static Eliminator used for?",
-        "answer": "The NEOS 30 is a long-range intelligent pulsed DC static eliminator designed for wide-area industrial applications. It delivers 30 kV of integrated ionisation power with adaptive control, making it suitable for large winding, unwinding, and converting processes where stable long-distance neutralisation is required."
+        "question": "What is the maximum length and operating distance of the NEOS 30?",
+        "answer": "It operates from 200 to 1500 mm and is available in lengths from 600 mm up to 5000 mm in 250 mm steps."
       },
       {
-        "question": "Does Al Ghwasa supply genuine Fraser Anti-Static equipment in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised distributor of Fraser Anti-Static Techniques across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "Does the NEOS 30 support PLC monitoring?",
+        "answer": "Yes, via its M12 5-pin connector it provides clean-me and fault alerts as well as remote on/off and standby control."
       }
     ]
   },
@@ -2493,149 +2473,149 @@ export const FRASER_PRODUCTS: ProductItem[] = [
   {
     "slug": "neos-20-intelligent-static-eliminator",
     "name": "NEOS 20 Intelligent Static Eliminator",
-    "model": "Fraser Anti-Static",
+    "model": "NEOS 20 (20 kV)",
     "brand": "Fraser Anti-Static Techniques",
     "brandSlug": "fraser-anti-static-techniques",
-    "categoryLabel": "Anti-Static & Surface Cleaning",
-    "heroBannerTitle": "Fraser Anti-Static Techniques — NEOS 20 Intelligent Static Eliminator",
+    "categoryLabel": "Anti-Static & Surface Cleaning · Intelligent Bars",
+    "heroBannerTitle": "Fraser NEOS 20 — 20 kV Medium-to-Long Range Static Eliminator",
     "images": [
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_11_56_45_AM_g1sic1_g22_SmPwC.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_11_59_05_AM_xkw6lh_4A5EtExOE.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_12_01_28_PM_ovfsaj_2fPEZjQFv.png"
     ],
-    "overviewTitle": "NEOS 20 Intelligent Stat.\nBuilt for Control.",
-    "overviewDescription": "The NEOS 20 is a pulsed DC intelligent static eliminator designed for medium to long-range industrial applications. It provides adaptive ionisation control to neutralise static charges efficiently on high-speed production lines such as winders, unwinders, and converting machinery.",
+    "overviewTitle": "20 kV Pulsed DC.\n150–800 mm Reach.",
+    "overviewDescription": "The NEOS 20 is a pulsed DC intelligent static eliminator designed for medium to long-range industrial applications (150–800 mm). It provides adaptive ionisation control to neutralise static charges efficiently on high-speed winders, unwinders, and converting machinery.",
     "statCircles": [
       {
-        "value": "150 – 800 mm",
-        "label": "Operating dist…"
-      },
-      {
         "value": "20 kV",
-        "label": "Output voltage"
+        "label": "Output Voltage"
       },
       {
-        "value": "Reinforced …",
-        "label": "Construction"
+        "value": "150–800mm",
+        "label": "Range"
       },
       {
-        "value": "Tungsten",
-        "label": "Emitters"
+        "value": "IP67",
+        "label": "Protection"
+      },
+      {
+        "value": "CE / CB / UL",
+        "label": "Certified"
       }
     ],
     "highlights": [
       {
-        "title": "Operating distance",
-        "description": "150 – 800 mm"
+        "title": "20 kV Integrated DC",
+        "description": "Intelligent pulsed DC static neutralisation with 24 V DC input"
       },
       {
-        "title": "Output voltage",
-        "description": "20 kV (integrated)"
+        "title": "150–800 mm Range",
+        "description": "Optimised for medium to long-range web and machine applications"
       },
       {
-        "title": "Construction",
+        "title": "Adaptive NEOS Control",
+        "description": "Automatically adjusts ion output to match changing charge conditions"
+      },
+      {
+        "title": "Replaceable Emitters",
+        "description": "Replaceable tungsten emitters for extended service life"
+      },
+      {
+        "title": "LED & PLC Outputs",
+        "description": "Clean-me and fault alerts with remote on/off and standby control"
+      },
+      {
+        "title": "IP67 Encapsulated",
         "description": "Reinforced FR-ABS extrusion with epoxy resin encapsulation"
-      },
-      {
-        "title": "Emitters",
-        "description": "Tungsten, replaceable"
-      },
-      {
-        "title": "Available lengths",
-        "description": "From 450 mm, then in 150 mm steps to 4950 mm"
-      },
-      {
-        "title": "Weight",
-        "description": "2.6 kg/m"
       }
     ],
-    "diagramTitle": "Engineered Precision.\nStatic-Free Lines.",
+    "diagramTitle": "Adaptive Control.\nHigh-Speed Lines.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Operating distance",
-        "description": "150 – 800 mm"
+        "title": "20 kV Pulsed DC",
+        "description": "Integrated 20 kV ionisation across 450 mm to 4950 mm lengths (150 mm steps)."
       },
       {
         "num": "02",
-        "title": "Output voltage",
-        "description": "20 kV (integrated)"
+        "title": "150–800 mm Range",
+        "description": "Full-length effective ionisation optimised for winders and converters."
       },
       {
         "num": "03",
-        "title": "Construction",
-        "description": "Reinforced FR-ABS extrusion with epoxy resin encapsulation"
+        "title": "24 V DC M12 Input",
+        "description": "24 V DC (21–28 V, max 2.0 A) via standard M12 5-pin connector."
       },
       {
         "num": "04",
-        "title": "Emitters",
-        "description": "Tungsten, replaceable"
+        "title": "Compact 28 × 66.5 mm",
+        "description": "Lightweight 2.6 kg/m FR-ABS epoxy-encapsulated profile."
       },
       {
         "num": "05",
-        "title": "Available lengths",
-        "description": "From 450 mm, then in 150 mm steps to 4950 mm"
+        "title": "Smart Alerts & PLC",
+        "description": "LED clean-me/fault status plus remote PLC on/off and standby."
       },
       {
         "num": "06",
-        "title": "Weight",
-        "description": "2.6 kg/m"
+        "title": "IP67 & CE / CB / UL",
+        "description": "0–55 °C, 70% RH non-condensing with replaceable tungsten emitters."
       }
     ],
     "benefitCards": [
       {
-        "title": "Web & Film Lines",
-        "description": "Eliminates static clinging, tearing, and winding defects on production lines."
+        "title": "Winders & Unwinders",
+        "description": "Tracks changing roll diameters cleanly up to 800 mm away."
       },
       {
-        "title": "Printing & Converting",
-        "description": "Prevents ink misting, misregistration, and solvent spark hazards."
+        "title": "High-Speed Converting",
+        "description": "Adaptive NEOS control responds rapidly to high-speed charge spikes."
       },
       {
-        "title": "Plastics & Packaging",
-        "description": "Keeps sheets, bags, and moulded parts moving smoothly without jams."
+        "title": "Custom Bar Lengths",
+        "description": "Available from 450 mm up to 4950 mm in 150 mm steps."
       },
       {
-        "title": "Cleanroom & Pharma",
-        "description": "Maintains dust-free surfaces and compliant pharmaceutical packaging."
+        "title": "PLC Integration",
+        "description": "Remote on/off, standby, clean-me, and fault signals via M12."
       },
       {
-        "title": "Shockless Safety",
-        "description": "Engineered for safe continuous operation around operators and PLCs."
+        "title": "IP67 Reliability",
+        "description": "Epoxy-encapsulated electronics resist dust and washdowns."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Supplied by Al Ghwasa with selection guidance across UAE & GCC."
+        "title": "Easy Emitter Service",
+        "description": "Replaceable tungsten emitters keep maintenance fast and economical."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for Fraser NEOS 20 Intelligent Static Eliminator.",
+    "specsCalloutSubtitle": "Official specifications for the Fraser NEOS 20 Intelligent Static Eliminator.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "150 – 800 mm",
-        "description": "Operating distance: 150 – 800 mm"
+        "value": "20 kV",
+        "description": "Integrated pulsed DC output optimised for 150–800 mm working distances"
       },
       {
         "badge": "Did you know?",
-        "value": "20 kV (integrated)",
-        "description": "Output voltage: 20 kV (integrated)"
+        "value": "450–4950 mm",
+        "description": "Available in 150 mm increments with 2.6 kg/m IP67 housing"
       },
       {
         "badge": "Did you know?",
-        "value": "Reinforced FR-ABS ex…",
-        "description": "Construction: Reinforced FR-ABS extrusion with epoxy resin encapsulation"
+        "value": "CE, CB, UL",
+        "description": "24 V DC M12 5-pin bar with adaptive control and PLC remote alerts"
       }
     ],
     "specsTableTitle": "The Specifications",
     "specsTableSubtitle": "Complete technical specifications for Fraser NEOS 20 Intelligent Static Eliminator.",
     "specifications": [
       {
-        "parameter": "Operating distance",
+        "parameter": "Operating Distance",
         "value": "150 – 800 mm"
       },
       {
-        "parameter": "Output voltage",
+        "parameter": "Output Voltage",
         "value": "20 kV (integrated)"
       },
       {
@@ -2647,28 +2627,20 @@ export const FRASER_PRODUCTS: ProductItem[] = [
         "value": "Tungsten, replaceable"
       },
       {
-        "parameter": "Available lengths",
+        "parameter": "Available Lengths",
         "value": "From 450 mm, then in 150 mm steps to 4950 mm"
       },
       {
-        "parameter": "Weight",
-        "value": "2.6 kg/m"
+        "parameter": "Weight & Dimensions",
+        "value": "2.6 kg/m; 28 mm × 66.5 mm"
       },
       {
-        "parameter": "Dimensions",
-        "value": "28 mm × 66.5 mm"
+        "parameter": "Electrical Input & Connector",
+        "value": "24 V DC (21–28 V), max 2.0 A; M12 5-pin"
       },
       {
-        "parameter": "Electrical input",
-        "value": "24 V DC (21–28 V), max 2.0 A"
-      },
-      {
-        "parameter": "Connector",
-        "value": "M12 5-pin"
-      },
-      {
-        "parameter": "Environmental rating",
-        "value": "0–55 °C, 70 % RH non-condensing"
+        "parameter": "Environmental Rating",
+        "value": "0–55 °C, 70% RH non-condensing"
       },
       {
         "parameter": "Protection",
@@ -2681,156 +2653,164 @@ export const FRASER_PRODUCTS: ProductItem[] = [
     ],
     "faqs": [
       {
-        "question": "What is the Fraser NEOS 20 Intelligent Static Eliminator used for?",
-        "answer": "The NEOS 20 is a pulsed DC intelligent static eliminator designed for medium to long-range industrial applications. It provides adaptive ionisation control to neutralise static charges efficiently on high-speed production lines such as winders, unwinders, and converting machinery."
+        "question": "What operating distance is the NEOS 20 optimised for?",
+        "answer": "It is optimised for medium to long-range applications from 150 mm to 800 mm."
       },
       {
-        "question": "Does Al Ghwasa supply genuine Fraser Anti-Static equipment in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised distributor of Fraser Anti-Static Techniques across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "What power supply does it require?",
+        "answer": "It runs on 24 V DC (21–28 V, max 2.0 A) via an M12 5-pin connector."
       }
     ]
   },
   {
     "slug": "ex-1250-ex-static-eliminator",
     "name": "EX-1250 EX Static Eliminator",
-    "model": "Fraser Anti-Static",
+    "model": "EX-1250",
     "brand": "Fraser Anti-Static Techniques",
     "brandSlug": "fraser-anti-static-techniques",
-    "categoryLabel": "Anti-Static & Surface Cleaning",
-    "heroBannerTitle": "Fraser Anti-Static Techniques — EX-1250 EX Static Eliminator",
+    "categoryLabel": "Anti-Static & Surface Cleaning · ATEX Hazardous Area",
+    "heroBannerTitle": "Fraser EX-1250 — ATEX Zones 1, 2, 21 & 22 Static Eliminator",
     "images": [
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_02_10_08_PM_vjc5a1_mo8QSfpqb.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_02_12_10_PM_eimhax_uGtYq4qqq.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_02_16_22_PM_ttz1qc_PF86OcLzA.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_02_22_48_PM_isq623_unYL4DMj2.png"
     ],
-    "overviewTitle": "EX-1250 EX Static Elimin.\nBuilt for Control.",
-    "overviewDescription": "The EX-1250 EX Static Eliminator is a high-performance ionising bar designed for static charge neutralisation in hazardous environments. It is ATEX certified for use in Zones 1, 2, 21, and 22 and is engineered to deliver reliable, long-life operation in industrial applications. The system uses resistively coupled emitters for controlled ionisation efficiency and safety, with fully encapsulated electrical components to ensure durability and shockless operation. It is designed for installation with external power units located outside the hazardous area.",
+    "overviewTitle": "ATEX Certified.\nShockless Zone 1.",
+    "overviewDescription": "The EX-1250 EX Static Eliminator is a high-performance ionising bar ATEX certified for Zones 1, 2, 21, and 22. Using resistively coupled hardened emitters and fully encapsulated electronics, it delivers shockless 6 kV static neutralisation with external EXHP or HP-ION power units.",
     "statCircles": [
       {
+        "value": "ATEX",
+        "label": "Zones 1,2,21,22"
+      },
+      {
         "value": "6 kV",
-        "label": "Ionising Volta…"
+        "label": "Ionising Voltage"
       },
       {
-        "value": "20 – 150 mm",
-        "label": "Operating Dist…"
+        "value": "20–150 mm",
+        "label": "Optimal ≤50mm"
       },
       {
-        "value": "30 m combin…",
-        "label": "Maximum Load"
-      },
-      {
-        "value": "Anodized al…",
-        "label": "Construction M…"
+        "value": "Up to 6 m",
+        "label": "Bar Lengths"
       }
     ],
     "highlights": [
       {
-        "title": "Ionising Voltage",
-        "description": "6 kV"
+        "title": "ATEX Certified",
+        "description": "CE & ATEX certified for hazardous Zones 1, 2 (Gas) and 21, 22 (Dust)"
       },
       {
-        "title": "Operating Distance",
-        "description": "20 – 150 mm (optimal ≤ 50 mm)"
+        "title": "Resistively Coupled",
+        "description": "High-resistance hardened emitters for shockless, safe operation"
       },
       {
-        "title": "Maximum Load",
-        "description": "30 m combined bar and cable"
+        "title": "Fully Encapsulated",
+        "description": "Anodized aluminum, epoxy resin, and ABS for long service life"
       },
       {
-        "title": "Construction Materials",
-        "description": "Anodized aluminum, epoxy resin, ABS, hardened emitters"
+        "title": "EXHP / HP-ION Units",
+        "description": "External power unit installation with alarm & maintenance feedback"
       },
       {
-        "title": "Bar Dimensions",
-        "description": "20 × 32 mm (W × H)"
+        "title": "120 mm to 6000 mm",
+        "description": "Flexible lengths up to 6 meters (active length = overall minus 70 mm)"
       },
       {
-        "title": "Available Lengths",
-        "description": "120 mm to 6000 mm"
+        "title": "Nylon / Metal Conduit",
+        "description": "Standard 3 m cable in protective nylon conduit (90° & metallic options)"
       }
     ],
-    "diagramTitle": "Engineered Precision.\nStatic-Free Lines.",
+    "diagramTitle": "Hazardous Zone Safe.\nShockless Ionisation.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Ionising Voltage",
-        "description": "6 kV"
+        "title": "ATEX Zones 1, 2, 21, 22",
+        "description": "Certified for explosive gas and combustible dust industrial zones."
       },
       {
         "num": "02",
-        "title": "Operating Distance",
-        "description": "20 – 150 mm (optimal ≤ 50 mm)"
+        "title": "6 kV Shockless Output",
+        "description": "20–150 mm operating distance (optimal ≤50 mm) with 30 m max load."
       },
       {
         "num": "03",
-        "title": "Maximum Load",
-        "description": "30 m combined bar and cable"
+        "title": "Compact 20 × 32 mm Bar",
+        "description": "Anodized aluminum, epoxy resin, ABS, and hardened emitters."
       },
       {
         "num": "04",
-        "title": "Construction Materials",
-        "description": "Anodized aluminum, epoxy resin, ABS, hardened emitters"
+        "title": "Protective Conduit",
+        "description": "Standard 3 m cable in nylon conduit (90° exit & metallic options)."
       },
       {
         "num": "05",
-        "title": "Bar Dimensions",
-        "description": "20 × 32 mm (W × H)"
+        "title": "EXHP / HP-ION Units",
+        "description": "Installed outside hazardous area with status & alarm outputs."
       },
       {
         "num": "06",
-        "title": "Available Lengths",
-        "description": "120 mm to 6000 mm"
+        "title": "Air Knife Compatible",
+        "description": "Available in 5000/5100 and 5500 air knife mounting configurations."
       }
     ],
     "benefitCards": [
       {
-        "title": "Web & Film Lines",
-        "description": "Eliminates static clinging, tearing, and winding defects on production lines."
+        "title": "Solvent Printing & Coating",
+        "description": "ATEX Zone 1/2 static elimination near flammable inks and solvents."
       },
       {
-        "title": "Printing & Converting",
-        "description": "Prevents ink misting, misregistration, and solvent spark hazards."
+        "title": "Powder & Dust Zones",
+        "description": "ATEX Zone 21/22 protection in combustible dust environments."
       },
       {
-        "title": "Plastics & Packaging",
-        "description": "Keeps sheets, bags, and moulded parts moving smoothly without jams."
+        "title": "Wide Web Coverage",
+        "description": "Available from 120 mm up to 6000 mm with 30 m combined bar+cable load."
       },
       {
-        "title": "Cleanroom & Pharma",
-        "description": "Maintains dust-free surfaces and compliant pharmaceutical packaging."
+        "title": "Feedback Monitoring",
+        "description": "Optional LED status and remote alarm via EXHP or HP-ION (3111)."
       },
       {
-        "title": "Shockless Safety",
-        "description": "Engineered for safe continuous operation around operators and PLCs."
+        "title": "90° & Metallic Conduit",
+        "description": "Configurable cable exits for tight hazardous machine frames."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Supplied by Al Ghwasa with selection guidance across UAE & GCC."
+        "title": "Max 40 °C / 70% RH",
+        "description": "Engineered for reliable industrial hazardous-area operation."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for Fraser EX-1250 EX Static Eliminator.",
+    "specsCalloutSubtitle": "Official specifications for the Fraser EX-1250 EX Static Eliminator.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "6 kV",
-        "description": "Ionising Voltage: 6 kV"
+        "value": "Zones 1, 2, 21, 22",
+        "description": "ATEX & CE certified for both hazardous gas and combustible dust areas"
       },
       {
         "badge": "Did you know?",
-        "value": "20 – 150 mm (optimal…",
-        "description": "Operating Distance: 20 – 150 mm (optimal ≤ 50 mm)"
+        "value": "120–6000 mm",
+        "description": "Flexible bar lengths with 30 m max combined bar and cable load"
       },
       {
         "badge": "Did you know?",
-        "value": "30 m combined bar an…",
-        "description": "Maximum Load: 30 m combined bar and cable"
+        "value": "EXHP / HP-ION",
+        "description": "External feedback power units with operational monitoring and alarms"
       }
     ],
     "specsTableTitle": "The Specifications",
     "specsTableSubtitle": "Complete technical specifications for Fraser EX-1250 EX Static Eliminator.",
     "specifications": [
+      {
+        "parameter": "Equipment & Part No",
+        "value": "EX-1250 EX Static Eliminator (EX-1250)"
+      },
+      {
+        "parameter": "Manufacturer",
+        "value": "Fraser Anti-Static Techniques"
+      },
       {
         "parameter": "Ionising Voltage",
         "value": "6 kV"
@@ -2848,16 +2828,8 @@ export const FRASER_PRODUCTS: ProductItem[] = [
         "value": "Anodized aluminum, epoxy resin, ABS, hardened emitters"
       },
       {
-        "parameter": "Bar Dimensions",
-        "value": "20 × 32 mm (W × H)"
-      },
-      {
-        "parameter": "Available Lengths",
-        "value": "120 mm to 6000 mm"
-      },
-      {
-        "parameter": "Active Length",
-        "value": "Overall length minus 70 mm"
+        "parameter": "Bar Dimensions & Lengths",
+        "value": "20 × 32 mm (W × H); 120 mm to 6000 mm (Active = overall minus 70 mm)"
       },
       {
         "parameter": "Cable Length",
@@ -2865,7 +2837,7 @@ export const FRASER_PRODUCTS: ProductItem[] = [
       },
       {
         "parameter": "Environmental Limits",
-        "value": "Max 40°C, max 70% RH non-condensing"
+        "value": "Max 40 °C, max 70% RH non-condensing"
       },
       {
         "parameter": "Safety Design",
@@ -2878,167 +2850,179 @@ export const FRASER_PRODUCTS: ProductItem[] = [
       {
         "parameter": "Power Unit Compatibility",
         "value": "EXHP or HP-ION (Model 3111), external installation required"
+      },
+      {
+        "parameter": "Options",
+        "value": "90° cable exit; Metallic conduit; Air knife mount (5000/5100/5500); Optional LED"
       }
     ],
     "faqs": [
       {
-        "question": "What is the Fraser EX-1250 EX Static Eliminator used for?",
-        "answer": "The EX-1250 EX Static Eliminator is a high-performance ionising bar designed for static charge neutralisation in hazardous environments. It is ATEX certified for use in Zones 1, 2, 21, and 22 and is engineered to deliver reliable, long-life operation in industrial applications. The system uses resistively coupled emitters for controlled ionisation efficiency and safety, with fully encapsulated electrical components to ensure durability and shockless operation. It is designed for installation with external power units located outside the hazardous area."
+        "question": "Which ATEX zones is the EX-1250 certified for?",
+        "answer": "It is ATEX certified for Zones 1, 2 (Gas) and Zones 21, 22 (Dust), with its power unit installed outside the hazardous area."
       },
       {
-        "question": "Does Al Ghwasa supply genuine Fraser Anti-Static equipment in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised distributor of Fraser Anti-Static Techniques across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "Which power units work with the EX-1250?",
+        "answer": "It pairs with external EXHP or HP-ION (Model 3111) power units providing monitoring, alarms, and status feedback."
       }
     ]
   },
   {
     "slug": "7080-7081-generator-bar",
     "name": "7080 / 7081 Generator Bar",
-    "model": "Fraser Anti-Static",
+    "model": "7080 / 7081 Generator Bars",
     "brand": "Fraser Anti-Static Techniques",
     "brandSlug": "fraser-anti-static-techniques",
-    "categoryLabel": "Anti-Static & Surface Cleaning",
-    "heroBannerTitle": "Fraser Anti-Static Techniques — 7080 / 7081 Generator Bar",
+    "categoryLabel": "Anti-Static & Surface Cleaning · Static Charging",
+    "heroBannerTitle": "Fraser 7080 / 7081 Medium-Duty Static Charging Generator Bars",
     "images": [
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/image_1_copy_9_g3f4ar_MxrQvqM3J.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/image_1_copy_9_g3f4ar_MxrQvqM3J.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/image_1_copy_9_g3f4ar_MxrQvqM3J.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/image_1_copy_9_g3f4ar_MxrQvqM3J.png"
     ],
-    "overviewTitle": "7080.\nBuilt for Control.",
-    "overviewDescription": "The 7080 and 7081 Generator Bars are medium-duty static charging electrodes designed to provide safe, controllable, and reliable electrostatic charge application for temporary adhesion processes. These compact generator bars are used in a wide range of industrial applications such as interleaving, labelling, pinning, wrapping, bag making, and in-mould labelling (IML).",
+    "overviewTitle": "30 kV Adhesion.\nSpark-Free Control.",
+    "overviewDescription": "The 7080 and 7081 Generator Bars are medium-duty static charging electrodes designed for temporary electrostatic adhesion in interleaving, labelling, pinning, wrapping, bag making, and in-mould labelling (IML). The 7081 pairs with 30 kV IONFIX™ generators for full control and feedback, while the 7080 supports older Fraser 7330 and 7324 generators.",
     "statCircles": [
       {
-        "value": "Extruded PV…",
-        "label": "Construction"
+        "value": "30 kV",
+        "label": "IONFIX™ Match"
       },
       {
-        "value": "Stay-sharp …",
-        "label": "Emitters"
+        "value": "10 / 5 mm",
+        "label": "Emitter Pitch"
       },
       {
-        "value": "20 × 45 mm",
-        "label": "Dimensions"
+        "value": "100 MΩ",
+        "label": "Safety Resist"
       },
       {
-        "value": "100 mm mini…",
-        "label": "Available Leng…"
+        "value": "100–4000mm",
+        "label": "Lengths"
       }
     ],
     "highlights": [
       {
-        "title": "Construction",
-        "description": "Extruded PVC with ABS end caps and epoxy resin"
+        "title": "7081 & 7080 Models",
+        "description": "7081 for 30 kV IONFIX™ Compact/Pro; 7080 for Fraser 7330/7324"
       },
       {
-        "title": "Emitters",
-        "description": "Stay-sharp alloy emitters at 10 mm pitch"
+        "title": "10 mm or 5 mm Pitch",
+        "description": "Standard 10 mm emitter pitch; optional T5 variant with 5 mm pitch"
       },
       {
-        "title": "Dimensions",
-        "description": "20 × 45 mm (W × H)"
+        "title": "100 MΩ Safety",
+        "description": "Resistively coupled stay-sharp emitters for spark-free operation"
       },
       {
-        "title": "Available Lengths",
-        "description": "100 mm minimum, then 100 mm increments up to 4000 mm"
+        "title": "100 mm to 4000 mm",
+        "description": "20 × 45 mm PVC/ABS bar in 100 mm steps (special 60 mm option)"
       },
       {
-        "title": "Active Length",
-        "description": "Overall length minus 70 mm"
+        "title": "Flexible Conduit",
+        "description": "2 m standard HV cable (up to 10 m) in flexible nylon conduit"
       },
       {
-        "title": "Special Option",
-        "description": "60 mm version available"
+        "title": "90° Exit Option",
+        "description": "Optional 90° cable exit configuration; CE certified"
       }
     ],
-    "diagramTitle": "Engineered Precision.\nStatic-Free Lines.",
+    "diagramTitle": "Uniform Charging.\nSpark-Free Adhesion.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Construction",
-        "description": "Extruded PVC with ABS end caps and epoxy resin"
+        "title": "7081 IONFIX™ Control",
+        "description": "Full operational control & feedback with 30 kV IONFIX™ Compact & Pro."
       },
       {
         "num": "02",
-        "title": "Emitters",
-        "description": "Stay-sharp alloy emitters at 10 mm pitch"
+        "title": "7080 Legacy Support",
+        "description": "Compatible with older Fraser 7330 and 7324 static generators."
       },
       {
         "num": "03",
-        "title": "Dimensions",
-        "description": "20 × 45 mm (W × H)"
+        "title": "10 mm / 5 mm Pitch",
+        "description": "Stay-sharp alloy emitters (T5 variant offers 5 mm pitch)."
       },
       {
         "num": "04",
-        "title": "Available Lengths",
-        "description": "100 mm minimum, then 100 mm increments up to 4000 mm"
+        "title": "100 MΩ Safety",
+        "description": "Epoxy-encapsulated body with 100 MΩ safety resistance."
       },
       {
         "num": "05",
-        "title": "Active Length",
-        "description": "Overall length minus 70 mm"
+        "title": "100–4000 mm Lengths",
+        "description": "20 × 45 mm profile (plus 60 mm option); 2 m HV cable (up to 10 m)."
       },
       {
         "num": "06",
-        "title": "Special Option",
-        "description": "60 mm version available"
+        "title": "Clean Dry Operation",
+        "description": "Rated 0 – 60 °C, 70% RH max in clean, dry, oil-free environments."
       }
     ],
     "benefitCards": [
       {
-        "title": "Web & Film Lines",
-        "description": "Eliminates static clinging, tearing, and winding defects on production lines."
+        "title": "In-Mould Labelling (IML)",
+        "description": "Reliable temporary electrostatic adhesion for IML robotics."
       },
       {
-        "title": "Printing & Converting",
-        "description": "Prevents ink misting, misregistration, and solvent spark hazards."
+        "title": "Bag Making & Wrapping",
+        "description": "Holds film edges and layers together cleanly during high-speed runs."
       },
       {
-        "title": "Plastics & Packaging",
-        "description": "Keeps sheets, bags, and moulded parts moving smoothly without jams."
+        "title": "Interleaving & Pinning",
+        "description": "Uniform charge distribution keeps stacked sheets and webs aligned."
       },
       {
-        "title": "Cleanroom & Pharma",
-        "description": "Maintains dust-free surfaces and compliant pharmaceutical packaging."
+        "title": "Labelling Applications",
+        "description": "Accurate temporary pinning of labels before final bonding."
       },
       {
-        "title": "Shockless Safety",
-        "description": "Engineered for safe continuous operation around operators and PLCs."
+        "title": "Spark-Free Safety",
+        "description": "100 MΩ resistive coupling and full epoxy encapsulation."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Supplied by Al Ghwasa with selection guidance across UAE & GCC."
+        "title": "Optional 90° Exit",
+        "description": "Flexible nylon conduit with 90° cable exit for tight mounts."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for Fraser 7080 / 7081 Generator Bar.",
+    "specsCalloutSubtitle": "Official specifications for the Fraser 7080 and 7081 Generator Bars.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "Extruded PVC with AB…",
-        "description": "Construction: Extruded PVC with ABS end caps and epoxy resin"
+        "value": "30 kV",
+        "description": "Compatible with IONFIX™ Compact & Pro (7081) and 7330/7324 (7080)"
       },
       {
         "badge": "Did you know?",
-        "value": "Stay-sharp alloy emi…",
-        "description": "Emitters: Stay-sharp alloy emitters at 10 mm pitch"
+        "value": "100 MΩ",
+        "description": "Safety resistance on stay-sharp alloy emitters for spark-free adhesion"
       },
       {
         "badge": "Did you know?",
-        "value": "20 × 45 mm (W × H)",
-        "description": "Dimensions: 20 × 45 mm (W × H)"
+        "value": "100–4000 mm",
+        "description": "Lengths in 100 mm steps (plus 60 mm special & 5 mm T5 pitch option)"
       }
     ],
     "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for Fraser 7080 / 7081 Generator Bar.",
+    "specsTableSubtitle": "Complete technical specifications for Fraser 7080 / 7081 Generator Bars.",
     "specifications": [
+      {
+        "parameter": "Equipment & Part No",
+        "value": "Generator Bar — 7080 / 7081 Generator Bars"
+      },
+      {
+        "parameter": "Manufacturer",
+        "value": "Fraser Anti-Static Techniques"
+      },
       {
         "parameter": "Construction",
         "value": "Extruded PVC with ABS end caps and epoxy resin"
       },
       {
         "parameter": "Emitters",
-        "value": "Stay-sharp alloy emitters at 10 mm pitch"
+        "value": "Stay-sharp alloy emitters at 10 mm pitch (5 mm pitch T5 variant available)"
       },
       {
         "parameter": "Dimensions",
@@ -3046,35 +3030,11 @@ export const FRASER_PRODUCTS: ProductItem[] = [
       },
       {
         "parameter": "Available Lengths",
-        "value": "100 mm minimum, then 100 mm increments up to 4000 mm"
-      },
-      {
-        "parameter": "Active Length",
-        "value": "Overall length minus 70 mm"
-      },
-      {
-        "parameter": "Special Option",
-        "value": "60 mm version available"
+        "value": "100 mm min, then 100 mm steps up to 4000 mm (60 mm special option; Active = overall minus 70 mm)"
       },
       {
         "parameter": "Cable",
-        "value": "2 m HV cable standard"
-      },
-      {
-        "parameter": "Max Cable Length",
-        "value": "Up to 10 m"
-      },
-      {
-        "parameter": "Cable Protection",
-        "value": "Flexible nylon conduit"
-      },
-      {
-        "parameter": "Minimum Bend Diameter",
-        "value": "100 mm"
-      },
-      {
-        "parameter": "Cable Termination",
-        "value": "HV connector"
+        "value": "2 m HV cable standard (up to 10 m); Flexible nylon conduit; 100 mm min bend diameter"
       },
       {
         "parameter": "Safety Resistance",
@@ -3082,180 +3042,184 @@ export const FRASER_PRODUCTS: ProductItem[] = [
       },
       {
         "parameter": "Operating Environment",
-        "value": "Clean, dry, oil-free environment"
+        "value": "Clean, dry, oil-free environment; 0 – 60 °C; 70% RH non-condensing max"
       },
       {
-        "parameter": "Operating Temperature",
-        "value": "0 – 60 °C"
+        "parameter": "Generator Compatibility",
+        "value": "7081: 30 kV IONFIX™ generators; 7080: Fraser 7330 and 7324 generators"
       },
       {
-        "parameter": "Humidity",
-        "value": "70 % rH non-condensing max"
+        "parameter": "Certification & Options",
+        "value": "CE; T5 Variant (5 mm pitch); 90° cable exit option"
       }
     ],
     "faqs": [
       {
-        "question": "What is the Fraser 7080 / 7081 Generator Bar used for?",
-        "answer": "The 7080 and 7081 Generator Bars are medium-duty static charging electrodes designed to provide safe, controllable, and reliable electrostatic charge application for temporary adhesion processes. These compact generator bars are used in a wide range of industrial applications such as interleaving, labelling, pinning, wrapping, bag making, and in-mould labelling (IML)."
+        "question": "What is the difference between 7080 and 7081?",
+        "answer": "The 7081 works with current 30 kV IONFIX™ generators with full control and feedback, while the 7080 is compatible with older Fraser 7330 and 7324 generators."
       },
       {
-        "question": "Does Al Ghwasa supply genuine Fraser Anti-Static equipment in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised distributor of Fraser Anti-Static Techniques across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "Is a finer emitter pitch available?",
+        "answer": "Yes, the T5 variant (7080-T5 / 7081-T5) provides a 5 mm emitter pitch instead of the standard 10 mm."
       }
     ]
   },
   {
     "slug": "7090-7095-static-pinners",
     "name": "7090 / 7095 Static Pinners",
-    "model": "Tungsten, resistively coupled",
+    "model": "7090 & 7095 Series",
     "brand": "Fraser Anti-Static Techniques",
     "brandSlug": "fraser-anti-static-techniques",
-    "categoryLabel": "Anti-Static & Surface Cleaning",
-    "heroBannerTitle": "Fraser Anti-Static Techniques — 7090 / 7095 Static Pinners",
+    "categoryLabel": "Anti-Static & Surface Cleaning · Static Pinning",
+    "heroBannerTitle": "Fraser 7090 / 7095 Compact Static Pinning Electrodes",
     "images": [
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/image3_rzqmux_uP3BED4m8.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/image3_rzqmux_uP3BED4m8.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/image3_rzqmux_uP3BED4m8.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/image3_rzqmux_uP3BED4m8.png"
     ],
-    "overviewTitle": "7090.\nBuilt for Control.",
-    "overviewDescription": "The 7090 and 7095 Static Pinners are compact electrostatic charging electrodes designed for precise pinning and adhesion of small areas and lightweight materials. Operating with 30 kV static generators, they are used in processes such as trim charging, edge pinning, label positioning, and in-mould labelling (IML). The design provides controlled, high-intensity electrostatic fields for consistent material holding and positioning.",
+    "overviewTitle": "30 kV Precision.\nTargeted Pinning.",
+    "overviewDescription": "The 7090 and 7095 Static Pinners are compact electrostatic charging electrodes designed for precise pinning and adhesion of small areas and lightweight materials. Operating with 30 kV IONFIX static generators, they deliver controlled high-intensity fields for trim charging, edge pinning, label positioning, and IML.",
     "statCircles": [
       {
         "value": "Up to 30 kV",
-        "label": "Operating Volt…"
+        "label": "Operating Volt"
       },
       {
-        "value": "Tungsten",
-        "label": "Emitter Type"
+        "value": "100 MΩ",
+        "label": "Shockless"
       },
       {
         "value": "5 mm",
-        "label": "Emitter Pitch"
+        "label": "7095 Pitch"
       },
       {
-        "value": "UL94 V-0 ra…",
-        "label": "Construction M…"
+        "value": "Up to 100°C",
+        "label": "HT Option"
       }
     ],
     "highlights": [
       {
-        "title": "Operating Voltage",
-        "description": "Up to 30 kV (with compatible generator)"
+        "title": "7090 Point Pinner",
+        "description": "Compact 20 mm diameter × 100 mm body with 3 tungsten emitters"
       },
       {
-        "title": "Emitter Type",
-        "description": "Tungsten, resistively coupled"
+        "title": "7095 Series Bars",
+        "description": "7095-4 (36mm), 7095-8 (56mm), 7095-12 (76mm) at 5 mm pitch"
       },
       {
-        "title": "Emitter Pitch",
-        "description": "5 mm (7095 series)"
+        "title": "100 MΩ Safety",
+        "description": "Resistively coupled tungsten emitters with 100 MΩ shockless safety"
       },
       {
-        "title": "Construction Materials",
-        "description": "UL94 V-0 rated encapsulated body"
+        "title": "UL94 V-0 Body",
+        "description": "Encapsulated UL94 V-0 rated body with 2 m HV cable in nylon conduit"
       },
       {
-        "title": "Cable",
-        "description": "2 m HV cable with protective nylon conduit"
+        "title": "High-Temp Variant",
+        "description": "7095-12 HT high-temperature version rated up to 100 °C"
       },
       {
-        "title": "Minimum Bend Radius",
-        "description": "100 mm"
+        "title": "30 kV IONFIX Ready",
+        "description": "Designed for 30 kV static generators in automated or manual setups"
       }
     ],
-    "diagramTitle": "Engineered Precision.\nStatic-Free Lines.",
+    "diagramTitle": "Focused Field.\nExact Positioning.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Operating Voltage",
-        "description": "Up to 30 kV (with compatible generator)"
+        "title": "7090 Point Electrode",
+        "description": "20 mm dia × 100 mm body (123.5 mm w/ connector) with 3 tungsten emitters."
       },
       {
         "num": "02",
-        "title": "Emitter Type",
-        "description": "Tungsten, resistively coupled"
+        "title": "7095-4 / 8 / 12 Variants",
+        "description": "36 mm (100g), 56 mm (120g), and 76 mm (140g) lengths at 5 mm pitch."
       },
       {
         "num": "03",
-        "title": "Emitter Pitch",
-        "description": "5 mm (7095 series)"
+        "title": "30 kV + 100 MΩ",
+        "description": "Up to 30 kV operating voltage with 100 MΩ shockless safety resistance."
       },
       {
         "num": "04",
-        "title": "Construction Materials",
-        "description": "UL94 V-0 rated encapsulated body"
+        "title": "UL94 V-0 Encapsulated",
+        "description": "Flame-retardant encapsulated body; 2 m HV cable (100 mm bend radius)."
       },
       {
         "num": "05",
-        "title": "Cable",
-        "description": "2 m HV cable with protective nylon conduit"
+        "title": "Up to 100 °C Option",
+        "description": "Standard up to 60 °C; 7095-12 HT variant operates up to 100 °C."
       },
       {
         "num": "06",
-        "title": "Minimum Bend Radius",
-        "description": "100 mm"
+        "title": "CE Certified",
+        "description": "Clean, dry, oil-free operation for automated and manual pinning."
       }
     ],
     "benefitCards": [
       {
-        "title": "Web & Film Lines",
-        "description": "Eliminates static clinging, tearing, and winding defects on production lines."
+        "title": "In-Mould Labelling (IML)",
+        "description": "High-intensity localised pinning holds labels inside moulds."
       },
       {
-        "title": "Printing & Converting",
-        "description": "Prevents ink misting, misregistration, and solvent spark hazards."
+        "title": "Edge & Trim Pinning",
+        "description": "Precisely pins film edges and trims on converting machinery."
       },
       {
-        "title": "Plastics & Packaging",
-        "description": "Keeps sheets, bags, and moulded parts moving smoothly without jams."
+        "title": "Label Positioning",
+        "description": "Consistent electrostatic holding for lightweight packaging labels."
       },
       {
-        "title": "Cleanroom & Pharma",
-        "description": "Maintains dust-free surfaces and compliant pharmaceutical packaging."
+        "title": "Robotic End-of-Arm",
+        "description": "Compact 100–140 g weights mount easily on automated robot heads."
+      },
+      {
+        "title": "High-Temp Moulds",
+        "description": "7095-12 HT option withstands elevated process temperatures up to 100 °C."
       },
       {
         "title": "Shockless Safety",
-        "description": "Engineered for safe continuous operation around operators and PLCs."
-      },
-      {
-        "title": "GCC Technical Support",
-        "description": "Supplied by Al Ghwasa with selection guidance across UAE & GCC."
+        "description": "100 MΩ resistive coupling protects operators and machinery."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for Fraser 7090 / 7095 Static Pinners.",
+    "specsCalloutSubtitle": "Official specifications for Fraser 7090 and 7095 Static Pinning Electrodes.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "Up to 30 kV (with co…",
-        "description": "Operating Voltage: Up to 30 kV (with compatible generator)"
+        "value": "30 kV",
+        "description": "High-intensity charging with 100 MΩ resistance for shockless pinning"
       },
       {
         "badge": "Did you know?",
-        "value": "Tungsten",
-        "description": "Emitter Type: Tungsten, resistively coupled"
+        "value": "7090 & 7095",
+        "description": "Tubular 20 mm point pinner and 36 / 56 / 76 mm short-range electrodes"
       },
       {
         "badge": "Did you know?",
-        "value": "5 mm (7095 series)",
-        "description": "Emitter Pitch: 5 mm (7095 series)"
+        "value": "Up to 100 °C",
+        "description": "High-temperature 7095-12 HT version available for hot process zones"
       }
     ],
     "specsTableTitle": "The Specifications",
     "specsTableSubtitle": "Complete technical specifications for Fraser 7090 / 7095 Static Pinners.",
     "specifications": [
       {
+        "parameter": "Equipment & Part No",
+        "value": "Static Charging / Pinning Electrodes — 7090 / 7095 Static Pinners"
+      },
+      {
+        "parameter": "Manufacturer",
+        "value": "Fraser Anti-Static Techniques"
+      },
+      {
         "parameter": "Operating Voltage",
-        "value": "Up to 30 kV (with compatible generator)"
+        "value": "Up to 30 kV (with compatible IONFIX generator)"
       },
       {
-        "parameter": "Emitter Type",
-        "value": "Tungsten, resistively coupled"
-      },
-      {
-        "parameter": "Emitter Pitch",
-        "value": "5 mm (7095 series)"
+        "parameter": "Emitter Type & Pitch",
+        "value": "Tungsten, resistively coupled; 5 mm pitch (7095 series)"
       },
       {
         "parameter": "Construction Materials",
@@ -3263,23 +3227,23 @@ export const FRASER_PRODUCTS: ProductItem[] = [
       },
       {
         "parameter": "Cable",
-        "value": "2 m HV cable with protective nylon conduit"
-      },
-      {
-        "parameter": "Minimum Bend Radius",
-        "value": "100 mm"
+        "value": "2 m HV cable with protective nylon conduit (100 mm min bend radius)"
       },
       {
         "parameter": "Electrical Safety",
         "value": "100 MΩ resistance for shockless operation"
       },
       {
-        "parameter": "Operating Temperature",
-        "value": "Up to 60 °C"
+        "parameter": "7090 Dimensions",
+        "value": "20 mm diameter × 100 mm body (123.5 mm w/ connector); 3 tungsten emitters"
       },
       {
-        "parameter": "Environmental Requirement",
-        "value": "Clean, dry, oil-free environment"
+        "parameter": "7095 Variants",
+        "value": "7095-4: 36 mm (100 g); 7095-8: 56 mm (120 g); 7095-12: 76 mm (140 g, HT up to 100 °C)"
+      },
+      {
+        "parameter": "Operating Temperature",
+        "value": "Up to 60 °C (7095-12 HT up to 100 °C) in clean, dry, oil-free environment"
       },
       {
         "parameter": "Certification",
@@ -3288,224 +3252,212 @@ export const FRASER_PRODUCTS: ProductItem[] = [
     ],
     "faqs": [
       {
-        "question": "What is the Fraser 7090 / 7095 Static Pinners used for?",
-        "answer": "The 7090 and 7095 Static Pinners are compact electrostatic charging electrodes designed for precise pinning and adhesion of small areas and lightweight materials. Operating with 30 kV static generators, they are used in processes such as trim charging, edge pinning, label positioning, and in-mould labelling (IML). The design provides controlled, high-intensity electrostatic fields for consistent material holding and positioning."
+        "question": "What are the differences between 7090 and 7095?",
+        "answer": "The 7090 is a compact tubular point pinner (20 mm dia × 100 mm) with 3 emitters, while the 7095 series offers 36 mm, 56 mm, and 76 mm linear electrodes at 5 mm pitch."
       },
       {
-        "question": "Does Al Ghwasa supply genuine Fraser Anti-Static equipment in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised distributor of Fraser Anti-Static Techniques across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "Is there a high-temperature option?",
+        "answer": "Yes, the 7095-12 HT variant is rated for temperatures up to 100 °C."
       }
     ]
   },
   {
     "slug": "1100-1100-s-static-eliminators",
     "name": "1100 / 1100-S Static Eliminators",
-    "model": "AC ionisation system",
+    "model": "1100 / 1100-S",
     "brand": "Fraser Anti-Static Techniques",
     "brandSlug": "fraser-anti-static-techniques",
-    "categoryLabel": "Anti-Static & Surface Cleaning",
-    "heroBannerTitle": "Fraser Anti-Static Techniques — 1100 / 1100-S Static Eliminators",
+    "categoryLabel": "Anti-Static & Surface Cleaning · Compact AC Bars",
+    "heroBannerTitle": "Fraser 1100 / 1100-S Compact Short-Range AC Static Eliminators",
     "images": [
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_02_26_15_PM_j6bjao_Ru1JYahli.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_02_28_56_PM_deohqg_BYCzPngcV.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_02_32_23_PM_isq5i1_HL5sozXup.png"
     ],
-    "overviewTitle": "1100.\nBuilt for Control.",
-    "overviewDescription": "AC Static Eliminator Bar 1100 / 1100-S is a compact short-range ionisation system designed for efficient static neutralisation in space-restricted industrial applications. The resistively coupled design provides stable ion output with shockproof operation, making it suitable for web and sheet processing systems requiring reliable static control in compact installation areas.",
+    "overviewTitle": "Ultra-Slim 14 mm.\nISO Class 4 Clean.",
+    "overviewDescription": "AC Static Eliminator Bar 1100 / 1100-S is a compact short-range ionisation system (20–100 mm) designed for space-restricted web and sheet applications. Its resistively coupled design delivers stable AC ion output with shockproof operation, IP66 protection, and ISO Class 4 cleanroom compatibility.",
     "statCircles": [
       {
-        "value": "AC ionisati…",
-        "label": "Ionisation Type"
+        "value": "5.5–6 kV",
+        "label": "Power Unit"
       },
       {
-        "value": "5.5 – 6 kV …",
-        "label": "Operating Volt…"
+        "value": "20–100 mm",
+        "label": "Range"
       },
       {
-        "value": "20 – 100 mm",
-        "label": "Operating Dist…"
+        "value": "IP66",
+        "label": "Protection"
       },
       {
-        "value": "Anodised al…",
-        "label": "Construction M…"
+        "value": "ISO Class 4",
+        "label": "Cleanroom"
       }
     ],
     "highlights": [
       {
-        "title": "Ionisation Type",
-        "description": "AC ionisation system"
+        "title": "Ultra-Compact Profile",
+        "description": "1100: 14.0 × 17.2 mm; 1100-S: 14.0 × 19.9 mm (0.45 kg/m)"
       },
       {
-        "title": "Operating Voltage",
-        "description": "5.5 – 6 kV power unit required"
+        "title": "ISO Class 4 Cleanroom",
+        "description": "Certified for ultra-clean semiconductor, pharma & medical lines"
       },
       {
-        "title": "Operating Distance",
-        "description": "20 – 100 mm (optimal ≤ 50 mm)"
+        "title": "IP66 Sealed Protection",
+        "description": "Anodised aluminium, epoxy resin, and ABS construction"
       },
       {
-        "title": "Construction Material",
-        "description": "Anodised aluminium, epoxy resin, ABS"
+        "title": "Shockproof < 50 µA",
+        "description": "Resistively coupled hardened emitters limit current below 50 µA"
       },
       {
-        "title": "Emitter Type Hardened",
-        "description": "long-life emitters"
+        "title": "60 mm to 3000 mm",
+        "description": "Wide length range (active length = overall length minus 20 mm)"
       },
       {
-        "title": "Safety Design",
-        "description": "Resistively coupled, shockproof operation"
+        "title": "Fixed or Sliding Studs",
+        "description": "Fixed studs (1100) or adjustable sliding studs (1100-S)"
       }
     ],
-    "diagramTitle": "Engineered Precision.\nStatic-Free Lines.",
+    "diagramTitle": "Slim Footprint.\nShockproof Output.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Ionisation Type",
-        "description": "AC ionisation system"
+        "title": "14 mm Slim Width",
+        "description": "Fits tight roller and nip spaces (14×17.2 mm or 14×19.9 mm)."
       },
       {
         "num": "02",
-        "title": "Operating Voltage",
-        "description": "5.5 – 6 kV power unit required"
+        "title": "20–100 mm Distance",
+        "description": "Short-range AC ionisation with optimal performance at ≤50 mm."
       },
       {
         "num": "03",
-        "title": "Operating Distance",
-        "description": "20 – 100 mm (optimal ≤ 50 mm)"
+        "title": "5.5–6 kV Power Unit",
+        "description": "2 m Hi-Flex 30 kV screened cable (70 mm bend radius) to HP unit."
       },
       {
         "num": "04",
-        "title": "Construction Material",
-        "description": "Anodised aluminium, epoxy resin, ABS"
+        "title": "Shockproof < 50 µA",
+        "description": "5 mA max unit limit; internal safety resistance limits < 50 µA."
       },
       {
         "num": "05",
-        "title": "Emitter Type Hardened",
-        "description": "long-life emitters"
+        "title": "IP66 & ISO Class 4",
+        "description": "Up to 60 °C and 70% RH non-condensing; CE certified."
       },
       {
         "num": "06",
-        "title": "Safety Design",
-        "description": "Resistively coupled, shockproof operation"
+        "title": "60–3000 mm Lengths",
+        "description": "Hardened long-life emitters with fixed (1100) or sliding (1100-S) studs."
       }
     ],
     "benefitCards": [
       {
-        "title": "Web & Film Lines",
-        "description": "Eliminates static clinging, tearing, and winding defects on production lines."
+        "title": "Space-Restricted Frames",
+        "description": "14 mm narrow profile fits where larger ionising bars cannot."
       },
       {
-        "title": "Printing & Converting",
-        "description": "Prevents ink misting, misregistration, and solvent spark hazards."
+        "title": "Cleanroom Processing",
+        "description": "ISO Class 4 compatibility for medical, pharma, and electronics."
       },
       {
-        "title": "Plastics & Packaging",
-        "description": "Keeps sheets, bags, and moulded parts moving smoothly without jams."
+        "title": "Web & Sheet Lines",
+        "description": "Stable static neutralisation on narrow slitters, printers, and folders."
       },
       {
-        "title": "Cleanroom & Pharma",
-        "description": "Maintains dust-free surfaces and compliant pharmaceutical packaging."
+        "title": "Easy Stud Mounting",
+        "description": "Choose fixed mounting studs (1100) or adjustable studs (1100-S)."
       },
       {
-        "title": "Shockless Safety",
-        "description": "Engineered for safe continuous operation around operators and PLCs."
+        "title": "IP66 Durability",
+        "description": "Fully epoxy-potted electronics resist dust and plant moisture."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Supplied by Al Ghwasa with selection guidance across UAE & GCC."
+        "title": "Shockproof Safety",
+        "description": "Internal safety resistance limits emitter current below 50 µA."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for Fraser 1100 / 1100-S Static Eliminators.",
+    "specsCalloutSubtitle": "Official specifications for the Fraser 1100 / 1100-S Compact AC Static Eliminators.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "AC ionisation system",
-        "description": "Ionisation Type: AC ionisation system"
+        "value": "ISO Class 4",
+        "description": "Cleanroom compatible with IP66 protection in a slim 14 mm wide profile"
       },
       {
         "badge": "Did you know?",
-        "value": "5.5 – 6 kV power uni…",
-        "description": "Operating Voltage: 5.5 – 6 kV power unit required"
+        "value": "< 50 µA",
+        "description": "Internal safety resistance limits emitter current for shockproof operation"
       },
       {
         "badge": "Did you know?",
-        "value": "20 – 100 mm (optimal…",
-        "description": "Operating Distance: 20 – 100 mm (optimal ≤ 50 mm)"
+        "value": "60–3000 mm",
+        "description": "Compact lengths (0.45 kg/m) with active length = overall minus 20 mm"
       }
     ],
     "specsTableTitle": "The Specifications",
     "specsTableSubtitle": "Complete technical specifications for Fraser 1100 / 1100-S Static Eliminators.",
     "specifications": [
       {
-        "parameter": "Ionisation Type",
-        "value": "AC ionisation system"
+        "parameter": "Equipment & Part No",
+        "value": "Static Eliminator Bar — 1100 / 1100-S"
       },
       {
-        "parameter": "Operating Voltage",
-        "value": "5.5 – 6 kV power unit required"
+        "parameter": "Manufacturer",
+        "value": "Fraser Anti-Static Techniques"
+      },
+      {
+        "parameter": "Ionisation Type & Voltage",
+        "value": "AC ionisation system; 5.5 – 6 kV Fraser power unit required"
       },
       {
         "parameter": "Operating Distance",
         "value": "20 – 100 mm (optimal ≤ 50 mm)"
       },
       {
-        "parameter": "Construction Material",
-        "value": "Anodised aluminium, epoxy resin, ABS"
-      },
-      {
-        "parameter": "Emitter Type Hardened",
-        "value": "long-life emitters"
+        "parameter": "Construction & Emitters",
+        "value": "Anodised aluminium, epoxy resin, ABS; Hardened long-life emitters"
       },
       {
         "parameter": "Safety Design",
-        "value": "Resistively coupled, shockproof operation"
+        "value": "Resistively coupled, shockproof (<50 µA limit; 5 mA max from unit)"
       },
       {
-        "parameter": "Current Limitation",
-        "value": "5 mA max from power unit"
+        "parameter": "Protection & Cleanroom",
+        "value": "IP66; ISO Class 4 Cleanroom Compatibility; CE Certified"
       },
       {
-        "parameter": "Internal Safety Resistance",
-        "value": "Limits current below 50 μA"
+        "parameter": "Operating Limits",
+        "value": "Up to 60 °C; Up to 70% RH non-condensing"
       },
       {
-        "parameter": "Protection Rating",
-        "value": "IP66"
+        "parameter": "Dimensions",
+        "value": "1100: 14.0 × 17.2 mm; 1100-S: 14.0 × 19.9 mm (W × H)"
       },
       {
-        "parameter": "Operating Temperature",
-        "value": "Up to 60 °C"
+        "parameter": "Length Range & Weight",
+        "value": "60 mm to 3000 mm (Active = overall minus 20 mm); 0.45 kg/m"
       },
       {
-        "parameter": "Humidity",
-        "value": "Up to 70% RH non-condensing"
+        "parameter": "Cable",
+        "value": "Hi-Flex 30 kV screened cable; 70 mm bend radius; 2 m standard"
       },
       {
-        "parameter": "Dimensions (1100)",
-        "value": "14.0 mm x 17.2 mm (W x H)"
-      },
-      {
-        "parameter": "Dimensions (1100-S)",
-        "value": "14.0 mm x 19.9 mm (W x H)"
-      },
-      {
-        "parameter": "Length Range",
-        "value": "60 mm to 3000 mm"
-      },
-      {
-        "parameter": "Active Length",
-        "value": "Overall length minus 20 mm"
+        "parameter": "Mounting Options",
+        "value": "Fixed studs (1100) or adjustable studs (1100-S)"
       }
     ],
     "faqs": [
       {
-        "question": "What is the Fraser 1100 / 1100-S Static Eliminators used for?",
-        "answer": "AC Static Eliminator Bar 1100 / 1100-S is a compact short-range ionisation system designed for efficient static neutralisation in space-restricted industrial applications. The resistively coupled design provides stable ion output with shockproof operation, making it suitable for web and sheet processing systems requiring reliable static control in compact installation areas."
+        "question": "What is the difference between 1100 and 1100-S?",
+        "answer": "The 1100 has fixed mounting studs (14.0 × 17.2 mm), while the 1100-S has adjustable sliding studs (14.0 × 19.9 mm)."
       },
       {
-        "question": "Does Al Ghwasa supply genuine Fraser Anti-Static equipment in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised distributor of Fraser Anti-Static Techniques across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "Is the 1100 suitable for cleanrooms?",
+        "answer": "Yes, it is ISO Class 4 cleanroom compatible and IP66 sealed."
       }
     ]
   },
@@ -3725,212 +3677,192 @@ export const FRASER_PRODUCTS: ProductItem[] = [
   {
     "slug": "4125-ionised-air-gun",
     "name": "4125 Ionised Air Gun",
-    "model": "External AC ionisation",
+    "model": "4125",
     "brand": "Fraser Anti-Static Techniques",
     "brandSlug": "fraser-anti-static-techniques",
-    "categoryLabel": "Anti-Static & Surface Cleaning",
-    "heroBannerTitle": "Fraser Anti-Static Techniques — 4125 Ionised Air Gun",
+    "categoryLabel": "Anti-Static & Surface Cleaning · Ionised Air Guns",
+    "heroBannerTitle": "Fraser 4125 High-Thrust Ergonomic Ionised Air Gun",
     "images": [
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_08_07_02_PM_uox5ya_yGaaAulIR.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_08_08_59_PM_hxipwu_eiC6gVKPs.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_23_2026_08_10_33_PM_g7kwxc_qHpVaIDBL.png"
     ],
-    "overviewTitle": "4125 Ionised Air Gun.\nBuilt for Control.",
-    "overviewDescription": "4125 Ionised Air Gun is a high-performance industrial cleaning and static elimination device designed for removing dust, contaminants, and electrostatic charges from components and surfaces. It combines powerful ionisation with amplified compressed air flow to provide efficient cleaning performance with low air consumption and shockless operation.",
+    "overviewTitle": "5.2 N Thrust.\n20:1 Amplification.",
+    "overviewDescription": "The 4125 Ionised Air Gun is a high-performance industrial cleaning and static elimination device designed for removing dust, contaminants, and electrostatic charges from components and surfaces. It combines 5.5–6 kV AC ionisation with 20:1 compressed air amplification for high-thrust, shockless, OSHA-compliant cleaning.",
     "statCircles": [
       {
-        "value": "5.5 – 6 kV",
-        "label": "Ionisation Vol…"
+        "value": "20 : 1",
+        "label": "Amplification"
       },
       {
-        "value": "External AC…",
-        "label": "Ionisation Type"
+        "value": "5.2 N",
+        "label": "Thrust @ 5 Bar"
       },
       {
-        "value": "20:1",
-        "label": "Air Amplificat…"
+        "value": "ISO Class 6",
+        "label": "Cleanroom"
       },
       {
-        "value": "10 Bar",
-        "label": "Maximum Air Pr…"
+        "value": "OSHA",
+        "label": "Compliant"
       }
     ],
     "highlights": [
       {
-        "title": "Ionisation Voltage",
-        "description": "5.5 – 6 kV"
+        "title": "20:1 Air Amplification",
+        "description": "560 l/min at 5 Bar typical working pressure (10 Bar max)"
       },
       {
-        "title": "Ionisation Type",
-        "description": "External AC ionisation"
+        "title": "5.2 N High Thrust",
+        "description": "5.2 N thrust performance at 100 mm distance and 5 Bar"
       },
       {
-        "title": "Air Amplification Ratio",
-        "description": "20:1"
+        "title": "Ergonomic & Modular",
+        "description": "Full-hand trigger reduces fatigue; modular replaceable parts"
       },
       {
-        "title": "Maximum Air Pressure",
-        "description": "10 Bar"
+        "title": "Stainless & PTFE Head",
+        "description": "Stainless steel and PTFE ionisation head with aluminium nozzle"
       },
       {
-        "title": "Typical Working Pressure",
-        "description": "5 Bar"
+        "title": "Shockless & OSHA Safe",
+        "description": "Shockless operation, OSHA compliant, 74 dBA at 5 Bar, CE"
       },
       {
-        "title": "Air Consumption",
-        "description": "560 l/min at 5 Bar"
+        "title": "1 to 4 Guns Per Unit",
+        "description": "Operates 1 to 4 guns from a Fraser 5.5/6 kV HP Power Unit"
       }
     ],
-    "diagramTitle": "Engineered Precision.\nStatic-Free Lines.",
+    "diagramTitle": "Ergonomic Power.\nModular Design.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Ionisation Voltage",
-        "description": "5.5 – 6 kV"
+        "title": "5.5–6 kV AC Ionisation",
+        "description": "External AC ionisation powered by Fraser 5.5 kV / 6 kV units."
       },
       {
         "num": "02",
-        "title": "Ionisation Type",
-        "description": "External AC ionisation"
+        "title": "5.2 N / 20:1 Thrust",
+        "description": "560 l/min at 5 Bar (max 10 Bar) with clean dry compressed air."
       },
       {
         "num": "03",
-        "title": "Air Amplification Ratio",
-        "description": "20:1"
+        "title": "Top / Bottom Air Feed",
+        "description": "1/4\" BSP threaded connection with 8 mm OD push-fit (min 6 mm ID)."
       },
       {
         "num": "04",
-        "title": "Maximum Air Pressure",
-        "description": "10 Bar"
+        "title": "SS / PTFE / Aluminium",
+        "description": "Stainless steel & PTFE head, aluminium nozzle, Hi-Flex HT cable."
       },
       {
         "num": "05",
-        "title": "Typical Working Pressure",
-        "description": "5 Bar"
+        "title": "3m / 5m / 7m / 10m Cable",
+        "description": "Robot cable test standard 9560 ETE 014800; ISO Class 6 cleanroom."
       },
       {
         "num": "06",
-        "title": "Air Consumption",
-        "description": "560 l/min at 5 Bar"
+        "title": "OSHA & 74 dBA",
+        "description": "Shockless operation at 74 dBA (5 Bar); up to 4 guns per power unit."
       }
     ],
     "benefitCards": [
       {
-        "title": "Web & Film Lines",
-        "description": "Eliminates static clinging, tearing, and winding defects on production lines."
+        "title": "Mouldings & Plastics",
+        "description": "Rapidly neutralises and blows dust off injection-moulded parts."
       },
       {
-        "title": "Printing & Converting",
-        "description": "Prevents ink misting, misregistration, and solvent spark hazards."
+        "title": "Graphics & Lenses",
+        "description": "Static-free surface cleaning for lenses, mirrors, and optical parts."
       },
       {
-        "title": "Plastics & Packaging",
-        "description": "Keeps sheets, bags, and moulded parts moving smoothly without jams."
+        "title": "Automotive Components",
+        "description": "High-thrust pre-paint cleaning of automotive body and trim parts."
       },
       {
-        "title": "Cleanroom & Pharma",
-        "description": "Maintains dust-free surfaces and compliant pharmaceutical packaging."
+        "title": "Electronic Assemblies",
+        "description": "ISO Class 6 cleanroom compatible dust and charge removal."
       },
       {
-        "title": "Shockless Safety",
-        "description": "Engineered for safe continuous operation around operators and PLCs."
+        "title": "Multi-Gun Stations",
+        "description": "Supports 1 to 4 air guns from a single Fraser HP Power Unit."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Supplied by Al Ghwasa with selection guidance across UAE & GCC."
+        "title": "Robotic Integration",
+        "description": "Robot-tested Hi-Flex HT cable (9560 ETE 014800) in 3–10 m lengths."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for Fraser 4125 Ionised Air Gun.",
+    "specsCalloutSubtitle": "Official technical specifications for the Fraser 4125 Ionised Air Gun.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "5.5 – 6 kV",
-        "description": "Ionisation Voltage: 5.5 – 6 kV"
+        "value": "5.2 N @ 5 Bar",
+        "description": "High-thrust cleaning performance with 20:1 air amplification ratio"
       },
       {
         "badge": "Did you know?",
-        "value": "External AC ionisation",
-        "description": "Ionisation Type: External AC ionisation"
+        "value": "ISO Class 6",
+        "description": "Cleanroom compatible, OSHA compliant, shockless 74 dBA operation"
       },
       {
         "badge": "Did you know?",
-        "value": "20:1",
-        "description": "Air Amplification Ratio: 20:1"
+        "value": "Up to 4 Guns",
+        "description": "Can run 1 to 4 guns from a single Fraser 5.5 kV / 6 kV HP Power Unit"
       }
     ],
     "specsTableTitle": "The Specifications",
     "specsTableSubtitle": "Complete technical specifications for Fraser 4125 Ionised Air Gun.",
     "specifications": [
       {
-        "parameter": "Ionisation Voltage",
-        "value": "5.5 – 6 kV"
+        "parameter": "Equipment & Part No",
+        "value": "Ionised Air Gun — 4125"
       },
       {
-        "parameter": "Ionisation Type",
-        "value": "External AC ionisation"
+        "parameter": "Manufacturer",
+        "value": "Fraser Anti-Static Techniques"
       },
       {
-        "parameter": "Air Amplification Ratio",
-        "value": "20:1"
+        "parameter": "Ionisation Type & Voltage",
+        "value": "External AC ionisation; 5.5 – 6 kV (Fraser 5.5/6 kV Power Units)"
       },
       {
-        "parameter": "Maximum Air Pressure",
-        "value": "10 Bar"
+        "parameter": "Air Amplification & Thrust",
+        "value": "20:1 ratio; 5.2 N at 100 mm distance and 5 Bar"
       },
       {
-        "parameter": "Typical Working Pressure",
-        "value": "5 Bar"
+        "parameter": "Air Pressure & Flow",
+        "value": "5 Bar typical (10 Bar max); 560 l/min at 5 Bar (Clean & dry air)"
       },
       {
-        "parameter": "Air Consumption",
-        "value": "560 l/min at 5 Bar"
+        "parameter": "Air Connection & Fitting",
+        "value": "1/4” BSP threaded (top or bottom feed); 8 mm OD push-fit (min 6 mm ID pipe)"
       },
       {
-        "parameter": "Air Connection",
-        "value": "1/4” BSP threaded connection"
+        "parameter": "Materials",
+        "value": "Stainless steel & PTFE head; Aluminium nozzle; Plastic body"
       },
       {
-        "parameter": "Air Fitting",
-        "value": "8 mm OD push-fit fitting"
+        "parameter": "Cable Type & Lengths",
+        "value": "Hi-Flex HT cable (3 m, 5 m, 7 m, 10 m); Robot test 9560 ETE 014800"
       },
       {
-        "parameter": "Recommended Supply Pipe",
-        "value": "Minimum 6 mm ID"
+        "parameter": "Safety & Noise",
+        "value": "Shockless operation, OSHA compliant; 74 dBA at 5 Bar"
       },
       {
-        "parameter": "Thrust Performance",
-        "value": "5.2 N at 100 mm distance and 5 Bar"
-      },
-      {
-        "parameter": "Construction",
-        "value": "Stainless steel, PTFE, aluminium, plastic"
-      },
-      {
-        "parameter": "Ionisation Head Material",
-        "value": "Stainless steel and PTFE"
-      },
-      {
-        "parameter": "Nozzle Material",
-        "value": "Aluminium"
-      },
-      {
-        "parameter": "Cable Type",
-        "value": "Hi-Flex HT cable"
-      },
-      {
-        "parameter": "Standard Cable Lengths",
-        "value": "3 m, 5 m, 7 m, 10 m"
+        "parameter": "Cleanroom & Certification",
+        "value": "ISO Class 6; CE Certified"
       }
     ],
     "faqs": [
       {
-        "question": "What is the Fraser 4125 Ionised Air Gun used for?",
-        "answer": "4125 Ionised Air Gun is a high-performance industrial cleaning and static elimination device designed for removing dust, contaminants, and electrostatic charges from components and surfaces. It combines powerful ionisation with amplified compressed air flow to provide efficient cleaning performance with low air consumption and shockless operation."
+        "question": "How many 4125 air guns can run on one power unit?",
+        "answer": "A single Fraser HP Power Unit can operate one to four 4125 Ionised Air Guns."
       },
       {
-        "question": "Does Al Ghwasa supply genuine Fraser Anti-Static equipment in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised distributor of Fraser Anti-Static Techniques across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "What cable lengths and air connections are supported?",
+        "answer": "Standard Hi-Flex HT cables come in 3 m, 5 m, 7 m, and 10 m lengths, with top or bottom 1/4\" BSP / 8 mm push-fit air feed."
       }
     ]
   },
