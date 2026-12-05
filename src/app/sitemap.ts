@@ -43,6 +43,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    {
+      url: `${siteUrl}/detection-table`,
+      lastModified: "2026-12-05",
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
   ];
 
   const brandRoutes: MetadataRoute.Sitemap = BRANDS.map((brand) => ({
