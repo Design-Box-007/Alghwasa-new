@@ -68,6 +68,9 @@ export function SiteHeader() {
     if (item.href === "/contact" || item.label === "Contact Us") {
       return pathname.startsWith("/contact");
     }
+    if (item.href === "/detection-table" || item.label === "Find the right tube") {
+      return pathname.startsWith("/detection-table");
+    }
     if (item.href === "/#about") {
       return pathname.startsWith("/about");
     }

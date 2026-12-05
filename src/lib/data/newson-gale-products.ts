@@ -1558,147 +1558,155 @@ export const NG_PRODUCTS: ProductItem[] = [
   {
     "slug": "earth-rite-plus",
     "name": "Earth-Rite® PLUS",
-    "model": "Newson Gale",
+    "model": "Earth-Rite® II PLUS",
     "brand": "Newson Gale",
     "brandSlug": "newson-gale",
-    "categoryLabel": "Static Grounding & Bonding",
-    "heroBannerTitle": "Newson Gale — Earth-Rite® PLUS",
+    "categoryLabel": "Static Grounding and Bonding Solutions · Earth Rite",
+    "heroBannerTitle": "Newson Gale — Earth-Rite® II PLUS Static Grounding System",
     "images": [
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_02_20_52_PM_k5tj3h_CknVoxiLt.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_02_20_52_PM_k5tj3h_CknVoxiLt.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_02_20_52_PM_k5tj3h_CknVoxiLt.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_02_20_52_PM_k5tj3h_CknVoxiLt.png"
     ],
-    "overviewTitle": "Earth-Rite® PLUS.\nBuilt for Safety.",
+    "overviewTitle": "Earth-Rite® II PLUS.\nInterlocked Grounding.",
     "overviewDescription": "The Earth-Rite® II PLUS is a static grounding system designed for interlocked grounding control during loading and unloading of railcars, skids, drums, and IBCs. It provides verified grounding before process operation is enabled, supporting safe transfer of conductive equipment in hazardous areas.",
     "statCircles": [
       {
-        "value": "115 V or 23…",
-        "label": "Power Supply"
+        "value": "≤ 10 Ω",
+        "label": "Loop Resistance"
       },
       {
-        "value": "10 watt",
+        "value": "IP66 / 4X",
+        "label": "Ingress Rating"
+      },
+      {
+        "value": "CoF / CoL",
+        "label": "Operating Mode"
+      },
+      {
+        "value": "10 W",
         "label": "Power Rating"
-      },
-      {
-        "value": "-40°F to +1…",
-        "label": "Ambient Temper…"
-      },
-      {
-        "value": "Type 4X",
-        "label": "Ingress Protec…"
       }
     ],
     "highlights": [
       {
-        "title": "Power Supply",
-        "description": "115 V or 230 V AC, 50-60 Hz 12 V or 24 V DC"
+        "title": "Interlocked Grounding",
+        "description": "Interlocked static grounding for loading and unloading operations"
       },
       {
-        "title": "Power Rating",
-        "description": "10 watt"
+        "title": "Multi-Equipment Support",
+        "description": "Supports railcar, drum, skid, and IBC applications in hazardous locations"
       },
       {
-        "title": "Ambient Temperature Range",
-        "description": "-40°F to +122°F"
+        "title": "Continuous Verification",
+        "description": "Continuous verification of grounding connection (≤10 Ohm ±10%)"
       },
       {
-        "title": "Ingress Protection",
-        "description": "Type 4X (IP 66)"
+        "title": "Process Permissive Output",
+        "description": "2 off dry contacts (250V AC 5A / 30V DC 2A) for equipment control"
       },
       {
-        "title": "Weight",
-        "description": "9.9 lbs (4.5 kg) nett"
+        "title": "CoF / CoL Procedure",
+        "description": "Supports \"Clamp On First / Clamp Off Last\" operating procedure"
       },
       {
-        "title": "Construction",
-        "description": "Copper-free cast aluminium"
+        "title": "Rugged Construction",
+        "description": "Copper-free cast aluminium & GRP with carbon loading, IP66 / Type 4X"
       }
     ],
     "diagramTitle": "Engineered Grounding.\nBuilt to Protect.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Power Supply",
-        "description": "115 V or 230 V AC, 50-60 Hz 12 V or 24 V DC"
+        "title": "Power & Rating",
+        "description": "115 V or 230 V AC (50-60 Hz), 12 V or 24 V DC supply at 10 watt power rating."
       },
       {
         "num": "02",
-        "title": "Power Rating",
-        "description": "10 watt"
+        "title": "Intrinsically Safe Loop",
+        "description": "Intrinsically safe monitoring circuit verifying loop resistance ≤10 Ohm (±10%)."
       },
       {
         "num": "03",
-        "title": "Ambient Temperature Range",
-        "description": "-40°F to +122°F"
+        "title": "Output Relay Contacts",
+        "description": "2 off dry contacts: 250 V AC 5 A (500 VA max) / 30 V DC 2 A (60 W max resistive)."
       },
       {
         "num": "04",
-        "title": "Ingress Protection",
-        "description": "Type 4X (IP 66)"
+        "title": "304 SS 2-Pole Clamp",
+        "description": "Quick-connect 2-pole clamp with tungsten carbide teeth and stainless steel (304) body."
       },
       {
         "num": "05",
-        "title": "Weight",
-        "description": "9.9 lbs (4.5 kg) nett"
+        "title": "Cen-Stat Hytrel Cable",
+        "description": "3m, 5m, 10m, or 15m blue spiral cable with static dissipative, UV & chemical resistance."
       },
       {
         "num": "06",
-        "title": "Construction",
-        "description": "Copper-free cast aluminium"
+        "title": "Stowage & Entries",
+        "description": "Insulated universal stowage pin, 7 × ¾\" NPT + 1 × M20 entries, AWG #14 terminals."
       }
     ],
     "benefitCards": [
       {
-        "title": "Static Spark Prevention",
-        "description": "Eliminates hazardous electrostatic discharges in flammable atmospheres."
+        "title": "Railcars & Skids",
+        "description": "Interlocked static grounding for loading and unloading of railcars and process skids."
       },
       {
-        "title": "Hazardous Area Compliance",
-        "description": "Meets IEC 60079-32-1, NFPA 77, and API RP 2003 static control standards."
+        "title": "Drums & IBCs",
+        "description": "Supports multiple conductive equipment types including drums and IBCs in hazardous areas."
       },
       {
-        "title": "Oil & Gas / Petrochemical",
-        "description": "Trusted across refineries, fuel gantries, and chemical processing plants."
+        "title": "Clamp On First / Off Last",
+        "description": "Supports \"Clamp On First / Clamp Off Last\" (CoF/CoL) operating safety procedure."
       },
       {
-        "title": "Rugged Field Construction",
-        "description": "Built for demanding coastal, offshore, and industrial operating conditions."
+        "title": "Process Permissive Control",
+        "description": "Verifies grounding before enabling pumps, valves, or transfer equipment."
       },
       {
-        "title": "Reliable Earthing Path",
-        "description": "Establishes verified low-resistance bonding to plant earth."
+        "title": "Extreme Environments",
+        "description": "Rated -40°F to +122°F with Type 4X (IP 66) ingress protection and 4.5 kg weight."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Supplied by Al Ghwasa with selection guidance across UAE & GCC."
+        "title": "Cen-Stat™ Blue Spiral Cable",
+        "description": "2 × AWG #18 copper conductors in Hytrel sheath (3 m, 5 m, 10 m, or 15 m)."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for Newson Gale Earth-Rite® PLUS.",
+    "specsCalloutSubtitle": "Official technical data for the Newson Gale Earth-Rite® II PLUS Static Grounding System.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "115 V or 230 V AC",
-        "description": "Power Supply: 115 V or 230 V AC, 50-60 Hz 12 V or 24 V DC"
+        "value": "≤ 10 Ohm (±10%)",
+        "description": "Monitoring loop resistance continuously verified by an intrinsically safe circuit"
       },
       {
         "badge": "Did you know?",
-        "value": "10 watt",
-        "description": "Power Rating: 10 watt"
+        "value": "Type 4X (IP 66)",
+        "description": "Copper-free cast aluminium & carbon-loaded GRP rated -40°F to +122°F"
       },
       {
         "badge": "Did you know?",
-        "value": "-40°F to +122°F",
-        "description": "Ambient Temperature Range: -40°F to +122°F"
+        "value": "3m / 5m / 10m / 15m",
+        "description": "Blue Cen-Stat Hytrel spiral cable with 2-pole tungsten carbide 304 SS clamp"
       }
     ],
     "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for Newson Gale Earth-Rite® PLUS.",
+    "specsTableSubtitle": "Complete technical data for Newson Gale Earth-Rite® II PLUS Static Grounding System.",
     "specifications": [
       {
+        "parameter": "Equipment",
+        "value": "Earth-Rite® II PLUS Static Grounding System"
+      },
+      {
+        "parameter": "Manufacturer",
+        "value": "Newson Gale"
+      },
+      {
         "parameter": "Power Supply",
-        "value": "115 V or 230 V AC, 50-60 Hz 12 V or 24 V DC"
+        "value": "115 V or 230 V AC, 50-60 Hz; 12 V or 24 V DC"
       },
       {
         "parameter": "Power Rating",
@@ -1730,11 +1738,11 @@ export const NG_PRODUCTS: ProductItem[] = [
       },
       {
         "parameter": "Output Relay Contact Rating",
-        "value": "2 off dry contacts 250 V AC 5 A 500 VA max resistive 30 V DC 2 A 60 W max resistive"
+        "value": "2 off dry contacts 250 V AC 5 A 500 VA max resistive; 30 V DC 2 A 60 W max resistive"
       },
       {
-        "parameter": "Cable Entries",
-        "value": "7 x ¾” NPT (supplied with 4 stopper plugs)"
+        "parameter": "Cable Entries (Monitor)",
+        "value": "7 × ¾\" NPT (supplied with 4 stopper plugs)"
       },
       {
         "parameter": "Enclosure Material",
@@ -1742,29 +1750,49 @@ export const NG_PRODUCTS: ProductItem[] = [
       },
       {
         "parameter": "Terminals",
-        "value": "2 x AWG #14 conductor capacity"
+        "value": "2 × AWG #14 conductor capacity"
       },
       {
         "parameter": "Stowage Device",
         "value": "Insulated universal stowage pin"
       },
       {
-        "parameter": "Cable Entries",
-        "value": "1 x M20"
+        "parameter": "Cable Entries (Junction)",
+        "value": "1 × M20"
       },
       {
         "parameter": "Clamp Cable Connection",
         "value": "Quick Connect"
+      },
+      {
+        "parameter": "Clamp Design",
+        "value": "2 pole with tungsten carbide teeth"
+      },
+      {
+        "parameter": "Clamp Body",
+        "value": "Stainless Steel (SS grade: 304)"
+      },
+      {
+        "parameter": "Cable",
+        "value": "Blue Cen-Stat Hytrel sheath (Static dissipative, chemical & abrasion resistant)"
+      },
+      {
+        "parameter": "Conductors",
+        "value": "2 × AWG #18 copper"
+      },
+      {
+        "parameter": "Cable Length",
+        "value": "3 m (10 ft), 5 m (16 ft), 10 m (32 ft) or 15 m (50 ft) 2 pole Cen-Stat blue spiral cable with Hytrel coating (colour, UV protective and static dissipative additives)"
       }
     ],
     "faqs": [
       {
-        "question": "What is the Newson Gale Earth-Rite® PLUS used for?",
-        "answer": "The Earth-Rite® II PLUS is a static grounding system designed for interlocked grounding control during loading and unloading of railcars, skids, drums, and IBCs. It provides verified grounding before process operation is enabled, supporting safe transfer of conductive equipment in hazardous areas."
+        "question": "What equipment is the Earth-Rite® II PLUS designed for?",
+        "answer": "It is designed for interlocked grounding control during loading and unloading of railcars, skids, drums, and IBCs in hazardous areas."
       },
       {
-        "question": "Does Al Ghwasa supply genuine Newson Gale equipment in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised distributor of Newson Gale static grounding and bonding systems across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "Does it support CoF/CoL operating procedures?",
+        "answer": "Yes, it supports the \"Clamp On First / Clamp Off Last\" (CoF/CoL) operating procedure and provides process permissive relay outputs."
       }
     ]
   },
@@ -2291,165 +2319,193 @@ export const NG_PRODUCTS: ProductItem[] = [
   {
     "slug": "magnetic-static-grounding-clamp-vesx50-ip",
     "name": "Magnetic Static Grounding Clamp (VESX50-IP)",
-    "model": "Newson Gale",
+    "model": "VESX50-IP Magnetic Static Grounding Clamp",
     "brand": "Newson Gale",
     "brandSlug": "newson-gale",
-    "categoryLabel": "Static Grounding & Bonding",
-    "heroBannerTitle": "Newson Gale — Magnetic Static Grounding Clamp (VESX50-IP)",
+    "categoryLabel": "Static Grounding and Bonding Solutions · Monitored Clamps",
+    "heroBannerTitle": "Newson Gale — VESX50-IP Magnetic Static Grounding Clamp",
     "images": [
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_03_05_15_PM_avzryy_o4WvAIzIN.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_03_05_15_PM_avzryy_o4WvAIzIN.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_03_05_15_PM_avzryy_o4WvAIzIN.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_03_05_15_PM_avzryy_o4WvAIzIN.png"
     ],
-    "overviewTitle": "Magnetic Static Groundin.\nBuilt for Safety.",
+    "overviewTitle": "Magnetic Grounding.\nLow-Resistance Contact.",
     "overviewDescription": "The Magnetic Static Grounding Clamp is designed for grounding and bonding ferrous metal equipment where conventional clamping points are not available or practical. It uses integrated magnetic force combined with a conductive contact mechanism to establish a low-resistance connection for static dissipation during industrial handling processes.",
     "statCircles": [
       {
-        "value": "Newson Gale",
-        "label": "Manufacturer"
+        "value": "VESX50-IP",
+        "label": "Model"
       },
       {
-        "value": "Static Grou…",
-        "label": "Category"
+        "value": "≤ 10 Ω",
+        "label": "Connection"
       },
       {
-        "value": "Hazardous A…",
-        "label": "Application"
+        "value": "304 SS",
+        "label": "Clamp Body"
       },
       {
-        "value": "ATEX",
-        "label": "Certified"
+        "value": "Neodymium",
+        "label": "Dual Magnets"
       }
     ],
     "highlights": [
       {
-        "title": "Manufacturer",
-        "description": "Newson Gale"
-      },
-      {
-        "title": "Category",
-        "description": "Static Grounding & Bonding"
+        "title": "Equipment",
+        "description": "VESX50-IP Magnetic Static Grounding Clamp (Monitored Clamps)"
       },
       {
         "title": "Application",
-        "description": "Hazardous Area Electrostatic Control"
+        "description": "Grounding and bonding of ferrous metal containers and equipment in hazardous locations"
       },
       {
-        "title": "Static Grounding Safety",
-        "description": "Engineered by Newson Gale to prevent electrostatic spark ignition."
+        "title": "Function",
+        "description": "Low-resistance connection to verified earth points using magnetic and conductive contact"
       },
       {
-        "title": "Static Grounding Safety",
-        "description": "Engineered by Newson Gale to prevent electrostatic spark ignition."
+        "title": "System Design",
+        "description": "Stainless steel (304) clamp body with dual neodymium magnets for secure ferrous attachment"
       },
       {
-        "title": "Static Grounding Safety",
-        "description": "Engineered by Newson Gale to prevent electrostatic spark ignition."
+        "title": "Surface Penetration",
+        "description": "Spring-loaded tungsten carbide teeth overcome coatings, corrosion, and product deposits"
+      },
+      {
+        "title": "Connection Performance",
+        "description": "Establishes ≤10 Ω grounding connection on surfaces without dedicated grounding points"
       }
     ],
     "diagramTitle": "Engineered Grounding.\nBuilt to Protect.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Manufacturer",
-        "description": "Newson Gale"
+        "title": "Magnetic Grounding System",
+        "description": "Grounding and bonding of ferrous metal containers and equipment in hazardous locations."
       },
       {
         "num": "02",
-        "title": "Category",
-        "description": "Static Grounding & Bonding"
+        "title": "Equipment Compatibility",
+        "description": "55-gallon drums, metal containers, EX IBCs, and closed or hard-to-access vessels."
       },
       {
         "num": "03",
-        "title": "Application",
-        "description": "Hazardous Area Electrostatic Control"
+        "title": "304 Stainless Steel Body",
+        "description": "Stainless steel (304) clamp body with dual neodymium magnets for secure ferrous attachment."
       },
       {
         "num": "04",
-        "title": "Authorised GCC Supply",
-        "description": "Supplied by Al Ghwasa with full technical support across the UAE & GCC."
+        "title": "Tungsten Carbide Teeth",
+        "description": "Spring-loaded tungsten carbide teeth overcome coatings, corrosion, and product deposits."
       },
       {
         "num": "05",
-        "title": "Authorised GCC Supply",
-        "description": "Supplied by Al Ghwasa with full technical support across the UAE & GCC."
+        "title": "Connection Performance",
+        "description": "Establishes low-resistance grounding connection (≤10 Ω requirement) without dedicated points."
       },
       {
         "num": "06",
-        "title": "Authorised GCC Supply",
-        "description": "Supplied by Al Ghwasa with full technical support across the UAE & GCC."
+        "title": "Application Environment",
+        "description": "Hazardous operations, closed drum filling, mixing, transfer, and container handling."
       }
     ],
     "benefitCards": [
       {
-        "title": "Static Spark Prevention",
-        "description": "Eliminates hazardous electrostatic discharges in flammable atmospheres."
+        "title": "55-Gallon Drums & Containers",
+        "description": "Grounding and bonding for 55-gallon drums and metal containers without conventional clamping points."
       },
       {
-        "title": "Hazardous Area Compliance",
-        "description": "Meets IEC 60079-32-1, NFPA 77, and API RP 2003 static control standards."
+        "title": "EX IBCs & Closed Vessels",
+        "description": "Designed for EX IBCs and closed or hard-to-access vessels where traditional clamps cannot attach."
       },
       {
-        "title": "Oil & Gas / Petrochemical",
-        "description": "Trusted across refineries, fuel gantries, and chemical processing plants."
+        "title": "Dual Neodymium Magnets",
+        "description": "Integrated magnetic force ensures secure attachment to ferrous metal surfaces."
       },
       {
-        "title": "Rugged Field Construction",
-        "description": "Built for demanding coastal, offshore, and industrial operating conditions."
+        "title": "Tungsten Carbide Penetration",
+        "description": "Spring-loaded tungsten carbide teeth overcome coatings, corrosion, and product deposits."
       },
       {
-        "title": "Reliable Earthing Path",
-        "description": "Establishes verified low-resistance bonding to plant earth."
+        "title": "≤10 Ω Grounding Performance",
+        "description": "Establishes a low-resistance connection to verified earth grounding points for static dissipation."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Supplied by Al Ghwasa with selection guidance across UAE & GCC."
+        "title": "Hazardous Area Processes",
+        "description": "Supports closed drum filling, mixing, transfer, and handling of flammable or combustible materials."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for Newson Gale Magnetic Static Grounding Clamp (VESX50-IP).",
+    "specsCalloutSubtitle": "Official specifications for the Newson Gale VESX50-IP Magnetic Static Grounding Clamp.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "Newson Gale",
-        "description": "Manufacturer: Newson Gale"
+        "value": "≤ 10 Ω",
+        "description": "Low-resistance grounding connection established on surfaces without dedicated grounding points"
       },
       {
         "badge": "Did you know?",
-        "value": "Static Grounding & B…",
-        "description": "Category: Static Grounding & Bonding"
+        "value": "304 SS",
+        "description": "Stainless steel clamp body with dual neodymium magnets for secure ferrous attachment"
       },
       {
         "badge": "Did you know?",
-        "value": "Hazardous Area Elect…",
-        "description": "Application: Hazardous Area Electrostatic Control"
+        "value": "VESX50-IP",
+        "description": "Spring-loaded tungsten carbide teeth overcome coatings, corrosion, and product deposits"
       }
     ],
     "specsTableTitle": "The Specifications",
     "specsTableSubtitle": "Complete technical specifications for Newson Gale Magnetic Static Grounding Clamp (VESX50-IP).",
     "specifications": [
       {
+        "parameter": "Equipment",
+        "value": "Magnetic Static Grounding Clamp"
+      },
+      {
         "parameter": "Manufacturer",
         "value": "Newson Gale"
       },
       {
-        "parameter": "Category",
-        "value": "Static Grounding & Bonding"
+        "parameter": "Type / Model / Part no",
+        "value": "VESX50-IP Magnetic Static Grounding Clamp"
       },
       {
-        "parameter": "Application",
-        "value": "Hazardous Area Electrostatic Control"
+        "parameter": "Category",
+        "value": "Static Grounding and Bonding Solutions — Monitored Clamps"
+      },
+      {
+        "parameter": "Magnetic Grounding Clamp System — Application",
+        "value": "Grounding and bonding of ferrous metal containers and equipment in hazardous locations"
+      },
+      {
+        "parameter": "Magnetic Grounding Clamp System — Function",
+        "value": "Provides a low-resistance connection to verified earth grounding points using magnetic and conductive contact"
+      },
+      {
+        "parameter": "Equipment Compatibility",
+        "value": "55-gallon drums; Metal containers; EX IBCs; Closed or hard-to-access vessels where traditional clamp attachment is not possible"
+      },
+      {
+        "parameter": "System Design",
+        "value": "Stainless steel (304) clamp body; Dual neodymium magnets for secure attachment to ferrous surfaces; Spring-loaded tungsten carbide teeth for surface penetration; Designed to overcome coatings, corrosion, and product deposits"
+      },
+      {
+        "parameter": "Connection Performance",
+        "value": "Establishes low-resistance grounding connection (≤10 Ω requirement); Suitable for surfaces without dedicated grounding points; Supports applications where conventional clamps cannot be used"
+      },
+      {
+        "parameter": "Application Environment",
+        "value": "Hazardous area operations involving flammable or combustible materials; Closed drum filling operations; Mixing, transfer, and container handling processes requiring flexible grounding methods"
       }
     ],
     "faqs": [
       {
         "question": "What is the Newson Gale Magnetic Static Grounding Clamp (VESX50-IP) used for?",
-        "answer": "The Magnetic Static Grounding Clamp is designed for grounding and bonding ferrous metal equipment where conventional clamping points are not available or practical. It uses integrated magnetic force combined with a conductive contact mechanism to establish a low-resistance connection for static dissipation during industrial handling processes."
+        "answer": "It is designed for grounding and bonding ferrous metal equipment—including 55-gallon drums, metal containers, EX IBCs, and closed or hard-to-access vessels—in hazardous area operations involving flammable or combustible materials."
       },
       {
-        "question": "Does Al Ghwasa supply genuine Newson Gale equipment in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised distributor of Newson Gale static grounding and bonding systems across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "How does the VESX50-IP achieve a ≤10 Ω grounding connection?",
+        "answer": "It uses a stainless steel (304) clamp body with dual neodymium magnets for secure attachment to ferrous surfaces and spring-loaded tungsten carbide teeth to penetrate coatings, corrosion, and product deposits."
       }
     ]
   },
@@ -2637,342 +2693,382 @@ export const NG_PRODUCTS: ProductItem[] = [
   {
     "slug": "sole-mate",
     "name": "Sole-Mate™",
-    "model": "Newson Gale",
+    "model": "Sole-Mate™ II",
     "brand": "Newson Gale",
     "brandSlug": "newson-gale",
-    "categoryLabel": "Static Grounding & Bonding",
-    "heroBannerTitle": "Newson Gale — Sole-Mate™",
+    "categoryLabel": "Static Grounding and Bonding Solutions · Testers",
+    "heroBannerTitle": "Newson Gale — Sole-Mate™ II Static Dissipative Footwear Test Station",
     "images": [
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_22_2026_11_15_23_AM_gbuzmp_txneuJ42B.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_22_2026_11_15_23_AM_gbuzmp_txneuJ42B.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_22_2026_11_15_23_AM_gbuzmp_txneuJ42B.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_22_2026_11_15_23_AM_gbuzmp_txneuJ42B.png"
     ],
-    "overviewTitle": "Sole-Mate™.\nBuilt for Safety.",
+    "overviewTitle": "Sole-Mate™ II.\nFootwear Verification.",
     "overviewDescription": "The Sole-Mate™ II is a footwear testing station used to verify the electrical resistance of static dissipative shoes before personnel enter hazardous areas. It measures the resistance loop through the operator and footwear to confirm that the shoes can safely dissipate electrostatic charge.",
     "statCircles": [
       {
-        "value": "\"ISO 20345:…",
-        "label": "Standard"
+        "value": "1 × 10⁹ Ω",
+        "label": "EN ISO 20345"
+      },
+      {
+        "value": "1 × 10⁸ Ω",
+        "label": "IEC / ASTM"
       },
       {
         "value": "ATEX",
         "label": "Certification"
       },
       {
-        "value": "Assets",
-        "label": "Security level"
-      },
-      {
-        "value": "Polycarbona…",
-        "label": "Material"
+        "value": "240 Vac",
+        "label": "Power Supply"
       }
     ],
     "highlights": [
       {
-        "title": "Standard",
-        "description": "\"ISO 20345: \"Footwear should normally have an electrical resistance of less than 1 x 109 ohms a"
+        "title": "Body Loop Measurement",
+        "description": "Continuous footwear resistance testing via body loop measurement"
       },
       {
-        "title": "Certification",
-        "description": "ATEX"
+        "title": "Pass / Fail Indicators",
+        "description": "Green lamp: Pass (acceptable resistance); Red lamp + buzzer: Fail"
       },
       {
-        "title": "Security level",
-        "description": "Assets"
+        "title": "Resistance Standards",
+        "description": "EN ISO 20345 (1×10⁹ Ω), IEC/TS 60079-32, ASTM F2413, CAN/CSA Z195-14 (1×10⁸ Ω)"
       },
       {
-        "title": "Material",
-        "description": "Polycarbonate"
+        "title": "Entry Control Interlock",
+        "description": "Entry control interlocking capability (doors/alarms optional integration)"
       },
       {
-        "title": "Application",
-        "description": "Shoe testing"
+        "title": "Durable Construction",
+        "description": "Polyester / polycarbonate housing with stainless steel base plate"
       },
       {
-        "title": "Zones installation",
-        "description": "Safe zone"
+        "title": "Periodic Calibration",
+        "description": "Recommended resistance test verification every 6–12 months"
       }
     ],
-    "diagramTitle": "Engineered Grounding.\nBuilt to Protect.",
+    "diagramTitle": "Engineered Testing.\nSafe Entry Control.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Standard",
-        "description": "\"ISO 20345: \"Footwear should normally have an electrical resistance of less than 1 x 109 ohms at all"
+        "title": "Footwear Testing System",
+        "description": "Tests static dissipative footwear before personnel enter hazardous areas."
       },
       {
         "num": "02",
-        "title": "Certification",
-        "description": "ATEX"
+        "title": "Body Loop Function",
+        "description": "Measures electrical resistance through footwear and operator body."
       },
       {
         "num": "03",
-        "title": "Security level",
-        "description": "Assets"
+        "title": "Threshold Options",
+        "description": "EN ISO 20345: 1×10⁹ Ω; IEC/TS 60079-32, ASTM F2413, CAN/CSA Z195-14: 1×10⁸ Ω."
       },
       {
         "num": "04",
-        "title": "Material",
-        "description": "Polycarbonate"
+        "title": "Visual & Audio Alerts",
+        "description": "Green lamp for Pass; Red lamp + buzzer when high resistance is detected."
       },
       {
         "num": "05",
-        "title": "Application",
-        "description": "Shoe testing"
+        "title": "Entry Interlocking",
+        "description": "Compatible with hazardous area entry control systems (doors/alarms)."
       },
       {
         "num": "06",
-        "title": "Zones installation",
-        "description": "Safe zone"
+        "title": "Power & Maintenance",
+        "description": "240 Vac (3m cable) or US 6 ft 3-pin plug; calibration check every 6–12 months."
       }
     ],
     "benefitCards": [
       {
-        "title": "Static Spark Prevention",
-        "description": "Eliminates hazardous electrostatic discharges in flammable atmospheres."
+        "title": "Entry Point Compliance",
+        "description": "Used at entry points to controlled industrial environments before hazardous zone access."
       },
       {
-        "title": "Hazardous Area Compliance",
-        "description": "Meets IEC 60079-32-1, NFPA 77, and API RP 2003 static control standards."
+        "title": "Simple Pass / Fail",
+        "description": "Clear Green Pass lamp and Red Fail lamp with audible buzzer."
       },
       {
-        "title": "Oil & Gas / Petrochemical",
-        "description": "Trusted across refineries, fuel gantries, and chemical processing plants."
+        "title": "Multi-Standard Thresholds",
+        "description": "Supports EN ISO 20345, IEC/TS 60079-32, ASTM F2413, and CAN/CSA Z195-14."
       },
       {
-        "title": "Rugged Field Construction",
-        "description": "Built for demanding coastal, offshore, and industrial operating conditions."
+        "title": "Door & Alarm Interlock",
+        "description": "Optional integration with access doors and entry control alarms."
       },
       {
-        "title": "Reliable Earthing Path",
-        "description": "Establishes verified low-resistance bonding to plant earth."
+        "title": "Safe Zone Installation",
+        "description": "Installed in safe zones with polyester/polycarbonate housing and SS base plate."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Supplied by Al Ghwasa with selection guidance across UAE & GCC."
+        "title": "Easy Verification",
+        "description": "Periodic tester verification using resistance test unit every 6–12 months."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for Newson Gale Sole-Mate™.",
+    "specsCalloutSubtitle": "Official specifications for the Newson Gale Sole-Mate™ II Static Dissipative Footwear Test Station.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "\"ISO 20345: \"Footwea…",
-        "description": "Standard: \"ISO 20345: \"Footwear should normally have an electrical resistance of less than 1 x 109 ohms at all"
+        "value": "1 × 10⁹ Ω",
+        "description": "EN ISO 20345 footwear resistance threshold (plus 1 × 10⁸ Ω IEC/ASTM/CSA)"
       },
       {
         "badge": "Did you know?",
-        "value": "ATEX",
-        "description": "Certification: ATEX"
+        "value": "Pass / Fail",
+        "description": "Green lamp for Pass and Red lamp + buzzer for Fail with door interlock option"
       },
       {
         "badge": "Did you know?",
-        "value": "Assets",
-        "description": "Security level: Assets"
+        "value": "6–12 Months",
+        "description": "Recommended periodic calibration check using a resistance test unit"
       }
     ],
     "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for Newson Gale Sole-Mate™.",
+    "specsTableSubtitle": "Complete technical specifications for Newson Gale Sole-Mate™ II Static Dissipative Footwear Test Station.",
     "specifications": [
       {
+        "parameter": "Equipment",
+        "value": "Sole-Mate™ II Static Dissipative Footwear Test Station"
+      },
+      {
+        "parameter": "Manufacturer",
+        "value": "Newson Gale"
+      },
+      {
+        "parameter": "Type / Model / Part no",
+        "value": "Sole-Mate™ II"
+      },
+      {
+        "parameter": "Application",
+        "value": "Testing of static dissipative footwear before entry into hazardous areas"
+      },
+      {
+        "parameter": "Function",
+        "value": "Measures electrical resistance through footwear and operator body to verify static dissipation capability"
+      },
+      {
+        "parameter": "Resistance Threshold Options",
+        "value": "EN ISO 20345: 1 × 10⁹ Ω; IEC/TS 60079-32: 1 × 10⁸ Ω; ASTM F2413: 1 × 10⁸ Ω; CAN/CSA Z195-14: 1 × 10⁸ Ω"
+      },
+      {
+        "parameter": "Status Indicators",
+        "value": "Green lamp: Pass (acceptable resistance level); Red lamp + buzzer: Fail (high resistance detected)"
+      },
+      {
+        "parameter": "System Features",
+        "value": "Continuous footwear resistance testing via body loop measurement; Entry control interlocking capability (doors/alarms optional integration)"
+      },
+      {
         "parameter": "Standard",
-        "value": "\"ISO 20345: \"Footwear should normally have an electrical resistance of less than 1 x 109 ohms at all times during use. It is recommended that the user establish a test to check the electrical resistance of footwear and carry out checks at regular and frequent intervals.\"\""
+        "value": "ISO 20345: Footwear should normally have an electrical resistance of less than 1 × 10⁹ ohms at all times during use"
       },
       {
         "parameter": "Certification",
         "value": "ATEX"
       },
       {
-        "parameter": "Security level",
-        "value": "Assets"
-      },
-      {
-        "parameter": "Material",
-        "value": "Polycarbonate"
-      },
-      {
-        "parameter": "Application",
-        "value": "Shoe testing"
-      },
-      {
-        "parameter": "Zones installation",
+        "parameter": "Zones Installation",
         "value": "Safe zone"
       },
       {
         "parameter": "Material",
-        "value": "Polyester housing / stainless steel base plate"
+        "value": "Polyester housing / Polycarbonate / Stainless steel base plate"
       },
       {
-        "parameter": "Power supply",
-        "value": "240 Vac"
+        "parameter": "Power Supply",
+        "value": "240 Vac (International: 3 m cable; US version: 6 ft cord & US 3-pin plug)"
+      },
+      {
+        "parameter": "Maintenance",
+        "value": "Periodic tester verification using resistance test unit; calibration check every 6–12 months"
       }
     ],
     "faqs": [
       {
-        "question": "What is the Newson Gale Sole-Mate™ used for?",
-        "answer": "The Sole-Mate™ II is a footwear testing station used to verify the electrical resistance of static dissipative shoes before personnel enter hazardous areas. It measures the resistance loop through the operator and footwear to confirm that the shoes can safely dissipate electrostatic charge."
+        "question": "What does the Sole-Mate™ II test?",
+        "answer": "It measures the electrical resistance loop through the operator's body and static dissipative footwear before they enter hazardous areas."
       },
       {
-        "question": "Does Al Ghwasa supply genuine Newson Gale equipment in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised distributor of Newson Gale static grounding and bonding systems across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "How does it indicate pass or fail?",
+        "answer": "A Green lamp indicates Pass (acceptable resistance level), while a Red lamp + buzzer indicates Fail (high resistance detected)."
       }
     ]
   },
   {
     "slug": "ohmguard",
     "name": "OhmGuard",
-    "model": "Newson Gale",
+    "model": "OhmGuard®",
     "brand": "Newson Gale",
     "brandSlug": "newson-gale",
-    "categoryLabel": "Static Grounding & Bonding",
-    "heroBannerTitle": "Newson Gale — OhmGuard",
+    "categoryLabel": "Static Grounding and Bonding Solutions · Testers",
+    "heroBannerTitle": "OhmGuard® Earthing & Pre-Operation Continuity Testing System",
     "images": [
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_02_55_16_PM_lv6nva_lMV6s4azg.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_02_57_23_PM_yfq0yd_2eLJ3ToyE.png"
     ],
-    "overviewTitle": "OhmGuard.\nBuilt for Safety.",
+    "overviewTitle": "OhmGuard®.\nPre-Use Continuity.",
     "overviewDescription": "The OhmGuard® earthing system is used to verify the electrical continuity of hoses and bonding conductors before transfer operations. It provides a simple pre-use check to confirm that a low-resistance path is present, helping identify faulty or high-resistance connections prior to loading, unloading, or material recovery activities.",
     "statCircles": [
       {
-        "value": "CLC/TR50404",
-        "label": "Standard"
+        "value": "ATEX / IECEx",
+        "label": "Certified"
       },
       {
-        "value": "ATEX",
-        "label": "Certification"
+        "value": "Zone 0 & 20",
+        "label": "All Zones"
       },
       {
-        "value": "Semi-active",
-        "label": "Security level"
+        "value": "-40 to 60°C",
+        "label": "Temp Rating"
       },
       {
-        "value": "Continuity",
-        "label": "Application"
+        "value": "9V Battery",
+        "label": "Included"
       }
     ],
     "highlights": [
       {
-        "title": "Standard",
-        "description": "CLC/TR50404 (§11.2.2): \"the most important thing […] is that all connections are reliable […] a"
+        "title": "Pre-Operation Check",
+        "description": "Verifies electrical continuity of hoses and bonding conductors before use"
       },
       {
-        "title": "Certification",
-        "description": "ATEX, CSAUS, IECEX"
+        "title": "Visual GO / NO-GO",
+        "description": "High-intensity flashing green LED confirms acceptable electrical continuity"
       },
       {
-        "title": "Security level",
-        "description": "Semi-active"
+        "title": "Vacuum & Tanker Trucks",
+        "description": "Ideal for vacuum truck spill recovery and tanker flammable liquid transfers"
       },
       {
-        "title": "Application",
-        "description": "Continuity, Drum / container / ibc"
+        "title": "Intrinsic Safety",
+        "description": "Ex II 1 G Ex ia IIC T4 Ga (Gas) and Ex II 1 D Ex ta IIIC T135°C Da (Dust)"
       },
       {
-        "title": "Mode de protection",
-        "description": "Intrinsic safety"
+        "title": "304 SS & Hytrel Cable",
+        "description": "304 stainless steel pliers with tungsten carbide tips and CenStat® Hytrel cable"
       },
       {
-        "title": "Zones Installation",
-        "description": "Zone 0, Zone 1, Zone 2, Zone 20, Zone 21, Zone 22"
+        "title": "Rapid Fault Detection",
+        "description": "Identifies faulty or high-resistance connections without scheduled periodic testing"
       }
     ],
-    "diagramTitle": "Engineered Grounding.\nBuilt to Protect.",
+    "diagramTitle": "Engineered Continuity.\nRapid Fault Detection.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Standard",
-        "description": "CLC/TR50404 (§11.2.2): \"the most important thing […] is that all connections are reliable […] and no"
+        "title": "Pre-Operation Testing",
+        "description": "Confirms low-resistance path in hoses and bonding conductors prior to transfer."
       },
       {
         "num": "02",
-        "title": "Certification",
-        "description": "ATEX, CSAUS, IECEX"
+        "title": "Flashing Green LED",
+        "description": "High-intensity flashing green LED signals acceptable continuity for operation."
       },
       {
         "num": "03",
-        "title": "Security level",
-        "description": "Semi-active"
+        "title": "Operating Applications",
+        "description": "Vacuum truck hoses, tanker truck solvent transfers, and field bonding assemblies."
       },
       {
         "num": "04",
-        "title": "Application",
-        "description": "Continuity, Drum / container / ibc"
+        "title": "ATEX / CSAUS / IECEx",
+        "description": "Ex II 1 G Ex ia IIC T4 Ga & Ex II 1 D Ex ta IIIC T135°C Da (-40°C to 60°C)."
       },
       {
         "num": "05",
-        "title": "Mode de protection",
-        "description": "Intrinsic safety"
+        "title": "304 SS & Tungsten Tips",
+        "description": "304 stainless steel pliers with tungsten carbide tips and 9V battery included."
       },
       {
         "num": "06",
-        "title": "Zones Installation",
-        "description": "Zone 0, Zone 1, Zone 2, Zone 20, Zone 21, Zone 22"
+        "title": "CenStat® Coiled Cable",
+        "description": "10m or 15m coiled cable with CenStat® Hytrel antistatic coating and enclosure."
       }
     ],
     "benefitCards": [
       {
-        "title": "Static Spark Prevention",
-        "description": "Eliminates hazardous electrostatic discharges in flammable atmospheres."
+        "title": "Vacuum Truck Hose Testing",
+        "description": "Pre-operation hose continuity check prior to spill cleanup or material recovery."
       },
       {
-        "title": "Hazardous Area Compliance",
-        "description": "Meets IEC 60079-32-1, NFPA 77, and API RP 2003 static control standards."
+        "title": "Tanker Truck Transfers",
+        "description": "Verifies hose continuity prior to loading or unloading flammable liquids."
       },
       {
-        "title": "Oil & Gas / Petrochemical",
-        "description": "Trusted across refineries, fuel gantries, and chemical processing plants."
+        "title": "Field Bonding Assemblies",
+        "description": "Checks drums, containers, IBCs, and bonding conductors in the field."
       },
       {
-        "title": "Rugged Field Construction",
-        "description": "Built for demanding coastal, offshore, and industrial operating conditions."
+        "title": "Zone 0, 1, 2 & 20, 21, 22",
+        "description": "Certified for deployment across all gas and combustible dust hazardous zones."
       },
       {
-        "title": "Reliable Earthing Path",
-        "description": "Establishes verified low-resistance bonding to plant earth."
+        "title": "CLC/TR50404 & NFPA77",
+        "description": "Supports standards requiring reliable, deterioration-free bonding connections."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Supplied by Al Ghwasa with selection guidance across UAE & GCC."
+        "title": "Battery Powered",
+        "description": "9V battery included for portable semi-active continuity verification."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for Newson Gale OhmGuard.",
+    "specsCalloutSubtitle": "Official technical specifications for the OhmGuard® Earthing & Continuity Testing System.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "CLC/TR50404 (§11.2.2…",
-        "description": "Standard: CLC/TR50404 (§11.2.2): \"the most important thing […] is that all connections are reliable […] and no"
+        "value": "Ex ia IIC T4 Ga",
+        "description": "ATEX, CSAUS & IECEx certified for Zones 0, 1, 2 (Gas) and 20, 21, 22 (Dust)"
       },
       {
         "badge": "Did you know?",
-        "value": "ATEX",
-        "description": "Certification: ATEX, CSAUS, IECEX"
+        "value": "Flashing LED",
+        "description": "High-intensity flashing green LED gives instant GO/NO-GO continuity confirmation"
       },
       {
         "badge": "Did you know?",
-        "value": "Semi-active",
-        "description": "Security level: Semi-active"
+        "value": "-40°C to 60°C",
+        "description": "304 SS pliers with tungsten carbide tips and 10m/15m CenStat® Hytrel cable"
       }
     ],
     "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for Newson Gale OhmGuard.",
+    "specsTableSubtitle": "Complete technical specifications for OhmGuard® Earthing System.",
     "specifications": [
       {
-        "parameter": "Standard",
-        "value": "CLC/TR50404 (§11.2.2): \"the most important thing […] is that all connections are reliable […] and not subject to deterioration\" ."
+        "parameter": "Equipment",
+        "value": "OhmGuard® Earthing System"
       },
       {
-        "parameter": "Certification",
-        "value": "ATEX, CSAUS, IECEX"
-      },
-      {
-        "parameter": "Security level",
-        "value": "Semi-active"
+        "parameter": "Type / Model / Part no",
+        "value": "OhmGuard®"
       },
       {
         "parameter": "Application",
-        "value": "Continuity, Drum / container / ibc"
+        "value": "Pre-operation continuity testing of hoses and bonding conductors; Drum / container / IBC"
+      },
+      {
+        "parameter": "Function",
+        "value": "Verifies electrical continuity to ensure a low-resistance path before process use"
+      },
+      {
+        "parameter": "Indicator Type",
+        "value": "High-intensity flashing green LED (Visual GO/NO-GO indication)"
+      },
+      {
+        "parameter": "Standard",
+        "value": "CLC/TR50404 (§11.2.2) & NFPA77-2007 (§6.8.4)"
+      },
+      {
+        "parameter": "Certification",
+        "value": "ATEX, CSAUS, IECEx"
+      },
+      {
+        "parameter": "Security Level",
+        "value": "Semi-active"
       },
       {
         "parameter": "Mode de protection",
@@ -2983,31 +3079,23 @@ export const NG_PRODUCTS: ProductItem[] = [
         "value": "Zone 0, Zone 1, Zone 2, Zone 20, Zone 21, Zone 22"
       },
       {
-        "parameter": "Divers",
-        "value": "Battery"
-      },
-      {
-        "parameter": "Recommendations",
-        "value": "NFPA77-2007 (§6.8.4): \"In equipotential bonding and grounding installations prone to corrosion and movement, or with insulating surface coatings, self-testing equipotential bonding clamps may be used to continuously monitor ground resistance and verify that the results are acceptable\"."
-      },
-      {
-        "parameter": "ATEX Gas certification",
+        "parameter": "ATEX Gas Certification",
         "value": "Ex II 1 G Ex ia IIC T4 Ga"
       },
       {
-        "parameter": "ATEX dust certification",
+        "parameter": "ATEX Dust Certification",
         "value": "Ex II 1 D – Ex ta IIIC T135°C Da"
       },
       {
-        "parameter": "Certification temperature",
+        "parameter": "Certification Temperature",
         "value": "From -40°C to 60°C"
       },
       {
         "parameter": "Material",
-        "value": "304 stainless steel pliers with tungsten carbide tips, coiled cable with CenStat® Hytrel antistatic coating"
+        "value": "304 stainless steel pliers with tungsten carbide tips; coiled cable with CenStat® Hytrel antistatic coating"
       },
       {
-        "parameter": "Power supply",
+        "parameter": "Power Supply",
         "value": "9V battery included"
       },
       {
@@ -3017,321 +3105,357 @@ export const NG_PRODUCTS: ProductItem[] = [
     ],
     "faqs": [
       {
-        "question": "What is the Newson Gale OhmGuard used for?",
-        "answer": "The OhmGuard® earthing system is used to verify the electrical continuity of hoses and bonding conductors before transfer operations. It provides a simple pre-use check to confirm that a low-resistance path is present, helping identify faulty or high-resistance connections prior to loading, unloading, or material recovery activities."
+        "question": "What is the OhmGuard® earthing system used for?",
+        "answer": "It is used for pre-operation electrical continuity testing of vacuum truck hoses, tanker truck hoses, and field bonding conductors before transfer operations."
       },
       {
-        "question": "Does Al Ghwasa supply genuine Newson Gale equipment in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised distributor of Newson Gale static grounding and bonding systems across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "Which hazardous zones is OhmGuard® certified for?",
+        "answer": "It carries ATEX, CSAUS, and IECEx intrinsic safety certifications for Zone 0, 1, 2 (Gas) and Zone 20, 21, 22 (Dust) from -40°C to 60°C."
       }
     ]
   },
   {
     "slug": "medium-size-heavy-duty-static-grounding-clamp-vesx45-ip",
     "name": "Medium Size Heavy-Duty Static Grounding Clamp (VESX45-IP)",
-    "model": "Newson Gale",
+    "model": "VESX45-IP",
     "brand": "Newson Gale",
     "brandSlug": "newson-gale",
-    "categoryLabel": "Static Grounding & Bonding",
-    "heroBannerTitle": "Newson Gale — Medium Size Heavy-Duty Static Grounding Clamp (VESX45-IP)",
+    "categoryLabel": "Static Grounding & Bonding · Medium-Duty Clamps",
+    "heroBannerTitle": "Newson Gale — VESX45-IP Medium Size Heavy-Duty Static Grounding Clamp",
     "images": [
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_03_03_14_PM_yorzwc_FlEqyiRLC.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_03_03_14_PM_yorzwc_FlEqyiRLC.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_03_03_14_PM_yorzwc_FlEqyiRLC.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_03_03_14_PM_yorzwc_FlEqyiRLC.png"
     ],
-    "overviewTitle": "Medium Size Heavy-Duty S.\nBuilt for Safety.",
-    "overviewDescription": "The VESX45-IP is a dual-core medium-duty static grounding clamp designed for grounding and bonding metal equipment in hazardous locations. It provides a low-resistance electrical connection between equipment and verified earth grounding points to help control static electricity during handling of flammable or combustible materials",
+    "overviewTitle": "VESX45-IP Clamp.\nDual-Core Contact.",
+    "overviewDescription": "The VESX45-IP is a dual-core medium-duty static grounding clamp designed for grounding and bonding metal equipment in hazardous locations. It provides a low-resistance electrical connection between equipment and verified earth grounding points to help control static electricity during handling of flammable or combustible materials.",
     "statCircles": [
       {
-        "value": "Newson Gale",
-        "label": "Manufacturer"
+        "value": "VESX45-IP",
+        "label": "Model"
       },
       {
-        "value": "Static Grou…",
-        "label": "Category"
+        "value": "Dual-Core",
+        "label": "Construction"
       },
       {
-        "value": "Hazardous A…",
-        "label": "Application"
+        "value": "Bond-Rite",
+        "label": "Compatible"
       },
       {
-        "value": "ATEX",
-        "label": "Certified"
+        "value": "Earth-Rite",
+        "label": "Compatible"
       }
     ],
     "highlights": [
       {
-        "title": "Manufacturer",
-        "description": "Newson Gale"
-      },
-      {
-        "title": "Category",
-        "description": "Static Grounding & Bonding"
+        "title": "Equipment",
+        "description": "VESX45-IP Static Grounding Clamp (Newson Gale)"
       },
       {
         "title": "Application",
-        "description": "Hazardous Area Electrostatic Control"
+        "description": "Grounding and bonding of industrial metal containers in hazardous locations"
       },
       {
-        "title": "Static Grounding Safety",
-        "description": "Engineered by Newson Gale to prevent electrostatic spark ignition."
+        "title": "Function",
+        "description": "Provides a low-resistance electrical connection to verified earth grounding points"
       },
       {
-        "title": "Static Grounding Safety",
-        "description": "Engineered by Newson Gale to prevent electrostatic spark ignition."
+        "title": "Equipment Compatibility",
+        "description": "Small metal cans, drums (including 55-gallon drums), and metal transfer containers"
       },
       {
-        "title": "Static Grounding Safety",
-        "description": "Engineered by Newson Gale to prevent electrostatic spark ignition."
+        "title": "System Integration",
+        "description": "Compatible with Bond-Rite® and Earth-Rite® grounding systems with interlock support"
+      },
+      {
+        "title": "Clamp Design",
+        "description": "Dual-core construction with medium-duty spring designed to penetrate coatings and oxidation"
       }
     ],
     "diagramTitle": "Engineered Grounding.\nBuilt to Protect.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Manufacturer",
-        "description": "Newson Gale"
+        "title": "VESX45-IP System",
+        "description": "Grounding and bonding of industrial metal containers in hazardous locations."
       },
       {
         "num": "02",
-        "title": "Category",
-        "description": "Static Grounding & Bonding"
+        "title": "Equipment Compatibility",
+        "description": "Small metal cans, drums (including 55-gallon drums), and transfer containers."
       },
       {
         "num": "03",
-        "title": "Application",
-        "description": "Hazardous Area Electrostatic Control"
+        "title": "Dual-Core Construction",
+        "description": "Dual-core electrical contact for reliable low-resistance static grounding."
       },
       {
         "num": "04",
-        "title": "Authorised GCC Supply",
-        "description": "Supplied by Al Ghwasa with full technical support across the UAE & GCC."
+        "title": "Medium-Duty Spring",
+        "description": "Medium-duty spring mechanism ensures secure grip on container rims."
       },
       {
         "num": "05",
-        "title": "Authorised GCC Supply",
-        "description": "Supplied by Al Ghwasa with full technical support across the UAE & GCC."
+        "title": "Coating Penetration",
+        "description": "Designed to penetrate surface coatings and oxidation to reach base metal."
       },
       {
         "num": "06",
-        "title": "Authorised GCC Supply",
-        "description": "Supplied by Al Ghwasa with full technical support across the UAE & GCC."
+        "title": "System Integration",
+        "description": "Compatible with Bond-Rite® and Earth-Rite® systems for interlock & status indication."
       }
     ],
     "benefitCards": [
       {
-        "title": "Static Spark Prevention",
-        "description": "Eliminates hazardous electrostatic discharges in flammable atmospheres."
+        "title": "Small Metal Cans",
+        "description": "Medium-duty grip ideal for small metal cans and portable containers."
       },
       {
-        "title": "Hazardous Area Compliance",
-        "description": "Meets IEC 60079-32-1, NFPA 77, and API RP 2003 static control standards."
+        "title": "55-Gallon Drums",
+        "description": "Secure static grounding and bonding for 55-gallon industrial drums."
       },
       {
-        "title": "Oil & Gas / Petrochemical",
-        "description": "Trusted across refineries, fuel gantries, and chemical processing plants."
+        "title": "Bond-Rite® Integration",
+        "description": "Compatible with Bond-Rite® grounding systems for active status indication."
       },
       {
-        "title": "Rugged Field Construction",
-        "description": "Built for demanding coastal, offshore, and industrial operating conditions."
+        "title": "Earth-Rite® Integration",
+        "description": "Supports interlock control and monitoring with Earth-Rite® systems."
       },
       {
-        "title": "Reliable Earthing Path",
-        "description": "Establishes verified low-resistance bonding to plant earth."
+        "title": "Base Metal Contact",
+        "description": "Penetrates surface coatings and oxidation for reliable low-resistance earthing."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Supplied by Al Ghwasa with selection guidance across UAE & GCC."
+        "title": "Hazardous Transfers",
+        "description": "Controls static electricity during transfer, filling, and handling of flammables."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for Newson Gale Medium Size Heavy-Duty Static Grounding Clamp (VESX45-IP).",
+    "specsCalloutSubtitle": "Official specifications for Newson Gale VESX45-IP Medium Size Heavy-Duty Static Grounding Clamp.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "Newson Gale",
-        "description": "Manufacturer: Newson Gale"
+        "value": "Dual-Core",
+        "description": "Dual-core construction for reliable low-resistance electrical contact"
       },
       {
         "badge": "Did you know?",
-        "value": "Static Grounding & B…",
-        "description": "Category: Static Grounding & Bonding"
+        "value": "Bond & Earth-Rite®",
+        "description": "Compatible with Bond-Rite® and Earth-Rite® systems for interlock control"
       },
       {
         "badge": "Did you know?",
-        "value": "Hazardous Area Elect…",
-        "description": "Application: Hazardous Area Electrostatic Control"
+        "value": "55-Gal Drums",
+        "description": "Designed for small metal cans, 55-gallon drums, and transfer containers"
       }
     ],
     "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for Newson Gale Medium Size Heavy-Duty Static Grounding Clamp (VESX45-IP).",
+    "specsTableSubtitle": "Complete technical specifications for Newson Gale VESX45-IP Static Grounding Clamp.",
     "specifications": [
+      {
+        "parameter": "Equipment",
+        "value": "VESX45-IP Static Grounding Clamp"
+      },
       {
         "parameter": "Manufacturer",
         "value": "Newson Gale"
       },
       {
-        "parameter": "Category",
-        "value": "Static Grounding & Bonding"
+        "parameter": "Type / Model / Part no",
+        "value": "VESX45-IP"
       },
       {
-        "parameter": "Application",
-        "value": "Hazardous Area Electrostatic Control"
+        "parameter": "VESX45-IP Grounding Clamp System — Application",
+        "value": "Grounding and bonding of industrial metal containers in hazardous locations"
+      },
+      {
+        "parameter": "VESX45-IP Grounding Clamp System — Function",
+        "value": "Provides a low-resistance electrical connection between equipment and verified earth grounding points"
+      },
+      {
+        "parameter": "Equipment Compatibility",
+        "value": "Small metal cans; Drums (including 55-gallon drums); Metal containers used in transfer operations"
+      },
+      {
+        "parameter": "System Integration",
+        "value": "Compatible with Bond-Rite® grounding systems; Compatible with Earth-Rite® grounding systems; Supports interlock control and grounding status indication when used with monitoring systems"
+      },
+      {
+        "parameter": "Clamp Design",
+        "value": "Dual-core construction for reliable electrical contact; Medium-duty spring mechanism for secure grip; Designed to penetrate surface coatings and oxidation to reach base metal"
+      },
+      {
+        "parameter": "Application Environment",
+        "value": "Hazardous area operations involving flammable or combustible materials; Static grounding and bonding during transfer, filling, and handling processes"
       }
     ],
     "faqs": [
       {
-        "question": "What is the Newson Gale Medium Size Heavy-Duty Static Grounding Clamp (VESX45-IP) used for?",
-        "answer": "The VESX45-IP is a dual-core medium-duty static grounding clamp designed for grounding and bonding metal equipment in hazardous locations. It provides a low-resistance electrical connection between equipment and verified earth grounding points to help control static electricity during handling of flammable or combustible materials"
+        "question": "What containers is the VESX45-IP compatible with?",
+        "answer": "It is compatible with small metal cans, drums (including 55-gallon drums), and metal containers used in transfer operations."
       },
       {
-        "question": "Does Al Ghwasa supply genuine Newson Gale equipment in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised distributor of Newson Gale static grounding and bonding systems across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "Can the VESX45-IP be used with Bond-Rite® and Earth-Rite® systems?",
+        "answer": "Yes, its dual-core design is compatible with both Bond-Rite® and Earth-Rite® grounding systems, supporting interlock control and grounding status indication."
       }
     ]
   },
   {
     "slug": "cen-stat-clamps-cables",
     "name": "Cen-Stat™ Clamps & Cables",
-    "model": "Hytrel® insulated spiral or straight cable",
+    "model": "Cen-Stat™ Range",
     "brand": "Newson Gale",
     "brandSlug": "newson-gale",
-    "categoryLabel": "Static Grounding & Bonding",
-    "heroBannerTitle": "Newson Gale — Cen-Stat™ Clamps & Cables",
+    "categoryLabel": "Static Grounding and Bonding Solutions · Cen-Stat",
+    "heroBannerTitle": "Newson Gale — Cen-Stat™ Static Grounding Clamp & Cable System",
     "images": [
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_02_40_30_PM_wqk5qu_BYrkf0wmk.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_02_40_30_PM_wqk5qu_BYrkf0wmk.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_02_40_30_PM_wqk5qu_BYrkf0wmk.png",
       "https://ik.imagekit.io/ocxgdj8ih/ghwasa-migrated/ChatGPT_Image_Jun_21_2026_02_40_30_PM_wqk5qu_BYrkf0wmk.png"
     ],
-    "overviewTitle": "Cen-Stat™ Clamps & Cable.\nBuilt for Safety.",
+    "overviewTitle": "Cen-Stat™ Range.\nClamps & Cables.",
     "overviewDescription": "Cen-Stat™ is a range of static grounding clamps and cables designed for use in hazardous industrial environments. The system provides reliable grounding and bonding of process equipment using stainless steel clamps and Hytrel®-based cables that combine flexibility, mechanical strength, and chemical resistance.",
     "statCircles": [
       {
-        "value": "Stainless s…",
-        "label": "Clamp Material"
+        "value": "FM / ATEX",
+        "label": "Certified"
       },
       {
-        "value": "Tungsten ca…",
-        "label": "Contact System"
+        "value": "Stainless",
+        "label": "Clamp Body"
       },
       {
-        "value": "Heavy-duty …",
-        "label": "Spring Mechani…"
+        "value": "Hytrel®",
+        "label": "Cable Sheath"
       },
       {
-        "value": "Hytrel® ins…",
-        "label": "Cable Type"
+        "value": "UV & Chem",
+        "label": "Resistant"
       }
     ],
     "highlights": [
       {
-        "title": "Clamp Material",
-        "description": "Stainless steel construction"
+        "title": "Stainless Steel Clamp",
+        "description": "Robust stainless steel construction with heavy-duty torsion spring"
       },
       {
-        "title": "Contact System",
-        "description": "Tungsten carbide teeth for reliable surface penetration"
+        "title": "Tungsten Carbide Teeth",
+        "description": "Reliable surface penetration on drums, containers, and vessels"
       },
       {
-        "title": "Spring Mechanism",
-        "description": "Heavy-duty torsion spring"
+        "title": "Hytrel® Spiral / Straight",
+        "description": "Brightly colored retractable or straight cable with high flexibility"
       },
       {
-        "title": "Cable Type",
-        "description": "Hytrel® insulated spiral or straight cable"
+        "title": "Chemical & UV Resistant",
+        "description": "Resistant to industrial chemicals and outdoor UV exposure"
       },
       {
-        "title": "Cable Properties",
-        "description": "High flexibility with thermoplastic strength and chemical resistance"
+        "title": "Static Dissipative Cable",
+        "description": "Formulated to include static dissipative material for hazardous zones"
       },
       {
-        "title": "Cable Color",
-        "description": "High-visibility industrial grade"
+        "title": "Tested & Certified",
+        "description": "FM approved, ATEX certified; vibration, pull & continuity tested"
       }
     ],
-    "diagramTitle": "Engineered Grounding.\nBuilt to Protect.",
+    "diagramTitle": "Engineered Grounding.\nTested Reliability.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Clamp Material",
-        "description": "Stainless steel construction"
+        "title": "Cen-Stat™ Clamps",
+        "description": "Stainless steel construction with tungsten carbide teeth and heavy-duty spring."
       },
       {
         "num": "02",
-        "title": "Contact System",
-        "description": "Tungsten carbide teeth for reliable surface penetration"
+        "title": "Medium & Large Sizes",
+        "description": "Ideal for grounding drums and containers; medium or large heavy-duty options."
       },
       {
         "num": "03",
-        "title": "Spring Mechanism",
-        "description": "Heavy-duty torsion spring"
+        "title": "Cen-Stat™ Hytrel Cables",
+        "description": "Brightly colored retractable spiral or straight cable for flexibility & strength."
       },
       {
         "num": "04",
-        "title": "Cable Type",
-        "description": "Hytrel® insulated spiral or straight cable"
+        "title": "Chemical & UV Shield",
+        "description": "Resistant to industrial chemicals with UV light and static dissipative protection."
       },
       {
         "num": "05",
-        "title": "Cable Properties",
-        "description": "High flexibility with thermoplastic strength and chemical resistance"
+        "title": "FM & ATEX Certified",
+        "description": "Certified for static grounding and bonding in hazardous locations."
       },
       {
         "num": "06",
-        "title": "Cable Color",
-        "description": "High-visibility industrial grade"
+        "title": "Mechanical & Continuity",
+        "description": "Tested for clamp pressure, electrical continuity, vibration, and pull strength."
       }
     ],
     "benefitCards": [
       {
-        "title": "Static Spark Prevention",
-        "description": "Eliminates hazardous electrostatic discharges in flammable atmospheres."
+        "title": "Drums & Containers",
+        "description": "Ideal for grounding drums, containers, and portable vessels in hazardous areas."
       },
       {
-        "title": "Hazardous Area Compliance",
-        "description": "Meets IEC 60079-32-1, NFPA 77, and API RP 2003 static control standards."
+        "title": "Process Equipment",
+        "description": "Reliable static bonding for industrial vessels and manufacturing equipment."
       },
       {
-        "title": "Oil & Gas / Petrochemical",
-        "description": "Trusted across refineries, fuel gantries, and chemical processing plants."
+        "title": "Medium or Large Duty",
+        "description": "Options available for medium or large heavy-duty grounding operations."
       },
       {
-        "title": "Rugged Field Construction",
-        "description": "Built for demanding coastal, offshore, and industrial operating conditions."
+        "title": "Hytrel® Cable Durability",
+        "description": "Combines thermoplastic strength, flexibility, and chemical resistance."
       },
       {
-        "title": "Reliable Earthing Path",
-        "description": "Establishes verified low-resistance bonding to plant earth."
+        "title": "Outdoor UV Exposure",
+        "description": "Formulated with UV protective and static dissipative additives."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Supplied by Al Ghwasa with selection guidance across UAE & GCC."
+        "title": "Verified Testing",
+        "description": "Undergoes clamp pressure, continuity, high-frequency vibration & pull testing."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for Newson Gale Cen-Stat™ Clamps & Cables.",
+    "specsCalloutSubtitle": "Official technical specifications for the Newson Gale Cen-Stat™ Static Grounding Clamp & Cable System.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "Stainless steel cons…",
-        "description": "Clamp Material: Stainless steel construction"
+        "value": "FM / ATEX",
+        "description": "Certified after clamp pressure, continuity, vibration & mechanical pull tests"
       },
       {
         "badge": "Did you know?",
-        "value": "Tungsten carbide tee…",
-        "description": "Contact System: Tungsten carbide teeth for reliable surface penetration"
+        "value": "Hytrel® Cable",
+        "description": "High-visibility static dissipative sheath resistant to chemicals and UV light"
       },
       {
         "badge": "Did you know?",
-        "value": "Heavy-duty torsion s…",
-        "description": "Spring Mechanism: Heavy-duty torsion spring"
+        "value": "304 SS + Teeth",
+        "description": "Stainless steel clamp with heavy-duty torsion spring & tungsten carbide teeth"
       }
     ],
     "specsTableTitle": "The Specifications",
     "specsTableSubtitle": "Complete technical specifications for Newson Gale Cen-Stat™ Clamps & Cables.",
     "specifications": [
+      {
+        "parameter": "Equipment",
+        "value": "Cen-Stat™ Static Grounding Clamp & Cable System"
+      },
+      {
+        "parameter": "Manufacturer",
+        "value": "Newson Gale"
+      },
+      {
+        "parameter": "Type / Model / Part no",
+        "value": "Cen-Stat™ Range"
+      },
       {
         "parameter": "Clamp Material",
         "value": "Stainless steel construction"
@@ -3379,12 +3503,12 @@ export const NG_PRODUCTS: ProductItem[] = [
     ],
     "faqs": [
       {
-        "question": "What is the Newson Gale Cen-Stat™ Clamps & Cables used for?",
-        "answer": "Cen-Stat™ is a range of static grounding clamps and cables designed for use in hazardous industrial environments. The system provides reliable grounding and bonding of process equipment using stainless steel clamps and Hytrel®-based cables that combine flexibility, mechanical strength, and chemical resistance."
+        "question": "What are Cen-Stat™ Clamps & Cables used for?",
+        "answer": "They are used for static grounding and bonding of drums, containers, process equipment, and industrial vessels in hazardous locations."
       },
       {
-        "question": "Does Al Ghwasa supply genuine Newson Gale equipment in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised distributor of Newson Gale static grounding and bonding systems across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "What testing and certifications does the Cen-Stat™ range carry?",
+        "answer": "The range is FM approved and ATEX certified, tested for clamp pressure, electrical continuity, high-frequency vibration, and mechanical pull."
       }
     ]
   }

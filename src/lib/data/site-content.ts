@@ -31,6 +31,7 @@ export const MAIN_NAVIGATION: NavItem[] = [
   { label: "Industries", href: "/industries" },
   { label: "About Us", href: "/about" },
   { label: "Our Products", href: "/#brands", hasDropdown: true },
+  { label: "Find the right tube", href: "/detection-table" },
   { label: "Blogs", href: "/#blogs" },
   { label: "Experience Centre", href: "/experience-centre" },
 ];
