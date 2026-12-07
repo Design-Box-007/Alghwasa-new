@@ -24,12 +24,16 @@ export interface NavItem {
   label: string;
   href: string;
   hasDropdown?: boolean;
+  hasGastecDropdown?: boolean;
+  hasGastecCountriesDropdown?: boolean;
 }
 
 export const MAIN_NAVIGATION: NavItem[] = [
   { label: "Home", href: "/#home" },
   { label: "Industries", href: "/industries" },
   { label: "About Us", href: "/about" },
+  { label: "Gastec Products", href: "/gastec-products/specialised-sampling-kits", hasGastecDropdown: true },
+  { label: "Gastec By Countries", href: "/gastec-saudi-arabia", hasGastecCountriesDropdown: true },
   { label: "Our Products", href: "/#brands", hasDropdown: true },
   { label: "Find the right tube", href: "/detection-table" },
   { label: "Blogs", href: "/#blogs" },

@@ -7,6 +7,7 @@ import { ChevronDown, ArrowRight } from "lucide-react";
 interface BrandsDropdownProps {
   onSelect?: () => void;
   isActive?: boolean;
+  transparent?: boolean;
 }
 
 interface ProductCategory {
@@ -20,8 +21,8 @@ const PRODUCT_CATEGORIES: ProductCategory[] = [
     name: "Gastec",
     href: "/brands/gastec",
     products: [
-      { name: "Gas Sampling Pump GV-100S / GV-110S", href: "/products/gas-sampling-pump-gv-100s" },
-      { name: "H2S Data Logger GHS-8AT-EX", href: "/products/h2s-data-logger-ghs-8at-ex" },
+      { name: "H2S Data Logger GHS-8AT-EX", href: "/products/h2s-data-loggerghs8atex" },
+      { name: "Gas Sampling Pump GV-100S / GV-110S", href: "/products/gas-sampling-pump-gv100sgv100lsgv110s" },
     ],
   },
   {
@@ -66,7 +67,11 @@ const PRODUCT_CATEGORIES: ProductCategory[] = [
   },
 ];
 
-export function BrandsDropdown({ onSelect, isActive = false }: BrandsDropdownProps) {
+export function BrandsDropdown({
+  onSelect,
+  isActive = false,
+  transparent = false,
+}: BrandsDropdownProps) {
   const [isOpen, setIsOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
   const closeTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -143,10 +148,17 @@ export function BrandsDropdown({ onSelect, isActive = false }: BrandsDropdownPro
         aria-expanded={isOpen}
         aria-haspopup="true"
         onClick={() => setIsOpen((prev) => !prev)}
-        className={`relative inline-flex items-center gap-1.5 px-3 py-2 text-sm rounded-md transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0F2E53] ${isActive
-          ? "text-[#0F2E53] font-bold"
-          : "text-[#0F2E53]/75 hover:text-[#0F2E53] font-medium"
-          }`}
+        className={`relative inline-flex items-center gap-1.5 px-3 py-2 text-sm rounded-md transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 ${
+          transparent
+            ? `focus-visible:ring-white ${
+                isActive ? "text-white font-bold" : "text-white/90 hover:text-white font-medium"
+              }`
+            : `focus-visible:ring-[#0F2E53] ${
+                isActive
+                  ? "text-[#0F2E53] font-bold"
+                  : "text-[#0F2E53]/75 hover:text-[#0F2E53] font-medium"
+              }`
+        }`}
       >
         <span>Our Products</span>
         <ChevronDown
@@ -154,7 +166,11 @@ export function BrandsDropdown({ onSelect, isActive = false }: BrandsDropdownPro
             }`}
         />
         {isActive && (
-          <span className="absolute bottom-0 left-3 right-3 h-[2px] rounded-full bg-[#0F2E53]" />
+          <span
+            className={`absolute bottom-0 left-3 right-3 h-[2px] rounded-full ${
+              transparent ? "bg-white" : "bg-[#0F2E53]"
+            }`}
+          />
         )}
       </button>
 

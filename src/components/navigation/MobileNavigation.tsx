@@ -7,6 +7,8 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { MAIN_NAVIGATION } from "@/lib/data/site-content";
 import { BRANDS } from "@/lib/data/brands";
+import { GASTEC_CATEGORIES } from "@/lib/data/gastec-products";
+import { GASTEC_COUNTRIES } from "@/lib/data/gastec-countries";
 import {
   Menu,
   X,
@@ -19,9 +21,11 @@ import {
   ShieldCheck,
 } from "lucide-react";
 
-export function MobileNavigation() {
+export function MobileNavigation({ transparent = false }: { transparent?: boolean }) {
   const [isOpen, setIsOpen] = useState(false);
   const [brandsExpanded, setBrandsExpanded] = useState(false);
+  const [gastecExpanded, setGastecExpanded] = useState(false);
+  const [countriesExpanded, setCountriesExpanded] = useState(false);
   const [mounted, setMounted] = useState(false);
   const [activeSection, setActiveSection] = useState<string>("home");
   const pathname = usePathname();
@@ -102,7 +106,13 @@ export function MobileNavigation() {
     }
   };
 
-  const isItemActive = (item: { label: string; href: string; hasDropdown?: boolean }): boolean => {
+  const isItemActive = (item: {
+    label: string;
+    href: string;
+    hasDropdown?: boolean;
+    hasGastecDropdown?: boolean;
+    hasGastecCountriesDropdown?: boolean;
+  }): boolean => {
     if (pathname === "/") {
       if (item.href === "/#home" || item.href === "/") {
         return activeSection === "home";
@@ -116,6 +126,12 @@ export function MobileNavigation() {
 
     if (item.hasDropdown || item.href === "/#brands") {
       return pathname.startsWith("/brands");
+    }
+    if (item.hasGastecDropdown) {
+      return pathname.startsWith("/gastec-products");
+    }
+    if (item.hasGastecCountriesDropdown) {
+      return pathname.startsWith("/gastec-") && !pathname.startsWith("/gastec-products");
     }
     if (item.href === "/#blogs" || item.label === "Blogs") {
       return pathname.startsWith("/blogs");
@@ -144,7 +160,11 @@ export function MobileNavigation() {
         aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
         aria-expanded={isOpen}
         onClick={() => setIsOpen((prev) => !prev)}
-        className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#0F2E53]/20 bg-white p-2.5 text-[#0F2E53] hover:bg-slate-50 active:bg-slate-100 transition-colors shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F2E53] cursor-pointer"
+        className={`flex h-11 w-11 items-center justify-center rounded-xl border p-2.5 transition-colors shadow-xs focus-visible:outline-none focus-visible:ring-2 cursor-pointer ${
+          transparent
+            ? "border-white/30 bg-white/10 text-white hover:bg-white/20 focus-visible:ring-white"
+            : "border-[#0F2E53]/20 bg-white text-[#0F2E53] hover:bg-slate-50 active:bg-slate-100 focus-visible:ring-[#0F2E53]"
+        }`}
       >
         {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
       </button>
@@ -257,6 +277,114 @@ export function MobileNavigation() {
                                     }`}
                                   >
                                     <span>{b.name}</span>
+                                    <ChevronRight className="w-3 h-3 text-slate-400" />
+                                  </Link>
+                                );
+                              })}
+                            </div>
+                          )}
+                        </div>
+                      );
+                    }
+
+                    if (item.hasGastecDropdown) {
+                      return (
+                        <div key={item.label} className="border-b border-slate-100 pb-1">
+                          <button
+                            type="button"
+                            onClick={(e) => {
+                              e.preventDefault();
+                              e.stopPropagation();
+                              setGastecExpanded((prev) => !prev);
+                            }}
+                            className={`group flex w-full items-center justify-between py-3 px-3.5 text-[15px] rounded-xl transition-colors cursor-pointer ${
+                              isActive
+                                ? "bg-[#0F2E53]/10 text-[#0F2E53] font-bold"
+                                : "text-[#0F2E53]/85 hover:bg-slate-50 hover:text-[#0F2E53] font-semibold"
+                            }`}
+                          >
+                            <span>{item.label}</span>
+                            <span
+                              className={`flex h-7 w-7 items-center justify-center rounded-lg transition-all duration-200 shrink-0 ${
+                                gastecExpanded
+                                  ? "bg-[#0F2E53] text-white rotate-180"
+                                  : "bg-[#0F2E53]/5 text-[#0F2E53] group-hover:bg-[#0F2E53]/10"
+                              }`}
+                            >
+                              <ChevronDown className="h-4 w-4 stroke-[2.5]" />
+                            </span>
+                          </button>
+
+                          {gastecExpanded && (
+                            <div className="mt-1 ml-4 pl-3 border-l-2 border-[#0F2E53]/20 space-y-1 max-h-60 overflow-y-auto">
+                              {GASTEC_CATEGORIES.map((cat) => {
+                                const isCatActive = pathname === `/gastec-products/${cat.slug}`;
+                                return (
+                                  <Link
+                                    key={cat.slug}
+                                    href={`/gastec-products/${cat.slug}`}
+                                    onClick={() => handleLinkClick(`/gastec-products/${cat.slug}`)}
+                                    className={`flex items-center justify-between py-1.5 px-2 text-xs rounded-md transition-colors ${
+                                      isCatActive
+                                        ? "bg-[#0F2E53]/10 text-[#0F2E53] font-bold"
+                                        : "font-medium text-slate-600 hover:text-[#0F2E53] hover:bg-slate-50"
+                                    }`}
+                                  >
+                                    <span>{cat.name}</span>
+                                    <ChevronRight className="w-3 h-3 text-slate-400" />
+                                  </Link>
+                                );
+                              })}
+                            </div>
+                          )}
+                        </div>
+                      );
+                    }
+
+                    if (item.hasGastecCountriesDropdown) {
+                      return (
+                        <div key={item.label} className="border-b border-slate-100 pb-1">
+                          <button
+                            type="button"
+                            onClick={(e) => {
+                              e.preventDefault();
+                              e.stopPropagation();
+                              setCountriesExpanded((prev) => !prev);
+                            }}
+                            className={`group flex w-full items-center justify-between py-3 px-3.5 text-[15px] rounded-xl transition-colors cursor-pointer ${
+                              isActive
+                                ? "bg-[#0F2E53]/10 text-[#0F2E53] font-bold"
+                                : "text-[#0F2E53]/85 hover:bg-slate-50 hover:text-[#0F2E53] font-semibold"
+                            }`}
+                          >
+                            <span>{item.label}</span>
+                            <span
+                              className={`flex h-7 w-7 items-center justify-center rounded-lg transition-all duration-200 shrink-0 ${
+                                countriesExpanded
+                                  ? "bg-[#0F2E53] text-white rotate-180"
+                                  : "bg-[#0F2E53]/5 text-[#0F2E53] group-hover:bg-[#0F2E53]/10"
+                              }`}
+                            >
+                              <ChevronDown className="h-4 w-4 stroke-[2.5]" />
+                            </span>
+                          </button>
+
+                          {countriesExpanded && (
+                            <div className="mt-1 ml-4 pl-3 border-l-2 border-[#0F2E53]/20 space-y-1 max-h-60 overflow-y-auto">
+                              {GASTEC_COUNTRIES.map((country) => {
+                                const isCountryActive = pathname === `/${country.slug}`;
+                                return (
+                                  <Link
+                                    key={country.slug}
+                                    href={`/${country.slug}`}
+                                    onClick={() => handleLinkClick(`/${country.slug}`)}
+                                    className={`flex items-center justify-between py-1.5 px-2 text-xs rounded-md transition-colors ${
+                                      isCountryActive
+                                        ? "bg-[#0F2E53]/10 text-[#0F2E53] font-bold"
+                                        : "font-medium text-slate-600 hover:text-[#0F2E53] hover:bg-slate-50"
+                                    }`}
+                                  >
+                                    <span>{country.navLabel}</span>
                                     <ChevronRight className="w-3 h-3 text-slate-400" />
                                   </Link>
                                 );
