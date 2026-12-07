@@ -175,7 +175,7 @@ export function BlogSection({
               key={card.slug}
               style={cardStyle}
               onClick={() => setActiveIndex(idx)}
-              className="cursor-pointer group w-[265px] sm:w-[290px] lg:w-[335px] xl:w-[350px]"
+              className="cursor-pointer group w-[295px] sm:w-[320px] lg:w-[365px] xl:w-[385px]"
             >
               <Link
                 href={`/blogs/${card.slug}`}
@@ -189,7 +189,7 @@ export function BlogSection({
               >
                 {/* Dynamic Technical Editorial Card (Aspect ratio 1800/2400) in Theme Blue */}
                 <div
-                  className="relative w-full overflow-hidden rounded-[22px] bg-gradient-to-br from-[#071933] via-[#0F2E53] to-[#164377] p-4 sm:p-4.5 lg:p-5 flex flex-col justify-between shadow-[0px_18px_40px_0px_rgba(15,46,83,0.25)] border border-white/15 transition-all duration-300 group-hover:shadow-[0px_24px_50px_0px_rgba(15,46,83,0.38)] group-hover:border-cyan-400/40 text-left select-none"
+                  className="relative w-full overflow-hidden rounded-[22px] bg-gradient-to-br from-[#071933] via-[#0F2E53] to-[#164377] p-4.5 sm:p-5 lg:p-6 flex flex-col justify-between shadow-[0px_18px_40px_0px_rgba(15,46,83,0.25)] border border-white/15 transition-all duration-300 group-hover:shadow-[0px_24px_50px_0px_rgba(15,46,83,0.38)] group-hover:border-cyan-400/40 text-left select-none"
                   style={{
                     width: "100%",
                     aspectRatio: "1800 / 2400",
@@ -220,11 +220,11 @@ export function BlogSection({
                   </div>
 
                   {/* Middle: Prominent Article Title & Concise Excerpt */}
-                  <div className="relative z-10 my-auto py-1">
-                    <h4 className="font-bold text-[13px] sm:text-[13.5px] lg:text-[14.5px] leading-snug text-white group-hover:text-cyan-200 transition-colors line-clamp-2 tracking-tight">
+                  <div className="relative z-10 my-auto py-1.5">
+                    <h4 className="font-bold text-[14px] sm:text-[15px] lg:text-[16px] leading-snug text-white group-hover:text-cyan-200 transition-colors line-clamp-2 tracking-tight">
                       {card.title}
                     </h4>
-                    <p className="mt-1 lg:mt-1.5 text-[10.5px] sm:text-[11px] lg:text-[11.5px] leading-relaxed text-slate-300/85 line-clamp-2 font-normal">
+                    <p className="mt-1.5 lg:mt-2 text-[11.5px] sm:text-xs lg:text-[12.5px] leading-relaxed text-slate-200/90 line-clamp-3 font-normal">
                       {card.excerpt}
                     </p>
                   </div>

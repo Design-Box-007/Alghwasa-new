@@ -366,7 +366,7 @@ export function FeaturedProducts({
       <div className="relative w-full rounded-2xl sm:rounded-3xl border border-slate-200 bg-slate-50/70 p-3 sm:p-5 lg:p-6">
 
         {/* 3-Column Responsive Layout:
-            - Mobile: Center Stage (top), Pointers 1-3 (middle), Pointers 4-6 (bottom)
+            - Mobile: Pointers 1-3 (top), Center Stage (middle), Pointers 4-6 (bottom)
             - Tablet: Center Stage (full width), Pointers 1-3 & 4-6 (side-by-side)
             - Desktop: 3 Columns (Left 1-3, Center Product in White, Right 4-6) */}
         <div
@@ -378,7 +378,7 @@ export function FeaturedProducts({
           {/* ========================================================= */}
           {/* 1. LEFT FLANK (BLUE): Pointers 1 - 3                      */}
           {/* ========================================================= */}
-          <div className="col-span-1 sm:col-span-1 lg:col-span-3 order-2 lg:order-1 flex flex-col justify-between rounded-2xl sm:rounded-3xl bg-[#0F2E53] p-5 sm:p-6 text-white border border-[#164377]/80">
+          <div className="col-span-1 sm:col-span-1 lg:col-span-3 order-1 sm:order-2 lg:order-1 flex flex-col justify-between rounded-2xl sm:rounded-3xl bg-[#0F2E53] p-5 sm:p-6 text-white border border-[#164377]/80">
             <div className="space-y-4">
               <span className="text-[10px] sm:text-[11px] font-mono uppercase tracking-wider text-cyan-400 font-bold block pb-2 border-b border-white/10">
                 Core Specifications (01 - 03)
@@ -411,7 +411,7 @@ export function FeaturedProducts({
           {/* ========================================================= */}
           {/* 2. CENTER STAGE (PURE WHITE): Brand Name & Product Image  */}
           {/* ========================================================= */}
-          <div className="col-span-1 sm:col-span-2 lg:col-span-6 order-1 lg:order-2 flex flex-col items-center justify-between rounded-2xl sm:rounded-3xl bg-white border border-slate-200 p-5 sm:p-7 min-h-[400px] sm:min-h-[460px] lg:min-h-[480px]">
+          <div className="col-span-1 sm:col-span-2 lg:col-span-6 order-2 sm:order-1 lg:order-2 flex flex-col items-center justify-between rounded-2xl sm:rounded-3xl bg-white border border-slate-200 p-5 sm:p-7 min-h-[400px] sm:min-h-[460px] lg:min-h-[480px]">
             {/* Brand Name Placed Above Image in White Area */}
             <div className="w-full text-center space-y-1 mb-2">
               <div className="inline-flex items-center gap-2">
