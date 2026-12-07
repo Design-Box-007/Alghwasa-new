@@ -3,6 +3,8 @@
 import { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import { ChevronDown, ArrowRight } from "lucide-react";
+import { GASTEC_CATEGORIES } from "@/lib/data/gastec-products";
+import { GASTEC_COUNTRIES } from "@/lib/data/gastec-countries";
 
 interface BrandsDropdownProps {
   onSelect?: () => void;
@@ -19,11 +21,8 @@ interface ProductCategory {
 const PRODUCT_CATEGORIES: ProductCategory[] = [
   {
     name: "Gastec",
-    href: "/brands/gastec",
-    products: [
-      { name: "H2S Data Logger GHS-8AT-EX", href: "/products/h2s-data-loggerghs8atex" },
-      { name: "Gas Sampling Pump GV-100S / GV-110S", href: "/products/gas-sampling-pump-gv100sgv100lsgv110s" },
-    ],
+    href: "/gastec-products",
+    products: [],
   },
   {
     name: "Newson Gale",
@@ -73,6 +72,7 @@ export function BrandsDropdown({
   transparent = false,
 }: BrandsDropdownProps) {
   const [isOpen, setIsOpen] = useState(false);
+  const [gastecSubMenu, setGastecSubMenu] = useState<"products" | "countries" | null>(null);
   const dropdownRef = useRef<HTMLDivElement>(null);
   const closeTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -184,7 +184,7 @@ export function BrandsDropdown({
                 Our Products
               </span>
               <Link
-                href="/#brands"
+                href="/products"
                 onClick={handleLinkClick}
                 className="inline-flex items-center gap-1 text-xs font-medium text-slate-600 hover:text-[#0F2E53] transition-colors"
               >
@@ -213,20 +213,90 @@ export function BrandsDropdown({
                       {category.name}
                     </Link>
 
-                    <ul className="space-y-2">
-                      {category.products.map((product) => (
-                        <li key={product.name}>
-                          <Link
-                            href={product.href}
-                            onClick={handleLinkClick}
-                            className="group flex items-start gap-2 text-[12.5px] text-slate-600 hover:text-[#0F2E53] transition-colors leading-snug"
+                    {category.products.length > 0 && (
+                      <ul className="space-y-2">
+                        {category.products.map((product) => (
+                          <li key={product.name}>
+                            <Link
+                              href={product.href}
+                              onClick={handleLinkClick}
+                              className="group flex items-start gap-2 text-[12.5px] text-slate-600 hover:text-[#0F2E53] transition-colors leading-snug"
+                            >
+                              <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-[#0F2E53] transition-colors shrink-0 mt-1.5" />
+                              <span>{product.name}</span>
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+
+                    {category.name === "Gastec" && (
+                      <div className="space-y-2">
+                        <div>
+                          <button
+                            type="button"
+                            onClick={() =>
+                              setGastecSubMenu((prev) => (prev === "products" ? null : "products"))
+                            }
+                            className="flex w-full items-center justify-between text-[12.5px] font-semibold text-[#0F2E53] hover:text-[#0066FF] transition-colors cursor-pointer py-0.5"
                           >
-                            <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover:bg-[#0F2E53] transition-colors shrink-0 mt-1.5" />
-                            <span>{product.name}</span>
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
+                            <span>Gastec Products</span>
+                            <ChevronDown
+                              className={`w-3.5 h-3.5 transition-transform duration-150 ${
+                                gastecSubMenu === "products" ? "rotate-180" : ""
+                              }`}
+                            />
+                          </button>
+                          {gastecSubMenu === "products" && (
+                            <ul className="mt-1.5 ml-2 pl-2.5 border-l border-slate-200 space-y-1.5">
+                              {GASTEC_CATEGORIES.map((cat) => (
+                                <li key={cat.slug}>
+                                  <Link
+                                    href={`/gastec-products/${cat.slug}`}
+                                    onClick={handleLinkClick}
+                                    className="block text-[12px] text-slate-600 hover:text-[#0F2E53] transition-colors leading-snug"
+                                  >
+                                    {cat.name}
+                                  </Link>
+                                </li>
+                              ))}
+                            </ul>
+                          )}
+                        </div>
+
+                        <div>
+                          <button
+                            type="button"
+                            onClick={() =>
+                              setGastecSubMenu((prev) => (prev === "countries" ? null : "countries"))
+                            }
+                            className="flex w-full items-center justify-between text-[12.5px] font-semibold text-[#0F2E53] hover:text-[#0066FF] transition-colors cursor-pointer py-0.5"
+                          >
+                            <span>Gastec By Countries</span>
+                            <ChevronDown
+                              className={`w-3.5 h-3.5 transition-transform duration-150 ${
+                                gastecSubMenu === "countries" ? "rotate-180" : ""
+                              }`}
+                            />
+                          </button>
+                          {gastecSubMenu === "countries" && (
+                            <ul className="mt-1.5 ml-2 pl-2.5 border-l border-slate-200 space-y-1.5">
+                              {GASTEC_COUNTRIES.map((country) => (
+                                <li key={country.slug}>
+                                  <Link
+                                    href={`/${country.slug}`}
+                                    onClick={handleLinkClick}
+                                    className="block text-[12px] text-slate-600 hover:text-[#0F2E53] transition-colors leading-snug"
+                                  >
+                                    {country.navLabel}
+                                  </Link>
+                                </li>
+                              ))}
+                            </ul>
+                          )}
+                        </div>
+                      </div>
+                    )}
                   </div>
 
                   <div className="mt-3 pt-2 border-t border-slate-200/60">

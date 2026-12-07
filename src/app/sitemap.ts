@@ -51,6 +51,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.9,
     },
+    {
+      url: `${siteUrl}/gastec-products`,
+      lastModified: "2026-12-07",
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${siteUrl}/products`,
+      lastModified: "2026-12-07",
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
   ];
 
   const brandRoutes: MetadataRoute.Sitemap = BRANDS.map((brand) => ({

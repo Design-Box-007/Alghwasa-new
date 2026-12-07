@@ -125,7 +125,11 @@ export function MobileNavigation({ transparent = false }: { transparent?: boolea
     }
 
     if (item.hasDropdown || item.href === "/#brands") {
-      return pathname.startsWith("/brands");
+      return (
+        pathname.startsWith("/brands") ||
+        pathname.startsWith("/gastec-") ||
+        pathname.startsWith("/products")
+      );
     }
     if (item.hasGastecDropdown) {
       return pathname.startsWith("/gastec-products");
@@ -251,8 +255,8 @@ export function MobileNavigation({ transparent = false }: { transparent?: boolea
                           {brandsExpanded && (
                             <div className="mt-1 ml-4 pl-3 border-l-2 border-[#0F2E53]/20 space-y-1 max-h-60 overflow-y-auto">
                               <Link
-                                href="/#brands"
-                                onClick={() => handleLinkClick("/#brands")}
+                                href="/products"
+                                onClick={() => handleLinkClick("/products")}
                                 className="flex items-center justify-between py-2 px-2 text-xs font-bold text-[#0F2E53] hover:text-[#164377] transition-colors"
                               >
                                 <span>Browse All Products</span>
@@ -264,21 +268,91 @@ export function MobileNavigation({ transparent = false }: { transparent?: boolea
                               ]
                                 .filter((b): b is (typeof BRANDS)[number] => Boolean(b))
                                 .map((b) => {
-                                const isBrandActive = pathname === `/brands/${b.slug}`;
+                                const brandHref = b.slug === "gastec" ? "/gastec-products" : `/brands/${b.slug}`;
+                                const isBrandActive = pathname === brandHref;
                                 return (
-                                  <Link
-                                    key={b.slug}
-                                    href={`/brands/${b.slug}`}
-                                    onClick={() => handleLinkClick(`/brands/${b.slug}`)}
-                                    className={`flex items-center justify-between py-1.5 px-2 text-xs rounded-md transition-colors ${
-                                      isBrandActive
-                                        ? "bg-[#0F2E53]/10 text-[#0F2E53] font-bold"
-                                        : "font-medium text-slate-600 hover:text-[#0F2E53] hover:bg-slate-50"
-                                    }`}
-                                  >
-                                    <span>{b.name}</span>
-                                    <ChevronRight className="w-3 h-3 text-slate-400" />
-                                  </Link>
+                                  <div key={b.slug}>
+                                    <Link
+                                      href={brandHref}
+                                      onClick={() => handleLinkClick(brandHref)}
+                                      className={`flex items-center justify-between py-1.5 px-2 text-xs rounded-md transition-colors ${
+                                        isBrandActive
+                                          ? "bg-[#0F2E53]/10 text-[#0F2E53] font-bold"
+                                          : "font-medium text-slate-600 hover:text-[#0F2E53] hover:bg-slate-50"
+                                      }`}
+                                    >
+                                      <span>{b.name}</span>
+                                      <ChevronRight className="w-3 h-3 text-slate-400" />
+                                    </Link>
+
+                                    {b.slug === "gastec" && (
+                                      <div className="ml-3 pl-2.5 border-l border-slate-200 space-y-1 my-1">
+                                        <button
+                                          type="button"
+                                          onClick={() => setGastecExpanded((prev) => !prev)}
+                                          className="flex w-full items-center justify-between py-1 px-1.5 text-[11px] font-semibold text-[#0F2E53] hover:bg-slate-50 rounded cursor-pointer"
+                                        >
+                                          <span>Gastec Products</span>
+                                          <ChevronDown
+                                            className={`w-3 h-3 transition-transform ${
+                                              gastecExpanded ? "rotate-180" : ""
+                                            }`}
+                                          />
+                                        </button>
+                                        {gastecExpanded && (
+                                          <div className="ml-2 pl-2 border-l border-slate-200 space-y-0.5">
+                                            {GASTEC_CATEGORIES.map((cat) => (
+                                              <Link
+                                                key={cat.slug}
+                                                href={`/gastec-products/${cat.slug}`}
+                                                onClick={() =>
+                                                  handleLinkClick(`/gastec-products/${cat.slug}`)
+                                                }
+                                                className={`block py-1 px-1.5 text-[11px] rounded ${
+                                                  pathname === `/gastec-products/${cat.slug}`
+                                                    ? "bg-[#0F2E53]/10 text-[#0F2E53] font-bold"
+                                                    : "text-slate-600 hover:text-[#0F2E53]"
+                                                }`}
+                                              >
+                                                {cat.name}
+                                              </Link>
+                                            ))}
+                                          </div>
+                                        )}
+
+                                        <button
+                                          type="button"
+                                          onClick={() => setCountriesExpanded((prev) => !prev)}
+                                          className="flex w-full items-center justify-between py-1 px-1.5 text-[11px] font-semibold text-[#0F2E53] hover:bg-slate-50 rounded cursor-pointer"
+                                        >
+                                          <span>Gastec By Countries</span>
+                                          <ChevronDown
+                                            className={`w-3 h-3 transition-transform ${
+                                              countriesExpanded ? "rotate-180" : ""
+                                            }`}
+                                          />
+                                        </button>
+                                        {countriesExpanded && (
+                                          <div className="ml-2 pl-2 border-l border-slate-200 space-y-0.5">
+                                            {GASTEC_COUNTRIES.map((country) => (
+                                              <Link
+                                                key={country.slug}
+                                                href={`/${country.slug}`}
+                                                onClick={() => handleLinkClick(`/${country.slug}`)}
+                                                className={`block py-1 px-1.5 text-[11px] rounded ${
+                                                  pathname === `/${country.slug}`
+                                                    ? "bg-[#0F2E53]/10 text-[#0F2E53] font-bold"
+                                                    : "text-slate-600 hover:text-[#0F2E53]"
+                                                }`}
+                                              >
+                                                {country.navLabel}
+                                              </Link>
+                                            ))}
+                                          </div>
+                                        )}
+                                      </div>
+                                    )}
+                                  </div>
                                 );
                               })}
                             </div>
