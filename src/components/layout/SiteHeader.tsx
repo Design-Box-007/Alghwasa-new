@@ -70,7 +70,11 @@ export function SiteHeader({ variant = "default" }: SiteHeaderProps) {
       return pathname.startsWith("/gastec-") && !pathname.startsWith("/gastec-products");
     }
     if (item.hasDropdown || item.href === "/#brands") {
-      return pathname.startsWith("/brands");
+      return (
+        pathname.startsWith("/brands") ||
+        pathname.startsWith("/gastec-") ||
+        pathname.startsWith("/products")
+      );
     }
     if (item.href === "/#blogs" || item.label === "Blogs") {
       return pathname.startsWith("/blogs");
