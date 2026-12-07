@@ -120,19 +120,28 @@ body {
   animation-play-state: paused;
 }
 
-/* Blog Cover Flow responsive geometry */
+/* Blog Cover Flow responsive geometry (mathematically equal gaps between scaled cards) */
 .blog-coverflow-stage {
-  --tx-1: 275px;
-  --tx-2: 475px;
-  --tx-3: 660px;
-  height: 460px;
+  --tx-1: 307px;
+  --tx-2: 550px;
+  --tx-3: 764px;
+  height: 465px;
 }
 
 @media (min-width: 1024px) {
   .blog-coverflow-stage {
-    --tx-1: 345px;
-    --tx-2: 590px;
-    --tx-3: 820px;
-    height: 545px;
+    --tx-1: 351px;
+    --tx-2: 629px;
+    --tx-3: 874px;
+    height: 525px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .blog-coverflow-stage {
+    --tx-1: 371px;
+    --tx-2: 665px;
+    --tx-3: 924px;
+    height: 555px;
   }
 }
