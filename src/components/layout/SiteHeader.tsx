@@ -6,10 +6,17 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { MAIN_NAVIGATION } from "@/lib/data/site-content";
 import { BrandsDropdown } from "@/components/navigation/BrandsDropdown";
+import { GastecDropdown } from "@/components/navigation/GastecDropdown";
+import { GastecCountriesDropdown } from "@/components/navigation/GastecCountriesDropdown";
 import { MobileNavigation } from "@/components/navigation/MobileNavigation";
 import { PhoneCall } from "lucide-react";
 
-export function SiteHeader() {
+interface SiteHeaderProps {
+  variant?: "default" | "transparent";
+}
+
+export function SiteHeader({ variant = "default" }: SiteHeaderProps) {
+  const isTransparent = variant === "transparent";
   const pathname = usePathname();
   const [activeSection, setActiveSection] = useState<string>("home");
 
@@ -38,7 +45,13 @@ export function SiteHeader() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, [pathname]);
 
-  const isItemActive = (item: { label: string; href: string; hasDropdown?: boolean }): boolean => {
+  const isItemActive = (item: {
+    label: string;
+    href: string;
+    hasDropdown?: boolean;
+    hasGastecDropdown?: boolean;
+    hasGastecCountriesDropdown?: boolean;
+  }): boolean => {
     if (pathname === "/") {
       if (item.href === "/#home" || item.href === "/") {
         return activeSection === "home";
@@ -50,6 +63,12 @@ export function SiteHeader() {
       return pathname === item.href;
     }
 
+    if (item.hasGastecDropdown) {
+      return pathname.startsWith("/gastec-products");
+    }
+    if (item.hasGastecCountriesDropdown) {
+      return pathname.startsWith("/gastec-") && !pathname.startsWith("/gastec-products");
+    }
     if (item.hasDropdown || item.href === "/#brands") {
       return pathname.startsWith("/brands");
     }
@@ -79,7 +98,13 @@ export function SiteHeader() {
   };
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-[#0F2E53]/15 bg-white/95 backdrop-blur-md transition-colors">
+    <header
+      className={
+        isTransparent
+          ? "absolute top-[20px] left-[20px] right-[20px] z-40 bg-transparent transition-colors"
+          : "sticky top-0 z-50 w-full border-b border-[#0F2E53]/15 bg-white/95 backdrop-blur-md transition-colors"
+      }
+    >
       <div className="w-full max-w-[1536px] mx-auto flex h-18 sm:h-20 lg:h-22 items-center justify-between px-4 sm:px-6 lg:px-10 xl:px-12">
         {/* Brand Logo - Moved to the left, enlarged & legible */}
         <div className="flex items-center shrink-0">
@@ -94,7 +119,9 @@ export function SiteHeader() {
               width={240}
               height={75}
               priority
-              className="h-11 sm:h-13 lg:h-15 w-auto object-contain logo-navy drop-shadow-xs"
+              className={`h-11 sm:h-13 lg:h-15 w-auto object-contain drop-shadow-xs ${
+                isTransparent ? "brightness-0 invert" : "logo-navy"
+              }`}
             />
           </Link>
         </div>
@@ -104,23 +131,43 @@ export function SiteHeader() {
           {MAIN_NAVIGATION.map((item) => {
             const isActive = isItemActive(item);
 
+            if (item.hasGastecDropdown) {
+              return <GastecDropdown key={item.label} isActive={isActive} transparent={isTransparent} />;
+            }
+            if (item.hasGastecCountriesDropdown) {
+              return (
+                <GastecCountriesDropdown
+                  key={item.label}
+                  isActive={isActive}
+                  transparent={isTransparent}
+                />
+              );
+            }
             if (item.hasDropdown) {
-              return <BrandsDropdown key={item.label} isActive={isActive} />;
+              return <BrandsDropdown key={item.label} isActive={isActive} transparent={isTransparent} />;
             }
 
             return (
               <Link
                 key={item.label}
                 href={item.href}
-                className={`relative px-3 py-2 text-sm font-medium rounded-md transition-colors ${
-                  isActive
+                className={`relative px-3 py-2 text-sm font-medium rounded-md transition-colors whitespace-nowrap ${
+                  isTransparent
+                    ? isActive
+                      ? "text-white font-bold"
+                      : "text-white/90 hover:text-white"
+                    : isActive
                     ? "text-[#0F2E53] font-bold"
                     : "text-[#0F2E53]/75 hover:text-[#0F2E53]"
                 }`}
               >
                 {item.label}
                 {isActive && (
-                  <span className="absolute bottom-0 left-3 right-3 h-[2px] rounded-full bg-[#0F2E53]" />
+                  <span
+                    className={`absolute bottom-0 left-3 right-3 h-[2px] rounded-full ${
+                      isTransparent ? "bg-white" : "bg-[#0F2E53]"
+                    }`}
+                  />
                 )}
               </Link>
             );
@@ -131,13 +178,25 @@ export function SiteHeader() {
         <div className="flex items-center gap-3 shrink-0">
           <Link
             href="/contact"
-            className="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-[#0F2E53] px-3.5 py-1.5 text-xs font-semibold text-white shadow-sm shadow-[#0F2E53]/20 hover:bg-[#164377] transition-all hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F2E53]"
+            className={`hidden sm:inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-all hover:shadow-md focus-visible:outline-none focus-visible:ring-2 ${
+              isTransparent
+                ? "bg-white text-[#0F2E53] shadow-md hover:bg-gray-100 focus-visible:ring-white"
+                : "bg-[#0F2E53] text-white shadow-sm shadow-[#0F2E53]/20 hover:bg-[#164377] focus-visible:ring-[#0F2E53]"
+            }`}
           >
-            <PhoneCall className="w-3.5 h-3.5" />
+            <span
+              className={
+                isTransparent
+                  ? "flex items-center justify-center w-5 h-5 rounded-full bg-[#0F2E53] text-white"
+                  : "flex items-center justify-center"
+              }
+            >
+              <PhoneCall className="w-3 h-3" />
+            </span>
             <span>Request a Quote</span>
           </Link>
 
-          <MobileNavigation />
+          <MobileNavigation transparent={isTransparent} />
         </div>
       </div>
     </header>

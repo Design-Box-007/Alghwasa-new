@@ -2,6 +2,8 @@ import { MetadataRoute } from "next";
 import { BRANDS } from "@/lib/data/brands";
 import { BLOGS } from "@/lib/data/blogs";
 import { PRODUCTS } from "@/lib/data/products";
+import { GASTEC_CATEGORIES } from "@/lib/data/gastec-products";
+import { GASTEC_COUNTRIES } from "@/lib/data/gastec-countries";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.ghwasa.com";
@@ -72,5 +74,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticRoutes, ...brandRoutes, ...productRoutes, ...blogRoutes];
+  const gastecCategoryRoutes: MetadataRoute.Sitemap = GASTEC_CATEGORIES.map((cat) => ({
+    url: `${siteUrl}/gastec-products/${cat.slug}`,
+    lastModified: "2026-12-07",
+    changeFrequency: "monthly",
+    priority: 0.8,
+  }));
+
+  const gastecCountryRoutes: MetadataRoute.Sitemap = GASTEC_COUNTRIES.map((c) => ({
+    url: `${siteUrl}/${c.slug}`,
+    lastModified: "2026-12-07",
+    changeFrequency: "monthly",
+    priority: 0.8,
+  }));
+
+  return [
+    ...staticRoutes,
+    ...brandRoutes,
+    ...gastecCategoryRoutes,
+    ...gastecCountryRoutes,
+    ...productRoutes,
+    ...blogRoutes,
+  ];
 }
