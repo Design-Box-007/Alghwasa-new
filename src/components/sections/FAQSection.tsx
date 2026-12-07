@@ -85,12 +85,7 @@ export function FAQSection({
           {/* ========================================================= */}
           <div className="lg:col-span-4 lg:sticky lg:top-20 self-start">
             <RevealAnimation backgroundClass="bg-white" direction="bottom">
-              <h2
-                className="font-serif text-4xl sm:text-5xl font-normal text-[#0F2E53] tracking-tight leading-[1.15]"
-                style={{
-                  fontFamily: "Georgia, Cambria, 'Times New Roman', Times, serif",
-                }}
-              >
+              <h2 className="font-heading text-4xl sm:text-5xl font-bold text-[#0F2E53] tracking-tight leading-[1.15]">
                 Questions
               </h2>
 
@@ -111,12 +106,7 @@ export function FAQSection({
                   <div
                     className="h-full rounded-[20px] bg-[#0F2E53] border border-[#164377]/60 p-6 sm:p-7 flex flex-col justify-start transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:border-cyan-400/50 shadow-sm"
                   >
-                    <h3
-                      className="font-serif text-[17px] sm:text-[18px] text-white font-medium tracking-tight leading-snug"
-                      style={{
-                        fontFamily: "Georgia, Cambria, 'Times New Roman', Times, serif",
-                      }}
-                    >
+                    <h3 className="font-heading text-[17px] sm:text-[18px] text-white font-semibold tracking-tight leading-snug">
                       {faq.question}
                     </h3>
                     <p className="font-sans text-[13px] sm:text-[13.5px] text-white/90 font-normal leading-relaxed mt-2.5">
