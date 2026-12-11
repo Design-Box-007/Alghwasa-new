@@ -6,7 +6,9 @@ export interface GastecCategoryMeta {
   tagline: string;
   overviewTitle: string;
   overviewDescription: string;
+  rangeSubtitle?: string;
   heroImage: string;
+  statCircles?: { value: string; label: string }[];
   productSlugs: string[];
 }
 
@@ -15,9 +17,28 @@ export const GASTEC_CATEGORIES: GastecCategoryMeta[] = [
     "slug": "specialised-sampling-kits",
     "name": "Specialised Sampling Kits",
     "tagline": "Specialised GASTEC Sampling Kits for Precision Gas Detection",
-    "overviewTitle": "What Are Specialised Sampling Kits?",
-    "overviewDescription": "GASTEC specialised sampling kits are purpose-built for detecting and monitoring hazardous gases across sewers, confined spaces, breathing air systems, and industrial plants without complex setup.",
-    "heroImage": "/images/gastec-products/h2s-data-loggerghs8atex-1.png",
+    "overviewTitle": "What Are Specialised Sampling Kits",
+    "overviewDescription": "Specialised sampling kits are purpose-built tools for detecting and measuring hazardous gases in the air, without needing a lab or specialist training. Each kit is designed around a specific safety task, whether that's monitoring one gas continuously over time, testing air quality before workers enter a confined space, or quickly identifying an unknown gas during an emergency. They work on the spot, give results in minutes, and are built to be used directly by site teams rather than sent away for analysis.",
+    "rangeSubtitle": "From the CG-1 breathing air kit to the regulators and connectors that support it, here's everything included in this category.",
+    "heroImage": "/images/gastec-products/h2s-data-loggerghs8atex.png",
+    "statCircles": [
+      {
+        "value": "500+",
+        "label": "detector tubes"
+      },
+      {
+        "value": "7",
+        "label": "countries served"
+      },
+      {
+        "value": "30+",
+        "label": "years experience"
+      },
+      {
+        "value": "1-4",
+        "label": "minutes to result"
+      }
+    ],
     "productSlugs": [
       "h2s-data-loggerghs8atex",
       "gastec-compressed-breathing-air-measurement-kit-cg1",
@@ -35,7 +56,7 @@ export const GASTEC_CATEGORIES: GastecCategoryMeta[] = [
     "tagline": "Precision GASTEC Standard Gas Generation Systems",
     "overviewTitle": "What Are Gas Generator Solutions?",
     "overviewDescription": "GASTEC Gas Generator Solutions (Permeater PD-1C) generate accurate, stable low-concentration calibration gas mixtures for laboratory and field instrument verification.",
-    "heroImage": "/images/gastec-products/permeater-pd1c-1.jpg",
+    "heroImage": "/images/gastec-products/permeater-pd1c.webp",
     "productSlugs": [
       "permeater-pd1c"
     ]
@@ -46,7 +67,7 @@ export const GASTEC_CATEGORIES: GastecCategoryMeta[] = [
     "tagline": "GASTEC Passive Dosimeter Tubes for Time-Weighted Average (TWA) Exposure",
     "overviewTitle": "What Is Passive Gas Monitoring?",
     "overviewDescription": "GASTEC Dosimeter Tubes (Dosi-Tubes) provide effortless, pump-free time-weighted average (TWA) personal and area gas exposure monitoring over full work shifts.",
-    "heroImage": "/images/gastec-products/dosimeter-tubes-twa-1.png",
+    "heroImage": "/images/gastec-products/dosimeter-tubes-twa.png",
     "productSlugs": [
       "dosimeter-tubes-twa"
     ]
@@ -57,7 +78,7 @@ export const GASTEC_CATEGORIES: GastecCategoryMeta[] = [
     "tagline": "GASTEC Gas Sampling Pumps & Direct-Reading Detector Tube System",
     "overviewTitle": "What Is the Gas Detector Tube System?",
     "overviewDescription": "The GASTEC Gas Detector Tube System pairs precision manual piston pumps (GV-100S / GV-100LS / GV-110S) with over 600 colorimetric detector tubes for instant on-site gas readings.",
-    "heroImage": "/images/gastec-products/gas-sampling-pump-gv100sgv100lsgv110s-1.jpg",
+    "heroImage": "/images/gastec-products/gas-sampling-pump-gv100s.webp",
     "productSlugs": [
       "gas-sampling-pump-gv100sgv100lsgv110s"
     ]
@@ -65,10 +86,16 @@ export const GASTEC_CATEGORIES: GastecCategoryMeta[] = [
   {
     "slug": "accessories",
     "name": "Accessories",
-    "tagline": "GASTEC Sampling Accessories, Extension Hoses, Probes & Pyrolyzer",
-    "overviewTitle": "What Are GASTEC Sampling Accessories?",
-    "overviewDescription": "GASTEC accessories—including 351A Extension Hoses, Fumigation Probe 380, Pyrotec Pyrolyzer 860, Extension Pole 350BP-2, and Twin Tube Holder GV500—extend sampling reach into manholes, grain silos, and multi-gas setups.",
-    "heroImage": "/images/gastec-products/351a-extension-hoses-1.png",
+    "tagline": "GASTEC Calibration Equipment & Accessories",
+    "overviewTitle": "What Are GASTEC Accessories",
+    "overviewDescription": "GASTEC accessories and sampling extensions expand the operational versatility of your gas detection equipment. From heavy-duty extension hoses for confined space tanks and manholes to pyrolyzers, telescopic extension poles, and specialized fumigation probes, every accessory ensures safe remote gas sampling.",
+    "heroImage": "/images/gastec-products/accessories-category.png",
+    "statCircles": [
+      { "value": "500+", "label": "detector tubes" },
+      { "value": "7", "label": "countries served" },
+      { "value": "30+", "label": "years experience" },
+      { "value": "1-4", "label": "minutes to result" }
+    ],
     "productSlugs": [
       "351a-extension-hoses",
       "fumigation-probe-380",
@@ -83,144 +110,140 @@ export const GASTEC_PRODUCTS: ProductItem[] = [
   {
     "slug": "h2s-data-loggerghs8atex",
     "name": "H2S Data Logger",
-    "model": "H2S Data Logger-GHS-8AT-EX",
+    "model": "GASTEC H2S Data Logger GHS-8AT-EX",
     "brand": "Gastec",
     "brandSlug": "gastec",
     "categoryLabel": "Specialised Sampling Kits",
-    "heroBannerTitle": "GASTEC Specialised Sampling Kits — H2S Data Logger",
+    "heroBannerTitle": "GASTEC H2S Data Logger GHS-8AT-EX",
     "images": [
-      "/images/gastec-products/h2s-data-loggerghs8atex-1.png",
-      "/images/gastec-products/h2s-data-loggerghs8atex-2.png",
-      "/images/gastec-products/h2s-data-loggerghs8atex-3.png",
-      "/images/gastec-products/h2s-data-loggerghs8atex-4.png",
-      "/images/gastec-products/h2s-data-loggerghs8atex-5.png"
+      "/images/gastec-products/h2s-data-loggerghs8atex.png"
     ],
-    "overviewTitle": "H2S Data Logger.\nBuilt for Precision.",
+    "overviewTitle": "Accurate. Continuous.\nBuilt to Last.",
     "overviewDescription": "Monitoring hydrogen sulphide (H2S) in sewer systems and wastewater networks is critical for corrosion prevention and worker safety. The GASTEC GHS-8AT-EX provides continuous, unattended 24/7 logging with high precision and extreme field resilience.",
     "statCircles": [
       {
-        "value": "Hydrogen Su…",
-        "label": "Target Gas"
+        "value": "0 - 3000",
+        "label": "PPM Range"
       },
       {
-        "value": "0 to 3",
-        "label": "Measurement Ra…"
+        "value": "3",
+        "label": "Months Battery Life"
       },
       {
-        "value": "±5% of full…",
-        "label": "Accuracy"
+        "value": "45,960",
+        "label": "Data Points Logged"
       },
       {
-        "value": "LCD",
-        "label": "Display"
+        "value": "IP66/67",
+        "label": "Water & Dust Rated"
       }
     ],
     "highlights": [
       {
-        "title": "Target Gas",
-        "description": "Hydrogen Sulphide (H2S)"
+        "title": "Compact & Lightweight",
+        "description": "Only 390g, easy to carry into sewers and confined spaces."
       },
       {
-        "title": "Measurement Range",
-        "description": "0 to 3,000 ppm"
+        "title": "Continuous H2S Monitoring",
+        "description": "Tracks hydrogen sulphide levels around the clock, not just a single reading."
       },
       {
-        "title": "Accuracy",
-        "description": "±5% of full scale"
+        "title": "Digital Display",
+        "description": "Shows live concentration, temperature, and battery status at a glance."
       },
       {
-        "title": "Display",
-        "description": "LCD, concentration, temperature, battery, time"
+        "title": "Fast Response Time",
+        "description": "Detects rising H2S levels early, before conditions become dangerous."
       },
       {
-        "title": "Battery Life",
-        "description": "3 months (2 x AA alkaline)"
+        "title": "ATEX Certified & IP66/67 Rated",
+        "description": "Built for hazardous sewer environments, water and dust resistant."
       },
       {
-        "title": "Backup Battery",
-        "description": "5 years (retains data without main power)"
+        "title": "USB Data Transfer",
+        "description": "Download up to 31 days of logged data straight to a PC."
       }
     ],
-    "diagramTitle": "Simple to Use.\nBuilt to Measure.",
+    "diagramTitle": "Simple to Use.\nBuilt to Monitor.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Target Gas",
-        "description": "Hydrogen Sulphide (H2S)"
+        "title": "Instant Status Check",
+        "description": "View H2S concentration, temperature, and battery life on one display."
       },
       {
         "num": "02",
-        "title": "Measurement Range",
-        "description": "0 to 3,000 ppm"
+        "title": "Smart Power Control",
+        "description": "Set custom recording windows to conserve battery during long deployments."
       },
       {
         "num": "03",
-        "title": "Accuracy",
-        "description": "±5% of full scale"
+        "title": "Rugged & Portable",
+        "description": "Compact housing, easy to remove and replace in the field."
       },
       {
         "num": "04",
-        "title": "Display",
-        "description": "LCD, concentration, temperature, battery, time"
+        "title": "IP66/67 Water Resistant",
+        "description": "Built to withstand sewer conditions, even designed to float."
       },
       {
         "num": "05",
-        "title": "Battery Life",
-        "description": "3 months (2 x AA alkaline)"
+        "title": "31 Days of Logged Data",
+        "description": "Captures a full month of readings at 1-minute intervals."
       },
       {
         "num": "06",
-        "title": "Backup Battery",
-        "description": "5 years (retains data without main power)"
+        "title": "USB Data Export",
+        "description": "Transfer logs to a PC for graphs and reports in seconds."
       }
     ],
     "benefitCards": [
       {
-        "title": "Precision Gas Detection",
-        "description": "Reliable Japanese-engineered measurement for industrial workplace safety."
+        "title": "Sewer Systems",
+        "description": "Continuous monitoring of manholes and pipelines where H2S causes corrosion."
       },
       {
-        "title": "Field Ready Design",
-        "description": "Built for confined spaces, plant walkdowns, and emergency gas checks."
+        "title": "Wastewater Treatment",
+        "description": "Tracks H2S buildup in treatment tanks and sludge processing areas."
       },
       {
-        "title": "Traceable Calibration",
-        "description": "Lot-tested GASTEC quality supporting international safety compliance."
+        "title": "Oil & Gas Facilities",
+        "description": "Monitors H2S at wellheads, storage tanks, and processing units."
       },
       {
-        "title": "Oil & Gas / Marine",
-        "description": "Trusted across refineries, petrochemical plants, vessels, and wastewater sites."
+        "title": "Petrochemical Plants",
+        "description": "Detects H2S released during refining and chemical processing."
       },
       {
-        "title": "Easy Operation",
-        "description": "Intuitive design enables rapid deployment with minimal training."
+        "title": "Marine & Shipping",
+        "description": "Checks cargo holds and ballast tanks for H2S buildup during transit."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Ex-stock availability and technical guidance from Al Ghwasa Dubai."
+        "title": "Confined Space Entry",
+        "description": "Verifies safe H2S levels before workers enter tanks, pits, or tunnels."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for GASTEC H2S Data Logger-GHS-8AT-EX.",
+    "specsCalloutSubtitle": "Real performance numbers from the GASTEC GHS-8AT-EX, tested and certified for continuous H2S monitoring in demanding environments.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "Hydrogen Sulphide (H…",
-        "description": "Target Gas: Hydrogen Sulphide (H2S)"
+        "value": "45,960",
+        "description": "data points logged, up to 31 days of continuous monitoring"
       },
       {
         "badge": "Did you know?",
-        "value": "0 to 3",
-        "description": "Measurement Range: 0 to 3,000 ppm"
+        "value": "3,000 PPM",
+        "description": "maximum H2S concentration this logger can detect"
       },
       {
         "badge": "Did you know?",
-        "value": "±5% of full scale",
-        "description": "Accuracy: ±5% of full scale"
+        "value": "IP66/67",
+        "description": "rated, built to withstand sewer conditions and even float on water"
       }
     ],
     "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for GASTEC H2S Data Logger-GHS-8AT-EX.",
+    "specsTableSubtitle": "Every detail behind the GASTEC GHS-8AT-EX, tested and certified for continuous H2S monitoring in demanding environments.",
     "specifications": [
       {
         "parameter": "Target Gas",
@@ -277,155 +300,164 @@ export const GASTEC_PRODUCTS: ProductItem[] = [
     ],
     "faqs": [
       {
-        "question": "What is the GASTEC H2S Data Logger-GHS-8AT-EX used for?",
-        "answer": "Monitoring hydrogen sulphide (H2S) in sewer systems and wastewater networks is critical for corrosion prevention and worker safety. The GASTEC GHS-8AT-EX provides continuous, unattended 24/7 logging with high precision and extreme field resilience."
+        "question": "What gas does the GHS-8AT-EX detect?",
+        "answer": "The GHS-8AT-EX is designed specifically to detect hydrogen sulphide (H2S), measuring concentrations from 0 to 3,000 ppm depending on the sensor installed. It is not a multi-gas device, it is built for continuous, accurate H2S monitoring alone."
       },
       {
-        "question": "Is Al Ghwasa an authorised GASTEC distributor in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised GASTEC Japan distributor supplying genuine detectors, tubes, and accessories across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "How long does the battery last?",
+        "answer": "On two AA alkaline batteries, the GHS-8AT-EX runs for approximately 3 months of continuous monitoring. A separate backup lithium battery retains logged data for up to 5 years, even if the main batteries are removed or run out."
+      },
+      {
+        "question": "Can it be used in sewer or confined space environments?",
+        "answer": "Yes. The device is IP66/67 rated for water and dust resistance, and is specifically designed to withstand harsh sewer and wastewater conditions. It's built to float on water and can be safely deployed in manholes, pipelines, and treatment tanks."
+      },
+      {
+        "question": "How do I retrieve the logged data?",
+        "answer": "The GHS-8AT-EX connects to a PC via USB, and dedicated ANASYS software lets you view the data as a graph or export it as a text file. At 1-minute logging intervals, it can store up to 31 days of continuous readings."
+      },
+      {
+        "question": "Is the GHS-8AT-EX certified for hazardous / explosive atmospheres?",
+        "answer": "Yes, the GHS-8AT-EX is ATEX and IECEx certified for use in potentially explosive and hazardous industrial environments, making it safe for continuous sewer and petrochemical deployment."
       }
     ]
   },
   {
     "slug": "gastec-compressed-breathing-air-measurement-kit-cg1",
-    "name": "Breathing Air Kit CG-1",
+    "name": "GASTEC Compressed Breathing Air Measurement Kit CG-1",
     "model": "GASTEC Compressed Breathing Air Measurement Kit CG-1",
     "brand": "Gastec",
     "brandSlug": "gastec",
     "categoryLabel": "Specialised Sampling Kits",
-    "heroBannerTitle": "GASTEC Specialised Sampling Kits — Breathing Air Kit CG-1",
+    "heroBannerTitle": "GASTEC Compressed Breathing Air Measurement Kit CG-1",
     "images": [
-      "/images/gastec-products/gastec-compressed-breathing-air-measurement-kit-cg1-1.png",
-      "/images/gastec-products/gastec-compressed-breathing-air-measurement-kit-cg1-1.png",
-      "/images/gastec-products/gastec-compressed-breathing-air-measurement-kit-cg1-1.png",
-      "/images/gastec-products/gastec-compressed-breathing-air-measurement-kit-cg1-1.png"
+      "/images/gastec-products/gastec-compressed-breathing-air-measurement-kit-cg1.png"
     ],
-    "overviewTitle": "Breathing Air Kit CG-1.\nBuilt for Precision.",
+    "overviewTitle": "Simultaneous. Accurate.\nLife-Critical Air Testing.",
     "overviewDescription": "The GASTEC CG-1 system is engineered for simple, rapid, and simultaneous measurement of harmful impurities in compressed breathing air supplied from high-pressure cylinders or compressors. It tests for Carbon Monoxide (CO), Carbon Dioxide (CO₂), Water Vapor, and Oil Mist at the same time, ensuring SCBA compliance with international diving, firefighting, and industrial safety standards.",
     "statCircles": [
       {
-        "value": "GASTEC CG-1",
-        "label": "Product Model"
+        "value": "4",
+        "label": "Simultaneous Contaminants Measured"
       },
       {
-        "value": "100–3",
-        "label": "Carbon Dioxide…"
+        "value": "0",
+        "label": "Power or Battery Required"
       },
       {
-        "value": "2.5–100 ppm",
-        "label": "Carbon Monoxid…"
+        "value": "2–25",
+        "label": "Minutes Rapid Testing Time"
       },
       {
-        "value": "0.3–5 mg/m³",
-        "label": "Oil Mist"
+        "value": "Grade D",
+        "label": "CGA & EN 12021 Compliant"
       }
     ],
     "highlights": [
       {
-        "title": "Product Model",
-        "description": "GASTEC CG-1 (Compressed Breathing Air Kit)"
+        "title": "Simultaneous 4-Gas Detection",
+        "description": "Measures CO, CO₂, water vapor, and oil mist at once using a multi-channel manifold."
       },
       {
-        "title": "Carbon Dioxide (CO₂)",
-        "description": "100–3,000 ppm (Sampling: 2 min)"
+        "title": "Zero Power Required",
+        "description": "Completely mechanical and pneumatic operation, intrinsically safe for all hazardous environments."
       },
       {
-        "title": "Carbon Monoxide (CO)",
-        "description": "2.5–100 ppm (Sampling: 2–4 min)"
+        "title": "Global Standards Compliance",
+        "description": "Verifies air purity against CGA Grade D & E, OSHA, NFPA 1500, and EN 12021 standards."
       },
       {
-        "title": "Oil Mist",
-        "description": "0.3–5 mg/m³ (Sampling: 25 min)"
+        "title": "Quick On-Site Results",
+        "description": "Direct-reading colorimetric tubes provide clear, verifiable results in minutes without lab delays."
       },
       {
-        "title": "Water Vapor (H₂O)",
-        "description": "20–160 mg/m³ (Sampling: 1 min)"
+        "title": "Rugged All-in-One Case",
+        "description": "Housed in an impact-resistant, weatherproof carrying case built for offshore and field duty."
       },
       {
-        "title": "Oxygen (O₂)",
-        "description": "2–24% (Deluxe Kit configuration)"
+        "title": "Easy Cylinder Connection",
+        "description": "Connects quickly to SCBA bottles, scuba cylinders, and high-pressure compressors via dedicated adaptors."
       }
     ],
-    "diagramTitle": "Simple to Use.\nBuilt to Measure.",
+    "diagramTitle": "Simple to Connect.\nEngineered for Life-Safety Air Checks.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Product Model",
-        "description": "GASTEC CG-1 (Compressed Breathing Air Kit)"
+        "title": "Connect to Air Source",
+        "description": "Attach the CG-1 pressure regulator and flow system to your compressed air cylinder or compressor manifold."
       },
       {
         "num": "02",
-        "title": "Carbon Dioxide (CO₂)",
-        "description": "100–3,000 ppm (Sampling: 2 min)"
+        "title": "Insert Detector Tubes",
+        "description": "Break tips of specified GASTEC tubes (CO, CO₂, H₂O, Oil Mist) and mount them securely in the 4-port holder."
       },
       {
         "num": "03",
-        "title": "Carbon Monoxide (CO)",
-        "description": "2.5–100 ppm (Sampling: 2–4 min)"
+        "title": "Sample & Read Purity",
+        "description": "Open flow for calibrated time and read contamination levels directly from millimeter calibrated color stains."
       },
       {
         "num": "04",
-        "title": "Oil Mist",
-        "description": "0.3–5 mg/m³ (Sampling: 25 min)"
+        "title": "Multi-Tube Manifold",
+        "description": "Equalizes line flow across all four tube channels for uniform sampling volume."
       },
       {
         "num": "05",
-        "title": "Water Vapor (H₂O)",
-        "description": "20–160 mg/m³ (Sampling: 1 min)"
+        "title": "High-Pressure Regulation",
+        "description": "Precision regulator safely throttles high-pressure tank pressure down to stable sampling levels."
       },
       {
         "num": "06",
-        "title": "Oxygen (O₂)",
-        "description": "2–24% (Deluxe Kit configuration)"
+        "title": "Direct Visual Pass/Fail",
+        "description": "Direct scale printing allows immediate on-site compliance determination against legal safety limits."
       }
     ],
     "benefitCards": [
       {
-        "title": "Precision Gas Detection",
-        "description": "Reliable Japanese-engineered measurement for industrial workplace safety."
+        "title": "Commercial & Scuba Diving",
+        "description": "Verifies dive air purity against EN 12021 and CGA standards to protect divers from toxic gas hazards."
       },
       {
-        "title": "Field Ready Design",
-        "description": "Built for confined spaces, plant walkdowns, and emergency gas checks."
+        "title": "Fire & Rescue SCBA Refills",
+        "description": "Ensures firefighter self-contained breathing apparatus air banks meet NFPA 1500 standards."
       },
       {
-        "title": "Traceable Calibration",
-        "description": "Lot-tested GASTEC quality supporting international safety compliance."
+        "title": "Hospital & Medical Compressed Air",
+        "description": "Validates medical air compressor feeds for zero toxic CO and low moisture content."
       },
       {
-        "title": "Oil & Gas / Marine",
-        "description": "Trusted across refineries, petrochemical plants, vessels, and wastewater sites."
+        "title": "Offshore Oil & Gas Platforms",
+        "description": "Conducts regular air quality audits for breathing air cascades and confined space air trailers."
       },
       {
-        "title": "Easy Operation",
-        "description": "Intuitive design enables rapid deployment with minimal training."
+        "title": "Aviation & Defense Life Support",
+        "description": "Maintains strict purity compliance for flight crew oxygen and breathing systems."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Ex-stock availability and technical guidance from Al Ghwasa Dubai."
+        "title": "Industrial Plant Air Audits",
+        "description": "Guarantees supplied-air respirator lines are free from compressor oil mist and toxic combustion gases."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for GASTEC GASTEC Compressed Breathing Air Measurement Kit CG-1.",
+    "specsCalloutSubtitle": "Proven parameters engineered for critical breathing air verification across UAE & GCC industries.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "GASTEC CG-1 (Compres…",
-        "description": "Product Model: GASTEC CG-1 (Compressed Breathing Air Kit)"
+        "value": "4 Gases in 1",
+        "description": "simultaneous measurement saves over 80% testing time compared to single-tube systems"
       },
       {
         "badge": "Did you know?",
-        "value": "100–3",
-        "description": "Carbon Dioxide (CO₂): 100–3,000 ppm (Sampling: 2 min)"
+        "value": "100% Pneumatic",
+        "description": "intrinsically safe design requires no battery charging or calibration electricity"
       },
       {
         "badge": "Did you know?",
-        "value": "2.5–100 ppm (Samplin…",
-        "description": "Carbon Monoxide (CO): 2.5–100 ppm (Sampling: 2–4 min)"
+        "value": "EN 12021",
+        "description": "fully certified to comply with international breathing air purity thresholds"
       }
     ],
-    "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for GASTEC GASTEC Compressed Breathing Air Measurement Kit CG-1.",
+    "specsTableTitle": "GASTEC CG-1 Kit Technical Specifications",
+    "specsTableSubtitle": "Contaminant measurement ranges, compliance thresholds, and operational parameters.",
     "specifications": [
       {
         "parameter": "Product Model",
@@ -470,155 +502,164 @@ export const GASTEC_PRODUCTS: ProductItem[] = [
     ],
     "faqs": [
       {
-        "question": "What is the GASTEC GASTEC Compressed Breathing Air Measurement Kit CG-1 used for?",
-        "answer": "The GASTEC CG-1 system is engineered for simple, rapid, and simultaneous measurement of harmful impurities in compressed breathing air supplied from high-pressure cylinders or compressors. It tests for Carbon Monoxide (CO), Carbon Dioxide (CO₂), Water Vapor, and Oil Mist at the same time, ensuring SCBA compliance with international diving, firefighting, and industrial safety standards."
+        "question": "What gases does the GASTEC CG-1 kit test for?",
+        "answer": "The standard CG-1 kit simultaneously tests for Carbon Monoxide (CO), Carbon Dioxide (CO₂), Water Vapor (H₂O), and Oil Mist. An optional Deluxe version also tests Oxygen concentration."
       },
       {
-        "question": "Is Al Ghwasa an authorised GASTEC distributor in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised GASTEC Japan distributor supplying genuine detectors, tubes, and accessories across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "Does the CG-1 require any batteries or electrical supply?",
+        "answer": "No. The CG-1 is completely pneumatic and mechanical. It relies directly on the air pressure from the compressor or cylinder, making it intrinsically safe in hazardous and offshore environments."
+      },
+      {
+        "question": "Which standards does the CG-1 comply with?",
+        "answer": "It complies with CGA Grade D and Grade E breathing air requirements, OSHA regulations, NFPA 1500 standards for firefighters, and the European EN 12021 breathing air standard."
+      },
+      {
+        "question": "How long does a complete air test take?",
+        "answer": "Because all 4 tubes sample at the same time, the entire test is completed in the time it takes the longest tube (oil mist at 25 minutes, or CO/CO₂/H₂O in under 4 minutes)."
+      },
+      {
+        "question": "How are the test results read and interpreted?",
+        "answer": "The tubes feature direct-reading colorimetric scales. The length of the color stain corresponds directly to the contaminant concentration, allowing immediate on-site pass/fail verification."
       }
     ]
   },
   {
     "slug": "toxic-gas-detection-kit-tg1",
-    "name": "Toxic Gas Kit TG-1",
-    "model": "Toxic gas detection kit TG-1",
+    "name": "Toxic gas detection kit TG-1",
+    "model": "GASTEC Toxic Gas Detection Kit TG-1",
     "brand": "Gastec",
     "brandSlug": "gastec",
     "categoryLabel": "Specialised Sampling Kits",
-    "heroBannerTitle": "GASTEC Specialised Sampling Kits — Toxic Gas Kit TG-1",
+    "heroBannerTitle": "GASTEC Toxic Gas Detection Kit TG-1",
     "images": [
-      "/images/gastec-products/toxic-gas-detection-kit-tg1-1.png",
-      "/images/gastec-products/toxic-gas-detection-kit-tg1-1.png",
-      "/images/gastec-products/toxic-gas-detection-kit-tg1-1.png",
-      "/images/gastec-products/toxic-gas-detection-kit-tg1-1.png"
+      "/images/gastec-products/toxic-gas-detection-kit-tg1.png"
     ],
-    "overviewTitle": "Toxic Gas Kit TG-1.\nBuilt for Precision.",
+    "overviewTitle": "Rapid. Broad-Spectrum.\nUnknown Hazard Identification.",
     "overviewDescription": "The GASTEC TG-1 Toxic Gas Detection Kit is designed for first responders, fire investigators, defense personnel, and industrial hygiene teams who must identify unknown chemical releases immediately. Equipped with 12 specialized detector tubes and a precision manual sampling pump in a durable field briefcase, it provides rapid qualitative identification and quantitative measurement of critical toxic industrial chemicals in 1 to 4 minutes with zero warm-up time.",
     "statCircles": [
       {
-        "value": "GASTEC TG-1…",
-        "label": "Product Model"
+        "value": "12",
+        "label": "Specialized Detector Tubes Included"
       },
       {
-        "value": "GV-100S man…",
-        "label": "Included Sampl…"
+        "value": "1–4 min",
+        "label": "Rapid On-Site Identification"
       },
       {
-        "value": "12 speciali…",
-        "label": "Number of Tube…"
+        "value": "0",
+        "label": "Calibration or Batteries Required"
       },
       {
-        "value": "Acid gases",
-        "label": "Target Chemica…"
+        "value": "HazMat",
+        "label": "First Responder & Fire Certified"
       }
     ],
     "highlights": [
       {
-        "title": "Product Model",
-        "description": "GASTEC TG-1 Toxic Gas Detection Kit"
+        "title": "12 Specialized Detector Tubes",
+        "description": "Covers inorganic gases, acid vapors, organic solvents, and toxic combustion byproducts."
       },
       {
-        "title": "Included Sampling Pump",
-        "description": "GV-100S manual piston pump (with ceramic tip breaker)"
+        "title": "Immediate Response (Zero Warm-Up)",
+        "description": "Ready for deployment the moment responders arrive on scene—no calibration or power needed."
       },
       {
-        "title": "Number of Tube Types",
-        "description": "12 specialized detector tube types"
+        "title": "Systematic Decision Logic",
+        "description": "Includes intuitive qualitative classification flowcharts for rapid hazard determination."
       },
       {
-        "title": "Target Chemical Classes",
-        "description": "Acid gases, Ammonia, Amines, Cyanides, CO, H₂S, Halogens, Solvents"
+        "title": "Precision Manual Pump Included",
+        "description": "Equipped with the flagship GASTEC GV-100S pump with integrated ceramic tube tip breaker."
       },
       {
-        "title": "Measurement Principle",
-        "description": "Colorimetric chemical reaction with direct-reading scale"
+        "title": "Rugged All-Weather Case",
+        "description": "Shockproof carrying briefcase organizes all tubes, pump, accessories, and charts securely."
       },
       {
-        "title": "Response Time",
-        "description": "1 to 4 minutes depending on tube type"
+        "title": "Intrinsically Safe Operation",
+        "description": "100% mechanical and pneumatic design safe for use in combustible atmospheres."
       }
     ],
-    "diagramTitle": "Simple to Use.\nBuilt to Measure.",
+    "diagramTitle": "Rapid Deployment.\nEngineered for Emergency Toxic Assessment.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Product Model",
-        "description": "GASTEC TG-1 Toxic Gas Detection Kit"
+        "title": "Select Preliminary Tube",
+        "description": "Follow the rapid TG-1 triage logic chart to select the primary broad-spectrum screening tube."
       },
       {
         "num": "02",
-        "title": "Included Sampling Pump",
-        "description": "GV-100S manual piston pump (with ceramic tip breaker)"
+        "title": "Take Manual Sample",
+        "description": "Insert the tube into the GV-100S pump, pull the handle to draw 50mL or 100mL air sample, and wait for indicator."
       },
       {
         "num": "03",
-        "title": "Number of Tube Types",
-        "description": "12 specialized detector tube types"
+        "title": "Identify & Quantify",
+        "description": "Observe color change against chart to identify chemical class, then confirm concentration with specific tube."
       },
       {
         "num": "04",
-        "title": "Target Chemical Classes",
-        "description": "Acid gases, Ammonia, Amines, Cyanides, CO, H₂S, Halogens, Solvents"
+        "title": "Flagship GV-100S Pump",
+        "description": "Patented leak-free piston delivers precise 100mL sample volume with mechanical finish indicator."
       },
       {
         "num": "05",
-        "title": "Measurement Principle",
-        "description": "Colorimetric chemical reaction with direct-reading scale"
+        "title": "Logical Chemical Tree",
+        "description": "Enables non-specialist personnel to narrow down unknown toxic clouds quickly and safely."
       },
       {
         "num": "06",
-        "title": "Response Time",
-        "description": "1 to 4 minutes depending on tube type"
+        "title": "Direct Reading Calibration",
+        "description": "Clearly printed scales provide unambiguous numeric concentration values on the spot."
       }
     ],
     "benefitCards": [
       {
-        "title": "Precision Gas Detection",
-        "description": "Reliable Japanese-engineered measurement for industrial workplace safety."
+        "title": "Emergency HazMat Response",
+        "description": "Provides rapid identification of unknown spills and chemical clouds when seconds count."
       },
       {
-        "title": "Field Ready Design",
-        "description": "Built for confined spaces, plant walkdowns, and emergency gas checks."
+        "title": "Fire Scene Investigation",
+        "description": "Monitors CO, HCN, HCl, and phosgene combustion byproducts post-incident before respiratory removal."
       },
       {
-        "title": "Traceable Calibration",
-        "description": "Lot-tested GASTEC quality supporting international safety compliance."
+        "title": "Chemical Plants & Refineries",
+        "description": "Supports emergency containment teams in investigating unexpected process leaks and odors."
       },
       {
-        "title": "Oil & Gas / Marine",
-        "description": "Trusted across refineries, petrochemical plants, vessels, and wastewater sites."
+        "title": "Defense & Border Security",
+        "description": "Supplies military and customs officers with portable, battery-free toxic hazard detection."
       },
       {
-        "title": "Easy Operation",
-        "description": "Intuitive design enables rapid deployment with minimal training."
+        "title": "Port & Customs Inspections",
+        "description": "Checks freight containers and cargo vessels for hazardous fumigant and chemical off-gassing."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Ex-stock availability and technical guidance from Al Ghwasa Dubai."
+        "title": "Confined Space Entry Triage",
+        "description": "Pre-screens unknown storage tanks, manholes, and underground vaults prior to worker entry."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for GASTEC Toxic gas detection kit TG-1.",
+    "specsCalloutSubtitle": "Engineered performance figures for the GASTEC TG-1 Emergency Toxic Gas Detection Kit.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "GASTEC TG-1 Toxic Ga…",
-        "description": "Product Model: GASTEC TG-1 Toxic Gas Detection Kit"
+        "value": "1–4 Minutes",
+        "description": "total time required to obtain definitive qualitative and quantitative identification"
       },
       {
         "badge": "Did you know?",
-        "value": "GV-100S manual pisto…",
-        "description": "Included Sampling Pump: GV-100S manual piston pump (with ceramic tip breaker)"
+        "value": "12 Tubes",
+        "description": "dedicated tube types covering acid gases, basic vapors, organics, and toxic hydrides"
       },
       {
         "badge": "Did you know?",
-        "value": "12 specialized detec…",
-        "description": "Number of Tube Types: 12 specialized detector tube types"
+        "value": "Zero Batteries",
+        "description": "purely mechanical operation means the kit can sit in storage ready for instant action"
       }
     ],
-    "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for GASTEC Toxic gas detection kit TG-1.",
+    "specsTableTitle": "GASTEC TG-1 Technical Specifications",
+    "specsTableSubtitle": "System components, tube inventory, and physical dimensions of the complete kit.",
     "specifications": [
       {
         "parameter": "Product Model",
@@ -659,154 +700,164 @@ export const GASTEC_PRODUCTS: ProductItem[] = [
     ],
     "faqs": [
       {
-        "question": "What is the GASTEC Toxic gas detection kit TG-1 used for?",
-        "answer": "The GASTEC TG-1 Toxic Gas Detection Kit is designed for first responders, fire investigators, defense personnel, and industrial hygiene teams who must identify unknown chemical releases immediately. Equipped with 12 specialized detector tubes and a precision manual sampling pump in a durable field briefcase, it provides rapid qualitative identification and quantitative measurement of critical toxic industrial chemicals in 1 to 4 minutes with zero warm-up time."
+        "question": "What is the primary purpose of the GASTEC TG-1 kit?",
+        "answer": "The TG-1 kit is designed for emergency situations where the identity of a toxic gas or chemical vapor is unknown. It provides a systematic method to screen, identify, and measure hazardous vapors on the spot."
       },
       {
-        "question": "Is Al Ghwasa an authorised GASTEC distributor in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised GASTEC Japan distributor supplying genuine detectors, tubes, and accessories across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "What gases can the TG-1 kit detect?",
+        "answer": "The 12 included tube varieties cover broad categories including acid gases (HCl, SO₂, Cl₂), alkaline vapors (ammonia, amines), carbon monoxide, hydrogen sulfide, hydrogen cyanide, organic solvent vapors, and phosgene."
+      },
+      {
+        "question": "How does the identification flowchart work?",
+        "answer": "The kit comes with a logical flowchart that directs the user to test with specific multi-gas screening tubes first. Depending on the color change observed, the flowchart guides the user to the exact confirmatory tube."
+      },
+      {
+        "question": "Does the kit have an expiration date?",
+        "answer": "The pump and briefcase have indefinite shelf lives. GASTEC detector tubes carry expiration dates (typically 2 to 3 years from manufacture) stamped clearly on each box and can be individually replenished."
+      },
+      {
+        "question": "Can this kit be used in explosive atmospheres?",
+        "answer": "Yes. The TG-1 kit uses the manual GV-100S pump and glass detector tubes with zero electronic or spark-producing elements, making it safe for use in ATEX/explosive zones."
       }
     ]
   },
   {
     "slug": "automatic-air-sampling-pump-gsp501ft",
-    "name": "Air Sampling Pump GSP-501FT",
-    "model": "Automatic Air Sampling Pump GSP-501FT",
+    "name": "Automatic Air Sampling Pump GSP-501FT",
+    "model": "GASTEC Automatic Air Sampling Pump GSP-501FT",
     "brand": "Gastec",
     "brandSlug": "gastec",
     "categoryLabel": "Specialised Sampling Kits",
-    "heroBannerTitle": "GASTEC Specialised Sampling Kits — Air Sampling Pump GSP-501FT",
+    "heroBannerTitle": "GASTEC Automatic Air Sampling Pump GSP-501FT",
     "images": [
-      "/images/gastec-products/automatic-air-sampling-pump-gsp501ft-1.jpg",
-      "/images/gastec-products/automatic-air-sampling-pump-gsp501ft-2.jpg",
-      "/images/gastec-products/automatic-air-sampling-pump-gsp501ft-3.png"
+      "/images/gastec-products/automatic-air-sampling-pump-gsp501ft.png"
     ],
-    "overviewTitle": "Air Sampling Pump GSP-50.\nBuilt for Precision.",
+    "overviewTitle": "Automated. Constant Flow.\nPersonal & Area Air Sampling.",
     "overviewDescription": "The GASTEC GSP-501FT is an advanced personal and area automatic air sampling pump engineered for accurate workplace air monitoring. Equipped with real-time mass flow rate control and automatic suction pressure compensation, it maintains a strictly constant flow rate through GASTEC detector tubes and charcoal/sorbent tubes regardless of filter load or temperature fluctuations.",
     "statCircles": [
       {
-        "value": "GASTEC GSP-…",
-        "label": "Product Model"
+        "value": "50–500",
+        "label": "mL/min Precision Flow Rate"
       },
       {
-        "value": "50 to 500 m…",
-        "label": "Flow Rate Range"
+        "value": "±5%",
+        "label": "Instantaneous Flow Accuracy"
       },
       {
-        "value": "±5% of set …",
-        "label": "Flow Accuracy"
+        "value": "30 hrs",
+        "label": "Max Timer Sampling Duration"
       },
       {
-        "value": "Timer Mode",
-        "label": "Operating Modes"
+        "value": "Dual",
+        "label": "Timer & Volume Sampling Modes"
       }
     ],
     "highlights": [
       {
-        "title": "Product Model",
-        "description": "GASTEC GSP-501FT Automatic Air Sampling Pump"
+        "title": "Real-Time Constant Flow Control",
+        "description": "Internal mass flow sensor actively compensates for pressure drops across sampling media."
       },
       {
-        "title": "Flow Rate Range",
-        "description": "50 to 500 mL/min (instantaneous settable)"
+        "title": "Dual Operating Modes",
+        "description": "Operates in Timer Mode (1 min to 30 hours) and Volume Mode (0.010 to 900 L) with auto-shutoff."
       },
       {
-        "title": "Flow Accuracy",
-        "description": "±5% of set flow rate"
+        "title": "Backlit Digital LCD",
+        "description": "Shows real-time flow rate, elapsed time, accumulated volume, and battery status at a glance."
       },
       {
-        "title": "Operating Modes",
-        "description": "Timer Mode (1 min–30 hrs) / Volume Mode (0.010–900 L)"
+        "title": "Program Memory Storage",
+        "description": "Stores up to 5 custom sampling programs for repeatable multi-cycle testing workflows."
       },
       {
-        "title": "Display",
-        "description": "LCD digital with backlight (Flow rate, accumulated volume, time)"
+        "title": "Compact, Clip-On Build",
+        "description": "Ultra-lightweight design clips securely to a technician's belt or lapel for personal exposure monitoring."
       },
       {
-        "title": "Pump Type",
-        "description": "High-efficiency micro-diaphragm with mass flow sensor"
+        "title": "Long-Life Battery Performance",
+        "description": "Operates on standard rechargeable or alkaline AA batteries with extended runtimes."
       }
     ],
-    "diagramTitle": "Simple to Use.\nBuilt to Measure.",
+    "diagramTitle": "Effortless Operation.\nEngineered for Continuous Precision Sampling.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Product Model",
-        "description": "GASTEC GSP-501FT Automatic Air Sampling Pump"
+        "title": "Mount Sampling Tube",
+        "description": "Insert GASTEC detector tube or sorbent tube into the protective rubber holder connected to pump inlet."
       },
       {
         "num": "02",
-        "title": "Flow Rate Range",
-        "description": "50 to 500 mL/min (instantaneous settable)"
+        "title": "Select Flow & Duration",
+        "description": "Use intuitive digital push buttons to choose your target flow rate (50–500 mL/min) and timer/volume target."
       },
       {
         "num": "03",
-        "title": "Flow Accuracy",
-        "description": "±5% of set flow rate"
+        "title": "Start & Auto-Stop",
+        "description": "Press Start; the pump runs with active flow regulation and automatically powers down once the target is reached."
       },
       {
         "num": "04",
-        "title": "Operating Modes",
-        "description": "Timer Mode (1 min–30 hrs) / Volume Mode (0.010–900 L)"
+        "title": "Micro-Diaphragm Core",
+        "description": "High-efficiency diaphragm pump mechanism generates smooth, non-pulsing vacuum suction."
       },
       {
         "num": "05",
-        "title": "Display",
-        "description": "LCD digital with backlight (Flow rate, accumulated volume, time)"
+        "title": "Automatic Flow Compensation",
+        "description": "Microprocessor adjusts motor voltage dynamically to counter pressure resistance increases during sampling."
       },
       {
         "num": "06",
-        "title": "Pump Type",
-        "description": "High-efficiency micro-diaphragm with mass flow sensor"
+        "title": "Integrated Volume Totalizer",
+        "description": "Accurately calculates total sampled air liters to support immediate ppm or mg/m³ compliance calculations."
       }
     ],
     "benefitCards": [
       {
-        "title": "Precision Gas Detection",
-        "description": "Reliable Japanese-engineered measurement for industrial workplace safety."
+        "title": "Occupational Hygiene & TWA Monitoring",
+        "description": "Conducts 8-hour Time-Weighted Average personal exposure monitoring on workers in chemical plants."
       },
       {
-        "title": "Field Ready Design",
-        "description": "Built for confined spaces, plant walkdowns, and emergency gas checks."
+        "title": "Pharmaceutical Cleanrooms",
+        "description": "Performs low-volume, continuous sampling for trace solvent vapors and formaldehyde sterilants."
       },
       {
-        "title": "Traceable Calibration",
-        "description": "Lot-tested GASTEC quality supporting international safety compliance."
+        "title": "Welding Fume & Metal Vapor Studies",
+        "description": "Pairs with filter cassettes and sorbent tubes to measure hazardous airborne metal fumes."
       },
       {
-        "title": "Oil & Gas / Marine",
-        "description": "Trusted across refineries, petrochemical plants, vessels, and wastewater sites."
+        "title": "Indoor Air Quality (IAQ) Audits",
+        "description": "Evaluates commercial buildings and schools for VOCs, formaldehyde, and chemical outgassing."
       },
       {
-        "title": "Easy Operation",
-        "description": "Intuitive design enables rapid deployment with minimal training."
+        "title": "Fumigation Residuals in Warehouses",
+        "description": "Samples low-concentration phosphine and methyl bromide in grain silos and storage facilities."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Ex-stock availability and technical guidance from Al Ghwasa Dubai."
+        "title": "Laboratory Chemical Hood Verification",
+        "description": "Tests containment and air capture efficiency across research and analytical chemical hoods."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for GASTEC Automatic Air Sampling Pump GSP-501FT.",
+    "specsCalloutSubtitle": "Engineered accuracy figures for the GASTEC GSP-501FT Automatic Personal Air Sampler.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "GASTEC GSP-501FT Aut…",
-        "description": "Product Model: GASTEC GSP-501FT Automatic Air Sampling Pump"
+        "value": "±5% Accuracy",
+        "description": "instantaneous flow rate precision maintained across 50 to 500 mL/min range"
       },
       {
         "badge": "Did you know?",
-        "value": "50 to 500 mL/min (in…",
-        "description": "Flow Rate Range: 50 to 500 mL/min (instantaneous settable)"
+        "value": "30 Hours",
+        "description": "maximum continuous timer sampling capacity for extended multi-shift exposure assessments"
       },
       {
         "badge": "Did you know?",
-        "value": "±5% of set flow rate",
-        "description": "Flow Accuracy: ±5% of set flow rate"
+        "value": "5 Presets",
+        "description": "on-board program memories allow quick one-touch switching between standard sampling protocols"
       }
     ],
-    "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for GASTEC Automatic Air Sampling Pump GSP-501FT.",
+    "specsTableTitle": "GASTEC GSP-501FT Technical Specifications",
+    "specsTableSubtitle": "Flow ranges, operating modes, battery life, and dimensional specifications.",
     "specifications": [
       {
         "parameter": "Product Model",
@@ -851,153 +902,164 @@ export const GASTEC_PRODUCTS: ProductItem[] = [
     ],
     "faqs": [
       {
-        "question": "What is the GASTEC Automatic Air Sampling Pump GSP-501FT used for?",
-        "answer": "The GASTEC GSP-501FT is an advanced personal and area automatic air sampling pump engineered for accurate workplace air monitoring. Equipped with real-time mass flow rate control and automatic suction pressure compensation, it maintains a strictly constant flow rate through GASTEC detector tubes and charcoal/sorbent tubes regardless of filter load or temperature fluctuations."
+        "question": "What media can be used with the GSP-501FT pump?",
+        "answer": "The GSP-501FT is compatible with GASTEC direct-reading detector tubes (short-term and long-term), active charcoal sorbent tubes, silica gel tubes, and standard sampling cassettes."
       },
       {
-        "question": "Is Al Ghwasa an authorised GASTEC distributor in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised GASTEC Japan distributor supplying genuine detectors, tubes, and accessories across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "How does the constant flow rate control work?",
+        "answer": "The pump contains a precision electronic mass flow sensor. If resistance increases in the sampling tube, the microprocessor automatically adjusts motor speed to keep the flow rate exactly at the set value."
+      },
+      {
+        "question": "Can it be worn by workers on duty?",
+        "answer": "Yes. Weighing only 300 grams with a secure belt clip and quiet operation, it is specifically designed for personal breathing zone air sampling without obstructing workers."
+      },
+      {
+        "question": "How long do the batteries last?",
+        "answer": "Depending on the selected flow rate and back-pressure, a fresh set of high-capacity AA batteries provides up to 10 to 12 hours of continuous sampling."
+      },
+      {
+        "question": "What happens if the flow gets completely blocked?",
+        "answer": "The GSP-501FT features an automatic error detection system. If the tubing is kinked or completely blocked, an alarm sounds and the error icon flashes on the LCD display."
       }
     ]
   },
   {
     "slug": "permeater-pd1c",
     "name": "Permeater PD-1C",
-    "model": "Permeater PD-1C",
+    "model": "GASTEC Permeater PD-1C Standard Gas Generator",
     "brand": "Gastec",
     "brandSlug": "gastec",
     "categoryLabel": "Gas Generator Solutions",
-    "heroBannerTitle": "GASTEC Gas Generator Solutions — Permeater PD-1C",
+    "heroBannerTitle": "GASTEC Permeater PD-1C Gas Generator",
     "images": [
-      "/images/gastec-products/permeater-pd1c-1.jpg",
-      "/images/gastec-products/permeater-pd1c-2.png"
+      "/images/gastec-products/permeater-pd1c.webp"
     ],
-    "overviewTitle": "Permeater PD-1C.\nBuilt for Precision.",
+    "overviewTitle": "Continuous. Stable.\nPrecision Trace Gas Generation.",
     "overviewDescription": "The GASTEC Permeater PD-1C is a laboratory-grade standard gas generation instrument engineered for sensor calibration, gas analyzer verification, and environmental research. Using temperature-controlled Teflon permeation tubes and diffusion tubes, the PD-1C delivers a steady, reproducible stream of ultra-low concentration span gas using standard air or nitrogen, eliminating the costly shelf-life and handling hazards of compressed calibration cylinders.",
     "statCircles": [
       {
-        "value": "GASTEC Perm…",
-        "label": "Product Model"
+        "value": "±0.15°C",
+        "label": "Temp Control Precision"
       },
       {
-        "value": "Teflon perm…",
-        "label": "Generation Met…"
+        "value": "0.2–10 L/min",
+        "label": "Dilution Flow Rate"
       },
       {
-        "value": "Nitrogen",
-        "label": "Carrier / Dilu…"
+        "value": "10 Tubes",
+        "label": "Max Chamber Capacity"
       },
       {
-        "value": "0.2 to 10 L…",
-        "label": "Dilution Flow …"
+        "value": "ppb–ppm",
+        "label": "Dynamic Range"
       }
     ],
     "highlights": [
       {
-        "title": "Product Model",
-        "description": "GASTEC Permeater PD-1C Standard Gas Generator"
+        "title": "Continuous Stable Gas Output",
+        "description": "Maintains uninterrupted calibration gas delivery with steady concentration over days and weeks."
       },
       {
-        "title": "Generation Methods",
-        "description": "Teflon permeation tube & glass diffusion tube"
+        "title": "Wide Dynamic Concentration Control",
+        "description": "Generates trace concentrations from parts-per-billion (ppb) to parts-per-million (ppm) with ease."
       },
       {
-        "title": "Carrier / Dilution Gas",
-        "description": "Nitrogen (N₂) or clean compressed air"
+        "title": "Rigorous Physical Traceability",
+        "description": "Concentration is verified directly from gravimetric tube weight loss and mass dilution flow rates."
       },
       {
-        "title": "Dilution Flow Rate Range",
-        "description": "0.2 to 10 L/min"
+        "title": "Dual Generation Technologies",
+        "description": "Supports both Teflon permeation tubes (for gases/liquids under vapor pressure) and diffusion tubes (for volatile solvents)."
       },
       {
-        "title": "Flow Accuracy",
-        "description": "±3.7% (1–10 L/min), ±7% (0.4–1 L/min), ±13.2% (0.2–0.4 L/min)"
+        "title": "Precise Temperature Chamber",
+        "description": "Integrated heating water bath maintains constant internal temperature to within ±0.15°C."
       },
       {
-        "title": "Temperature Control Range",
-        "description": "(Room Temp + 5°C) to 50°C (Stability: ±0.15°C)"
+        "title": "Touchscreen Flow Calculation",
+        "description": "Digital user interface assists with dilution calculations, heating controls, and flow parameters."
       }
     ],
-    "diagramTitle": "Simple to Use.\nBuilt to Measure.",
+    "diagramTitle": "Continuous Diffusion Principle.\nEngineered for Calibration Precision.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Product Model",
-        "description": "GASTEC Permeater PD-1C Standard Gas Generator"
+        "title": "Filling & Temperature Setup",
+        "description": "Fill diffusion tube with pure reagent liquid using syringe and place in constant-temperature chamber."
       },
       {
         "num": "02",
-        "title": "Generation Methods",
-        "description": "Teflon permeation tube & glass diffusion tube"
+        "title": "Controlled Steady Diffusion",
+        "description": "Liquid evaporates and diffuses at a constant, highly predictable rate governed by tube physical geometry."
       },
       {
         "num": "03",
-        "title": "Carrier / Dilution Gas",
-        "description": "Nitrogen (N₂) or clean compressed air"
+        "title": "Continuous Calibration Stream",
+        "description": "A metered flow of dilution carrier gas (air or nitrogen) sweeps over the tube, producing stable span gas."
       },
       {
         "num": "04",
-        "title": "Dilution Flow Rate Range",
-        "description": "0.2 to 10 L/min"
+        "title": "Thermal Regulated Core",
+        "description": "High-precision heating controller eliminates ambient temperature fluctuations from affecting vapor rates."
       },
       {
         "num": "05",
-        "title": "Flow Accuracy",
-        "description": "±3.7% (1–10 L/min), ±7% (0.4–1 L/min), ±13.2% (0.2–0.4 L/min)"
+        "title": "Mass Flow Controller",
+        "description": "Built-in mass flow meters guarantee precise 0.2 to 10 L/min dilution ratios."
       },
       {
         "num": "06",
-        "title": "Temperature Control Range",
-        "description": "(Room Temp + 5°C) to 50°C (Stability: ±0.15°C)"
+        "title": "Universal Multi-Gas Support",
+        "description": "Generate SO₂, NO₂, Cl₂, Benzene, Toluene, H₂S, and hundreds of custom organic/inorganic gases."
       }
     ],
     "benefitCards": [
       {
-        "title": "Precision Gas Detection",
-        "description": "Reliable Japanese-engineered measurement for industrial workplace safety."
+        "title": "Gas Detector Span Calibration",
+        "description": "Calibrates fixed and portable gas detectors with fresh, non-degraded trace reactive gases."
       },
       {
-        "title": "Field Ready Design",
-        "description": "Built for confined spaces, plant walkdowns, and emergency gas checks."
+        "title": "Gas Chromatography & Analytical R&D",
+        "description": "Supplies reliable multi-point calibration standards for GC-MS, FTIR, and photoacoustic spectrometers."
       },
       {
-        "title": "Traceable Calibration",
-        "description": "Lot-tested GASTEC quality supporting international safety compliance."
+        "title": "Continuous Ambient Air Stations",
+        "description": "Performs daily automated span checks on governmental ambient air quality monitoring stations."
       },
       {
-        "title": "Oil & Gas / Marine",
-        "description": "Trusted across refineries, petrochemical plants, vessels, and wastewater sites."
+        "title": "Odor & Semiconductor Cleanrooms",
+        "description": "Generates sub-ppm levels of volatile odor compounds and corrosive wafer fab cleanroom contaminants."
       },
       {
-        "title": "Easy Operation",
-        "description": "Intuitive design enables rapid deployment with minimal training."
+        "title": "Toxic Gas Sensor Testing",
+        "description": "Evaluates sensor response time, cross-sensitivity, and long-term sensor drift under controlled flows."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Ex-stock availability and technical guidance from Al Ghwasa Dubai."
+        "title": "Industrial Hygiene Equipment Audits",
+        "description": "Validates colorimetric detector tubes and passive dosimeter badges against certified standard gas."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for GASTEC Permeater PD-1C.",
+    "specsCalloutSubtitle": "Laboratory engineering specifications for the GASTEC PD-1C Permeater Gas Generator.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "GASTEC Permeater PD-…",
-        "description": "Product Model: GASTEC Permeater PD-1C Standard Gas Generator"
+        "value": "±0.15°C",
+        "description": "temperature control precision ensures consistent vapor diffusion rates around the clock"
       },
       {
         "badge": "Did you know?",
-        "value": "Teflon permeation tu…",
-        "description": "Generation Methods: Teflon permeation tube & glass diffusion tube"
+        "value": "10 Tubes",
+        "description": "maximum internal chamber capacity allows multi-component calibration gas blending"
       },
       {
         "badge": "Did you know?",
-        "value": "Nitrogen (N₂) or cle…",
-        "description": "Carrier / Dilution Gas: Nitrogen (N₂) or clean compressed air"
+        "value": "Zero Waste",
+        "description": "eliminates the short expiration dates and disposal hazards of high-pressure span gas cylinders"
       }
     ],
-    "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for GASTEC Permeater PD-1C.",
+    "specsTableTitle": "GASTEC Permeater PD-1C Technical Specifications",
+    "specsTableSubtitle": "Dilution flow parameters, chamber capacities, electrical requirements, and physical dimensions.",
     "specifications": [
       {
         "parameter": "Product Model",
@@ -1058,143 +1120,140 @@ export const GASTEC_PRODUCTS: ProductItem[] = [
   {
     "slug": "dosimeter-tubes-twa",
     "name": "Dosimeter Tubes TWA",
-    "model": "Dosimeter Tubes – TWA",
+    "model": "GASTEC Dosi-Tubes Direct-Reading Passive Dosimeter Tubes",
     "brand": "Gastec",
     "brandSlug": "gastec",
     "categoryLabel": "Gas Detection Passive Monitoring",
-    "heroBannerTitle": "GASTEC Gas Detection Passive Monitoring — Dosimeter Tubes TWA",
+    "heroBannerTitle": "GASTEC Dosi-Tubes Direct-Reading Passive Dosimeter Tubes",
     "images": [
-      "/images/gastec-products/dosimeter-tubes-twa-1.png",
-      "/images/gastec-products/dosimeter-tubes-twa-1.png",
-      "/images/gastec-products/dosimeter-tubes-twa-1.png",
-      "/images/gastec-products/dosimeter-tubes-twa-1.png"
+      "/images/gastec-products/dosimeter-tubes-twa.png"
     ],
-    "overviewTitle": "Dosimeter Tubes TWA.\nBuilt for Precision.",
+    "overviewTitle": "Passive. Wearable.\nDirect-Reading Workshift TWA Exposure.",
     "overviewDescription": "GASTEC Dosi-Tubes are direct-reading passive dosimeter tubes engineered to monitor personal Time-Weighted Average (TWA) worker exposure to hazardous gases and chemical vapors over 1 to 8-hour work shifts. Relying purely on natural molecular gaseous diffusion across a precision diffusion path, they require zero sampling pumps, electrical power, or expensive post-sampling laboratory chromatography.",
     "statCircles": [
       {
-        "value": "GASTEC Dosi…",
-        "label": "Product Family"
+        "value": "0",
+        "label": "Pumps or Batteries Needed"
       },
       {
-        "value": "Passive gas…",
-        "label": "Measurement Pr…"
+        "value": "1–8 hrs",
+        "label": "Full Workshift Exposure"
       },
       {
-        "value": "1 to 8 hours",
-        "label": "Sampling Durat…"
+        "value": "Direct",
+        "label": "Printed Scale Stain Reading"
       },
       {
-        "value": "Ammonia",
-        "label": "Available Targ…"
+        "value": "Zone 0",
+        "label": "Intrinsically Safe Passive Body"
       }
     ],
     "highlights": [
       {
-        "title": "Product Family",
-        "description": "GASTEC Dosi-Tube Series (Direct-Reading Passive Tubes)"
+        "title": "Pure Passive Gaseous Diffusion",
+        "description": "Gas molecules diffuse naturally into the tube at a constant rate governed by Fick's first law of diffusion."
       },
       {
-        "title": "Measurement Principle",
-        "description": "Passive gaseous molecular diffusion with colorimetric reaction"
+        "title": "Zero Pump or Battery Expense",
+        "description": "Eliminates pump calibration, charging docks, tubing snags, and motor noise completely."
       },
       {
-        "title": "Sampling Duration",
-        "description": "1 to 8 hours (or extended 10–12 hour shifts)"
+        "title": "Direct-Reading Calibrated Scales",
+        "description": "Tubes feature clear ppm-hour or direct ppm scales printed on the glass body for immediate reading."
       },
       {
-        "title": "Available Target Gases",
-        "description": "Ammonia, CO, CO₂, Chlorine, Formaldehyde, H₂S, NO₂, SO₂, Toluene, Xylene, etc."
+        "title": "Full 8-Hour Workshift Protection",
+        "description": "Continuously accumulates chemical exposure over normal 8-hour or extended 12-hour industrial shifts."
       },
       {
-        "title": "Reading Scale",
-        "description": "Direct ppm or ppm-hours printed directly on tube glass"
+        "title": "Personal Breathing Zone Monitoring",
+        "description": "Clips effortlessly to a worker's collar or shirt pocket via the dedicated Dositube lapel holder."
       },
       {
-        "title": "Power & Pump Requirements",
-        "description": "None (completely passive)"
+        "title": "ATEX Zone 0 Intrinsically Safe",
+        "description": "Non-electrical glass construction is completely spark-free and safe in combustible atmospheres."
       }
     ],
-    "diagramTitle": "Simple to Use.\nBuilt to Measure.",
+    "diagramTitle": "Wear & Read.\n3 Steps to Personal Workplace Safety.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Product Family",
-        "description": "GASTEC Dosi-Tube Series (Direct-Reading Passive Tubes)"
+        "title": "Snap Off Tube End",
+        "description": "Use the included tip breaker to snap off only the intake scored tip of the Dosi-Tube to begin diffusion."
       },
       {
         "num": "02",
-        "title": "Measurement Principle",
-        "description": "Passive gaseous molecular diffusion with colorimetric reaction"
+        "title": "Clip to Breathing Zone",
+        "description": "Place the tube inside the GASTEC Dositube holder and clip it securely to the worker's collar or lapel."
       },
       {
         "num": "03",
-        "title": "Sampling Duration",
-        "description": "1 to 8 hours (or extended 10–12 hour shifts)"
+        "title": "Read TWA Stain at Shift End",
+        "description": "At the end of the shift, observe the color stain boundary on the printed scale and divide by total exposure hours."
       },
       {
         "num": "04",
-        "title": "Available Target Gases",
-        "description": "Ammonia, CO, CO₂, Chlorine, Formaldehyde, H₂S, NO₂, SO₂, Toluene, Xylene, etc."
+        "title": "Precision Diffusion Path",
+        "description": "Calibrated air column length provides an exact, reproducible molecular diffusion cross-section."
       },
       {
         "num": "05",
-        "title": "Reading Scale",
-        "description": "Direct ppm or ppm-hours printed directly on tube glass"
+        "title": "Reagent Immobilization",
+        "description": "High-purity chemical reagents react proportionally to create a sharp, distinct color demarcation line."
       },
       {
         "num": "06",
-        "title": "Power & Pump Requirements",
-        "description": "None (completely passive)"
+        "title": "Immediate On-Site Compliance",
+        "description": "Safety officers can immediately verify if worker exposure remained below OSHA or ACGIH TLV limits."
       }
     ],
     "benefitCards": [
       {
-        "title": "Precision Gas Detection",
-        "description": "Reliable Japanese-engineered measurement for industrial workplace safety."
+        "title": "Chemical Manufacturing & Refineries",
+        "description": "Measures worker 8-hour shift exposure to Ammonia, Hydrogen Sulfide, Sulfur Dioxide, and Chlorine."
       },
       {
-        "title": "Field Ready Design",
-        "description": "Built for confined spaces, plant walkdowns, and emergency gas checks."
+        "title": "Industrial Spray Painting & Coating",
+        "description": "Monitors personal exposure to volatile aromatic solvents such as Toluene, Xylene, and Acetone."
       },
       {
-        "title": "Traceable Calibration",
-        "description": "Lot-tested GASTEC quality supporting international safety compliance."
+        "title": "Hospital Sterilization & Laboratories",
+        "description": "Tracks worker exposure to toxic Ethylene Oxide, Formaldehyde, and anesthetic gas leakages."
       },
       {
-        "title": "Oil & Gas / Marine",
-        "description": "Trusted across refineries, petrochemical plants, vessels, and wastewater sites."
+        "title": "Automotive & Aerospace Workshops",
+        "description": "Evaluates degreasing, solvent cleaning, and parts washing stations for organic vapor compliance."
       },
       {
-        "title": "Easy Operation",
-        "description": "Intuitive design enables rapid deployment with minimal training."
+        "title": "Agricultural Silos & Cold Storage",
+        "description": "Monitors continuous worker exposure to ammonia refrigeration vapors and fumigation residues."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Ex-stock availability and technical guidance from Al Ghwasa Dubai."
+        "title": "Wastewater Treatment Plants",
+        "description": "Verifies daily H₂S exposure levels for operations personnel working around wet wells and headworks."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for GASTEC Dosimeter Tubes – TWA.",
+    "specsCalloutSubtitle": "Engineered advantages of GASTEC passive direct-reading dosimeter tubes.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "GASTEC Dosi-Tube Ser…",
-        "description": "Product Family: GASTEC Dosi-Tube Series (Direct-Reading Passive Tubes)"
+        "value": "Zero Lab Fees",
+        "description": "provides immediate on-site results without waiting days for analytical laboratory GC results"
       },
       {
         "badge": "Did you know?",
-        "value": "Passive gaseous mole…",
-        "description": "Measurement Principle: Passive gaseous molecular diffusion with colorimetric reaction"
+        "value": "1 to 8 Hours",
+        "description": "flexible sampling exposure periods allow short-term task checks or full work-shift TWA logging"
       },
       {
         "badge": "Did you know?",
-        "value": "1 to 8 hours (or ext…",
-        "description": "Sampling Duration: 1 to 8 hours (or extended 10–12 hour shifts)"
+        "value": "Fick's Law",
+        "description": "molecular diffusion physics guarantees strict linearity without pump mechanical variability"
       }
     ],
-    "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for GASTEC Dosimeter Tubes – TWA.",
+    "specsTableTitle": "GASTEC Dosi-Tubes Technical Specifications",
+    "specsTableSubtitle": "Available gas types, measurement ranges, and operational guidelines.",
     "specifications": [
       {
         "parameter": "Product Family",
@@ -1235,154 +1294,164 @@ export const GASTEC_PRODUCTS: ProductItem[] = [
     ],
     "faqs": [
       {
-        "question": "What is the GASTEC Dosimeter Tubes – TWA used for?",
-        "answer": "GASTEC Dosi-Tubes are direct-reading passive dosimeter tubes engineered to monitor personal Time-Weighted Average (TWA) worker exposure to hazardous gases and chemical vapors over 1 to 8-hour work shifts. Relying purely on natural molecular gaseous diffusion across a precision diffusion path, they require zero sampling pumps, electrical power, or expensive post-sampling laboratory chromatography."
+        "question": "How do GASTEC Dosi-Tubes work without a pump?",
+        "answer": "They rely on natural gaseous diffusion according to Fick's law. Gaseous molecules in the ambient air enter the open end of the glass tube and migrate along the diffusion path at a constant, known rate, reacting with the colorimetric chemical reagent."
       },
       {
-        "question": "Is Al Ghwasa an authorised GASTEC distributor in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised GASTEC Japan distributor supplying genuine detectors, tubes, and accessories across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "How do I calculate the TWA concentration?",
+        "answer": "Most Dosi-Tubes are calibrated in ppm-hours. You simply divide the scale reading at the stain end by the total number of hours the tube was worn. For example: a reading of 40 ppm-hours over an 8-hour shift equals an average exposure of 5 ppm."
+      },
+      {
+        "question": "Where should the tube be placed on the worker?",
+        "answer": "The tube should be placed in a GASTEC Dositube Holder and clipped to the worker's lapel, collar, or breast pocket within the 30-centimeter radius surrounding the mouth and nose (the breathing zone)."
+      },
+      {
+        "question": "Can temperature or humidity affect the reading?",
+        "answer": "GASTEC calibrates each tube batch with precise temperature correction tables included in every box instruction sheet, ensuring high accuracy across UAE ambient temperatures."
+      },
+      {
+        "question": "Do Dosi-Tubes have a shelf life?",
+        "answer": "Yes, like all chemical detector tubes, each box is stamped with an expiration date, typically 2 to 3 years from the date of manufacture when stored properly."
       }
     ]
   },
   {
     "slug": "gas-sampling-pump-gv100sgv100lsgv110s",
     "name": "Sampling Pump GV-100S",
-    "model": "Gas Sampling Pump GV-100S / GV-100LS / GV-110S",
+    "model": "GASTEC Gas Sampling Pump GV-100S / GV-110S",
     "brand": "Gastec",
     "brandSlug": "gastec",
     "categoryLabel": "Gas Detector Tube System",
-    "heroBannerTitle": "GASTEC Gas Detector Tube System — Sampling Pump GV-100S",
+    "heroBannerTitle": "GASTEC Gas Sampling Pump GV-100S / GV-110S",
     "images": [
-      "/images/gastec-products/gas-sampling-pump-gv100sgv100lsgv110s-1.jpg",
-      "/images/gastec-products/gas-sampling-pump-gv100sgv100lsgv110s-2.jpg",
-      "/images/gastec-products/gas-sampling-pump-gv100sgv100lsgv110s-3.png"
+      "/images/gastec-products/gas-sampling-pump-gv100s.webp"
     ],
-    "overviewTitle": "Sampling Pump GV-100S.\nBuilt for Precision.",
+    "overviewTitle": "Ergonomic. Leak-Proof.\nThe World Benchmark Sampling Pump.",
     "overviewDescription": "The GASTEC GV-100S and GV-110S manual gas sampling pumps are the worldwide benchmark for rapid on-site gas detection. Featuring an engineered contoured handle for effortless pulling, a patented vacuum flow completion indicator, and an integral ceramic tube tip breaker with internal glass shard collector, the GV series draws an exact 100 mL or 50 mL sample volume through GASTEC detector tubes every single time.",
     "statCircles": [
       {
-        "value": "GV-100S",
-        "label": "Product Models"
+        "value": "100 mL ± 1%",
+        "label": "Stroke Accuracy"
       },
       {
-        "value": "100 mL",
+        "value": "100 / 50 mL",
         "label": "Sample Volumes"
       },
       {
-        "value": "Patented vi…",
-        "label": "Flow Completio…"
+        "value": "Zero Spark",
+        "label": "ATEX Zone 0 Safe"
       },
       {
-        "value": "High-hardne…",
-        "label": "Tube Tip Cutter"
+        "value": "200+ Shards",
+        "label": "Built-in Catcher"
       }
     ],
     "highlights": [
       {
-        "title": "Product Models",
-        "description": "GV-100S (Standard) / GV-110S (With Stroke Counter) / GV-100LS"
+        "title": "Exact 100 mL & 50 mL Stroke Volumes",
+        "description": "Internal precision mechanical stop locks at half (50 mL) or full (100 mL) stroke position."
       },
       {
-        "title": "Sample Volumes",
-        "description": "100 mL (Full stroke) / 50 mL (Half stroke)"
+        "title": "Patented Vacuum Finish Indicator",
+        "description": "Mechanical pop-up indicator visibly pops back in when the air sample draw is 100% complete."
       },
       {
-        "title": "Flow Completion Indicator",
-        "description": "Patented visual vacuum indicator on handle rear"
+        "title": "Built-in Ceramic Tip Cutter",
+        "description": "Durable ceramic cutting edge cleanly scores and breaks tube ends with zero flying glass shards."
       },
       {
-        "title": "Tube Tip Cutter",
-        "description": "High-hardness ceramic cutting ring with internal glass reservoir"
+        "title": "Integrated Glass Shard Catcher",
+        "description": "Broken glass tips fall safely into a clear internal reservoir that empties with a quick turn."
       },
       {
-        "title": "Construction Materials",
-        "description": "Lightweight, chemical-resistant ABS resin barrel with steel piston rod"
+        "title": "Contoured Ergonomic Grip",
+        "description": "Non-slip barrel and contoured pull handle minimize hand fatigue during repetitive field testing."
       },
       {
-        "title": "Dimensions",
-        "description": "Approx. 240 (L) × 45 (Dia.) mm (Extended length: approx. 370 mm)"
+        "title": "Intrinsically Safe & Spark-Free",
+        "description": "Completely non-electrical, non-metallic spark risk construction safe in ATEX Zone 0 environments."
       }
     ],
-    "diagramTitle": "Simple to Use.\nBuilt to Measure.",
+    "diagramTitle": "3 Simple Steps.\nEngineered for Fast, Repeatable Field Sampling.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Product Models",
-        "description": "GV-100S (Standard) / GV-110S (With Stroke Counter) / GV-100LS"
+        "title": "Break Tube Tips",
+        "description": "Insert both ends of the fresh GASTEC detector tube into the ceramic cutter hole and rotate 360° to cleanly snip."
       },
       {
         "num": "02",
-        "title": "Sample Volumes",
-        "description": "100 mL (Full stroke) / 50 mL (Half stroke)"
+        "title": "Align & Pull Handle",
+        "description": "Insert tube into pump inlet facing directional arrow, align red index marks, and pull handle out until it locks."
       },
       {
         "num": "03",
-        "title": "Flow Completion Indicator",
-        "description": "Patented visual vacuum indicator on handle rear"
+        "title": "Verify Indicator & Read",
+        "description": "Watch the white vacuum completion indicator at the rear of the handle; when it pops in, read color stain."
       },
       {
         "num": "04",
-        "title": "Tube Tip Cutter",
-        "description": "High-hardness ceramic cutting ring with internal glass reservoir"
+        "title": "Precision O-Ring Seal",
+        "description": "Lubricated fluorocarbon elastomer seals guarantee a strict vacuum seal with zero leakage."
       },
       {
         "num": "05",
-        "title": "Construction Materials",
-        "description": "Lightweight, chemical-resistant ABS resin barrel with steel piston rod"
+        "title": "Automatic Mechanical Lock",
+        "description": "Spring-loaded locking pawl holds shaft firmly at 50 mL or 100 mL until released by 90° handle twist."
       },
       {
         "num": "06",
-        "title": "Dimensions",
-        "description": "Approx. 240 (L) × 45 (Dia.) mm (Extended length: approx. 370 mm)"
+        "title": "Direct Visual Flow Check",
+        "description": "Eliminates guesswork so technicians know exactly when the sample draw is completely finished."
       }
     ],
     "benefitCards": [
       {
-        "title": "Precision Gas Detection",
-        "description": "Reliable Japanese-engineered measurement for industrial workplace safety."
+        "title": "Confined Space Pre-Entry Testing",
+        "description": "Checks sewers, storage tanks, and ballast tanks for O₂, CO, H₂S, and combustible hydrocarbons."
       },
       {
-        "title": "Field Ready Design",
-        "description": "Built for confined spaces, plant walkdowns, and emergency gas checks."
+        "title": "Marine & Tanker Cargo Holds",
+        "description": "Monitors toxic gas build-up and fumigant residuals prior to stevedore and inspection crew boarding."
       },
       {
-        "title": "Traceable Calibration",
-        "description": "Lot-tested GASTEC quality supporting international safety compliance."
+        "title": "Oil & Gas Refineries",
+        "description": "Conducts spot checks for sour gas leaks, VOC fugitive emissions, and pipeline flanges."
       },
       {
-        "title": "Oil & Gas / Marine",
-        "description": "Trusted across refineries, petrochemical plants, vessels, and wastewater sites."
+        "title": "Emergency HazMat & Fire Response",
+        "description": "Pairs with GASTEC multi-gas and chemical warfare tubes for instant incident assessment."
       },
       {
-        "title": "Easy Operation",
-        "description": "Intuitive design enables rapid deployment with minimal training."
+        "title": "Occupational Hygiene & Factories",
+        "description": "Measures worker exposure to solvent vapors, acid mists, and welding fumes."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Ex-stock availability and technical guidance from Al Ghwasa Dubai."
+        "title": "Environmental Soil & Water Headspace",
+        "description": "Extracts air samples from soil boreholes and water bottles to detect contaminated groundwater."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for GASTEC Gas Sampling Pump GV-100S / GV-100LS / GV-110S.",
+    "specsCalloutSubtitle": "Design metrics that make the GASTEC GV series the world's most popular gas sampling pump.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "GV-100S (Standard) /…",
-        "description": "Product Models: GV-100S (Standard) / GV-110S (With Stroke Counter) / GV-100LS"
+        "value": "100 mL ± 1%",
+        "description": "precision volumetric stroke accuracy ensures absolute measurement reproducibility"
       },
       {
         "badge": "Did you know?",
-        "value": "100 mL (Full stroke)…",
-        "description": "Sample Volumes: 100 mL (Full stroke) / 50 mL (Half stroke)"
+        "value": "Zero Spark",
+        "description": "intrinsically safe mechanical architecture safe for classified explosive atmospheres"
       },
       {
         "badge": "Did you know?",
-        "value": "Patented visual vacu…",
-        "description": "Flow Completion Indicator: Patented visual vacuum indicator on handle rear"
+        "value": "Built-in Catcher",
+        "description": "holds over 200 glass tube shards safely inside before needing a quick emptying"
       }
     ],
-    "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for GASTEC Gas Sampling Pump GV-100S / GV-100LS / GV-110S.",
+    "specsTableTitle": "GASTEC GV-100S / GV-110S Technical Specifications",
+    "specsTableSubtitle": "Volumetric stroke capacities, mechanical dimensions, and included maintenance accessories.",
     "specifications": [
       {
         "parameter": "Product Models",
@@ -1423,155 +1492,164 @@ export const GASTEC_PRODUCTS: ProductItem[] = [
     ],
     "faqs": [
       {
-        "question": "What is the GASTEC Gas Sampling Pump GV-100S / GV-100LS / GV-110S used for?",
-        "answer": "The GASTEC GV-100S and GV-110S manual gas sampling pumps are the worldwide benchmark for rapid on-site gas detection. Featuring an engineered contoured handle for effortless pulling, a patented vacuum flow completion indicator, and an integral ceramic tube tip breaker with internal glass shard collector, the GV series draws an exact 100 mL or 50 mL sample volume through GASTEC detector tubes every single time."
+        "question": "What is the difference between the GV-100S and GV-110S?",
+        "answer": "The GV-110S includes an integrated mechanical stroke counter at the rear of the barrel that automatically counts each full stroke. This is especially convenient for tubes requiring multiple pump strokes."
       },
       {
-        "question": "Is Al Ghwasa an authorised GASTEC distributor in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised GASTEC Japan distributor supplying genuine detectors, tubes, and accessories across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "How do I know when the sampling stroke is finished?",
+        "answer": "Watch the white indicator button at the end of the handle. While sampling, the vacuum pulls the button flat against the handle. Once all air has been drawn through the tube, the button pops back into view."
+      },
+      {
+        "question": "How do I perform a half stroke (50 mL)?",
+        "answer": "Pull the handle straight back without rotating until the shaft catches at the 50 mL half-stroke stop line. The locking pin will securely hold it at 50 mL."
+      },
+      {
+        "question": "How is the leak test performed on the GV-100S?",
+        "answer": "Insert an unbroken detector tube or sealing plug into the pump inlet, pull the handle to the full 100 mL position, and wait 1 minute. Release the handle; it should snap all the way back to zero, proving an airtight seal."
+      },
+      {
+        "question": "What maintenance does the pump require?",
+        "answer": "Regularly empty the broken glass reservoir and periodically apply a tiny dab of high-vacuum silicone grease to the piston O-ring (included in the carrying case)."
       }
     ]
   },
   {
     "slug": "351a-extension-hoses",
     "name": "Extension Hoses 351A",
-    "model": "351A Extension Hoses",
+    "model": "GASTEC 351A Extension Sampling Hoses",
     "brand": "Gastec",
     "brandSlug": "gastec",
     "categoryLabel": "Accessories",
-    "heroBannerTitle": "GASTEC Accessories — Extension Hoses 351A",
+    "heroBannerTitle": "GASTEC 351A Extension Sampling Hoses",
     "images": [
-      "/images/gastec-products/351a-extension-hoses-1.png",
-      "/images/gastec-products/351a-extension-hoses-1.png",
-      "/images/gastec-products/351a-extension-hoses-1.png",
-      "/images/gastec-products/351a-extension-hoses-1.png"
+      "/images/gastec-products/351a-extension-hoses.png"
     ],
-    "overviewTitle": "Extension Hoses 351A.\nBuilt for Precision.",
+    "overviewTitle": "Deep Reach. Safe Remote.\nConfined Space Pre-Entry Sampling.",
     "overviewDescription": "The GASTEC 351A Extension Hose series enables operators to draw accurate gas samples from deep confined spaces—such as sewer manholes, chemical storage tanks, ship cargo holds, and underground utility vaults—without ever entering the hazardous environment. By mounting the GASTEC detector tube directly at the tip of the hose, the gas is measured in real time at the actual depth, completely eliminating line absorption and dead-volume lag.",
     "statCircles": [
       {
-        "value": "GASTEC 351A…",
-        "label": "Product Family"
+        "value": "5 / 10 / 30m",
+        "label": "Standard Lengths"
       },
       {
-        "value": "351A-5",
-        "label": "Available Mode…"
+        "value": "Confined",
+        "label": "Pre-Entry Safe Sampling"
       },
       {
-        "value": "GASTEC GV-1…",
-        "label": "Compatible Sam…"
+        "value": "Zero",
+        "label": "Dead-Volume Distortion"
       },
       {
-        "value": "High-grade …",
-        "label": "Tubing Material"
+        "value": "Weighted",
+        "label": "Brass Tip Depth Markers"
       }
     ],
     "highlights": [
       {
-        "title": "Product Family",
-        "description": "GASTEC 351A Series Extension Sampling Hoses"
+        "title": "Tube Mounted at the Sampling Tip",
+        "description": "Detector tube is positioned at the remote intake end, eliminating hose wall gas adsorption errors."
       },
       {
-        "title": "Available Models",
-        "description": "351A-5 (5 meters) / 351A-10 (10 meters) / 351A-30 (30 meters)"
+        "title": "Multiple Available Lengths",
+        "description": "Available in standard 5-meter (351A-5), 10-meter (351A-10), and 30-meter (351A-30) reels."
       },
       {
-        "title": "Compatible Sampling Pumps",
-        "description": "GASTEC GV-100S, GV-100LS, GV-110S"
+        "title": "Direct GV-100S Coupling",
+        "description": "Equipped with a precision quick-connect adaptor that slots directly into the GV-100S pump inlet."
       },
       {
-        "title": "Tubing Material",
-        "description": "High-grade flexible fluoro-polymer / synthetic elastomer"
+        "title": "Weighted Brass Protective Head",
+        "description": "Heavy nosepiece keeps the line hanging vertically in turbulent drafts and protects the glass tube."
       },
       {
-        "title": "Tip Construction",
-        "description": "Heavy-duty weighted brass with internal silicone tube holder"
+        "title": "Durable Fluoro-Elastomer Tubing",
+        "description": "Non-kinking, oil-resistant, and chemically inert tubing withstands aggressive industrial fluids."
       },
       {
-        "title": "Depth Markings",
-        "description": "Printed white depth increments every 1 meter"
+        "title": "Convenient Storage Spool Reel",
+        "description": "Comes wound on a rugged handheld spool reel with carrying handle for rapid deployment and retrieval."
       }
     ],
-    "diagramTitle": "Simple to Use.\nBuilt to Measure.",
+    "diagramTitle": "Safe Remote Testing.\nSample Dangerous Confined Spaces from Above.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Product Family",
-        "description": "GASTEC 351A Series Extension Sampling Hoses"
+        "title": "Mount Tube in Probe Tip",
+        "description": "Break both tips of the detector tube and secure it firmly inside the weighted brass tip holder with arrow pointing toward hose."
       },
       {
         "num": "02",
-        "title": "Available Models",
-        "description": "351A-5 (5 meters) / 351A-10 (10 meters) / 351A-30 (30 meters)"
+        "title": "Lower to Target Depth",
+        "description": "Unspool hose from reel and lower probe steadily into manhole or tank using the 1-meter increment depth markings."
       },
       {
         "num": "03",
-        "title": "Compatible Sampling Pumps",
-        "description": "GASTEC GV-100S, GV-100LS, GV-110S"
+        "title": "Draw Sample & Retrieve",
+        "description": "Connect the pump to the top end, pull the handle, wait for indicator to pop in, then reel up probe and read tube stain."
       },
       {
         "num": "04",
-        "title": "Tubing Material",
-        "description": "High-grade flexible fluoro-polymer / synthetic elastomer"
+        "title": "In-Situ Reaction Principle",
+        "description": "Because the tube reacts at the bottom, zero gas volume is diluted or lost along the length of the hose."
       },
       {
         "num": "05",
-        "title": "Tip Construction",
-        "description": "Heavy-duty weighted brass with internal silicone tube holder"
+        "title": "Airtight Quick Adaptor",
+        "description": "Precision-machined connector creates a 100% airtight vacuum seal with the pump inlet sleeve."
       },
       {
         "num": "06",
-        "title": "Depth Markings",
-        "description": "Printed white depth increments every 1 meter"
+        "title": "High Tensile Cord Integration",
+        "description": "Reinforced internal tensile member prevents stretching or accidental line snapping under heavy pull."
       }
     ],
     "benefitCards": [
       {
-        "title": "Precision Gas Detection",
-        "description": "Reliable Japanese-engineered measurement for industrial workplace safety."
+        "title": "Municipal Sewer & Stormwater Vaults",
+        "description": "Measures H₂S and explosive methane at water level before opening manhole covers and lowering workers."
       },
       {
-        "title": "Field Ready Design",
-        "description": "Built for confined spaces, plant walkdowns, and emergency gas checks."
+        "title": "Petrochemical Storage Tanks",
+        "description": "Checks hydrocarbon vapors, benzene, and oxygen deficiency at the bottom, middle, and top of fuel tanks."
       },
       {
-        "title": "Traceable Calibration",
-        "description": "Lot-tested GASTEC quality supporting international safety compliance."
+        "title": "Marine Vessel Ballast & Cargo Tanks",
+        "description": "Tests deep double-bottom tanks and holds from the weather deck through sounding pipes and ullage ports."
       },
       {
-        "title": "Oil & Gas / Marine",
-        "description": "Trusted across refineries, petrochemical plants, vessels, and wastewater sites."
+        "title": "Grain Silos & Agricultural Pits",
+        "description": "Samples toxic fumigant residues (phosphine, methyl bromide) and carbon dioxide in deep grain storage bins."
       },
       {
-        "title": "Easy Operation",
-        "description": "Intuitive design enables rapid deployment with minimal training."
+        "title": "Underground Cable & Pipe Ducts",
+        "description": "Ensures telecom and electric utility tunnels are free from toxic gas pockets before cable pulling."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Ex-stock availability and technical guidance from Al Ghwasa Dubai."
+        "title": "Wastewater Digesters & Wet Wells",
+        "description": "Profiles gas layering and toxic vapor stratification safely without breathing apparatus or harnesses."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for GASTEC 351A Extension Hoses.",
+    "specsCalloutSubtitle": "Technical advantages that ensure accurate remote gas readings with the 351A hose series.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "GASTEC 351A Series E…",
-        "description": "Product Family: GASTEC 351A Series Extension Sampling Hoses"
+        "value": "Zero Gas Lag",
+        "description": "placing the tube at the remote tip eliminates sample adsorption on the internal hose wall"
       },
       {
         "badge": "Did you know?",
-        "value": "351A-5 (5 meters) / …",
-        "description": "Available Models: 351A-5 (5 meters) / 351A-10 (10 meters) / 351A-30 (30 meters)"
+        "value": "Up to 30m",
+        "description": "length configurations enable pre-entry atmospheric checks in the deepest industrial vessels"
       },
       {
         "badge": "Did you know?",
-        "value": "GASTEC GV-100S",
-        "description": "Compatible Sampling Pumps: GASTEC GV-100S, GV-100LS, GV-110S"
+        "value": "1m Markers",
+        "description": "graduated depth markers printed along the hose provide exact vertical location verification"
       }
     ],
-    "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for GASTEC 351A Extension Hoses.",
+    "specsTableTitle": "GASTEC 351A Extension Hose Technical Specifications",
+    "specsTableSubtitle": "Available model lengths, materials, compatibility, and physical specifications.",
     "specifications": [
       {
         "parameter": "Product Family",
@@ -1608,155 +1686,164 @@ export const GASTEC_PRODUCTS: ProductItem[] = [
     ],
     "faqs": [
       {
-        "question": "What is the GASTEC 351A Extension Hoses used for?",
-        "answer": "The GASTEC 351A Extension Hose series enables operators to draw accurate gas samples from deep confined spaces—such as sewer manholes, chemical storage tanks, ship cargo holds, and underground utility vaults—without ever entering the hazardous environment. By mounting the GASTEC detector tube directly at the tip of the hose, the gas is measured in real time at the actual depth, completely eliminating line absorption and dead-volume lag."
+        "question": "Why is the detector tube inserted at the tip instead of at the pump?",
+        "answer": "Mounting the tube at the remote end ensures the gas reacts immediately upon entering the probe. If the tube were at the pump, reactive gases (like H₂S or NH₃) would stick to the inside of a long hose, causing severe under-reading."
       },
       {
-        "question": "Is Al Ghwasa an authorised GASTEC distributor in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised GASTEC Japan distributor supplying genuine detectors, tubes, and accessories across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "Do I need to pull multiple pump strokes to clear the hose volume?",
+        "answer": "No! Because the detector tube is located at the remote intake tip, the volume of air passing through the tube is determined strictly by the pump stroke volume (100 mL), regardless of hose length."
+      },
+      {
+        "question": "Can the 351A hose be used for explosive gas testing?",
+        "answer": "Yes. The hose is constructed with non-sparking brass hardware and anti-static materials, making it safe for use in ATEX explosive atmosphere inspections."
+      },
+      {
+        "question": "How do I test the assembly for air leaks before use?",
+        "answer": "Insert an unopened glass tube into the tip, connect the pump at the reel end, and pull a full stroke. If the pump handle returns completely after 1 minute, the entire hose line and seal are airtight."
+      },
+      {
+        "question": "Can I connect two hoses together to reach greater depths?",
+        "answer": "It is strongly recommended to use a single factory 30-meter hose (351A-30) rather than splicing shorter hoses, as extra connectors create potential vacuum leak points."
       }
     ]
   },
   {
     "slug": "fumigation-probe-380",
     "name": "Fumigation Probe 380",
-    "model": "Fumigation Probe 380",
+    "model": "GASTEC Fumigation Probe 380 for Shipping Containers",
     "brand": "Gastec",
     "brandSlug": "gastec",
     "categoryLabel": "Accessories",
-    "heroBannerTitle": "GASTEC Accessories — Fumigation Probe 380",
+    "heroBannerTitle": "GASTEC Fumigation Probe 380 for Shipping Containers",
     "images": [
-      "/images/gastec-products/fumigation-probe-380-1.png",
-      "/images/gastec-products/fumigation-probe-380-1.png",
-      "/images/gastec-products/fumigation-probe-380-1.png",
-      "/images/gastec-products/fumigation-probe-380-1.png"
+      "/images/gastec-products/fumigation-probe-380.png"
     ],
-    "overviewTitle": "Fumigation Probe 380.\nBuilt for Precision.",
+    "overviewTitle": "Penetrating. Safe.\nCargo Container Fumigant Testing.",
     "overviewDescription": "The GASTEC Fumigation Probe 380 is a specialized sampling probe engineered for port authorities, customs officers, terminal stevedores, and cargo fumigators. It features a rigid, slender stainless steel needle tube designed to slip between the closed rubber door gaskets of shipping containers, allowing operators to measure residual phosphine, methyl bromide, and sulfuryl fluoride before opening the doors and exposing workers to lethal gas clouds.",
     "statCircles": [
       {
-        "value": "GASTEC Fumi…",
-        "label": "Product Model"
+        "value": "Closed Door",
+        "label": "Samples Through Gaskets"
       },
       {
-        "value": "Phosphine",
-        "label": "Compatible Gas…"
+        "value": "316 SS",
+        "label": "Stainless Steel Body"
       },
       {
-        "value": "Marine-grad…",
-        "label": "Probe Needle M…"
+        "value": "PH₃ / CH₃Br",
+        "label": "Fumigant Gas Testing"
       },
       {
-        "value": "Approx. 250…",
-        "label": "Probe Length"
+        "value": "Zero Loss",
+        "label": "Instant Probe Shaft Seal"
       }
     ],
     "highlights": [
       {
-        "title": "Product Model",
-        "description": "GASTEC Fumigation Probe 380 (Part No. 380)"
+        "title": "Closed-Door Pre-Opening Sampling",
+        "description": "Enables air testing from inside containers without breaking door seals or opening handles."
       },
       {
-        "title": "Compatible Gases",
-        "description": "Phosphine (PH₃), Methyl Bromide (CH₃Br), Sulfuryl Fluoride (SO₂F₂), CO₂, HCN"
+        "title": "Slender Stainless Steel Probe Needle",
+        "description": "High-strength 316 stainless steel needle slides smoothly through tightly clamped rubber gasket seals."
       },
       {
-        "title": "Probe Needle Material",
-        "description": "Marine-grade 316 Stainless Steel"
+        "title": "Direct Tube Holder Integration",
+        "description": "Built-in elastomeric connector holds GASTEC detector tubes securely in line with the probe shaft."
       },
       {
-        "title": "Probe Length",
-        "description": "Approx. 250 mm insertion length"
+        "title": "Ergonomic Push-Handle",
+        "description": "Contoured grip handle allows steady insertion force through tough, aged container weather stripping."
       },
       {
-        "title": "Probe Outer Diameter",
-        "description": "Approx. 4 mm (slender profile fits between rubber door gaskets)"
+        "title": "Compatible with GV-100S Pump",
+        "description": "Couples directly to GASTEC GV-100S or GV-110S manual gas sampling pumps for instant spot measurements."
       },
       {
-        "title": "Inlet Connection",
-        "description": "Flexible chemical-resistant silicone sleeve for standard GASTEC detector tubes"
+        "title": "Zero Atmospheric Dilution",
+        "description": "Needle orifice geometry draws pure container headspace air without drawing in outside draft air."
       }
     ],
-    "diagramTitle": "Simple to Use.\nBuilt to Measure.",
+    "diagramTitle": "Fast Container Inspection.\nProtect Port Crews Before Doors Open.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Product Model",
-        "description": "GASTEC Fumigation Probe 380 (Part No. 380)"
+        "title": "Insert Detector Tube",
+        "description": "Break tips of GASTEC Phosphine or Methyl Bromide tube and insert into probe rear rubber socket."
       },
       {
         "num": "02",
-        "title": "Compatible Gases",
-        "description": "Phosphine (PH₃), Methyl Bromide (CH₃Br), Sulfuryl Fluoride (SO₂F₂), CO₂, HCN"
+        "title": "Insert Through Door Gasket",
+        "description": "Gently slide the slender stainless steel probe needle between the container's rubber door gaskets into interior headspace."
       },
       {
         "num": "03",
-        "title": "Probe Needle Material",
-        "description": "Marine-grade 316 Stainless Steel"
+        "title": "Draw Sample with GV-100S",
+        "description": "Attach sampling pump to tube end, pull handle to draw 100 mL sample, and read concentration directly on scale."
       },
       {
         "num": "04",
-        "title": "Probe Length",
-        "description": "Approx. 250 mm insertion length"
+        "title": "Precision Side Intake Holes",
+        "description": "Laser-drilled side ports prevent rubber gasket debris from plugging the tip during insertion."
       },
       {
         "num": "05",
-        "title": "Probe Outer Diameter",
-        "description": "Approx. 4 mm (slender profile fits between rubber door gaskets)"
+        "title": "Gas-Tight Rubber Seal Collar",
+        "description": "Ensures 100% vacuum seal between the needle shaft and the detector tube inlet."
       },
       {
         "num": "06",
-        "title": "Inlet Connection",
-        "description": "Flexible chemical-resistant silicone sleeve for standard GASTEC detector tubes"
+        "title": "Life-Saving Safety Barrier",
+        "description": "Prevents devastating accidental inhalation exposures when opening fumigated sea containers."
       }
     ],
     "benefitCards": [
       {
-        "title": "Precision Gas Detection",
-        "description": "Reliable Japanese-engineered measurement for industrial workplace safety."
+        "title": "Customs & Border Port Clearance",
+        "description": "Enables border inspection officers to verify shipping container safety before physical cargo examinations."
       },
       {
-        "title": "Field Ready Design",
-        "description": "Built for confined spaces, plant walkdowns, and emergency gas checks."
+        "title": "Port Stevedore & Warehouse Safety",
+        "description": "Protects dockworkers and fork-truck operators from unexpected toxic fumigant releases during container devanning."
       },
       {
-        "title": "Traceable Calibration",
-        "description": "Lot-tested GASTEC quality supporting international safety compliance."
+        "title": "Grain & Agricultural Import Checks",
+        "description": "Verifies that phosphine gas used to fumigate wheat, corn, and rice cargo has dissipated to safe levels."
       },
       {
-        "title": "Oil & Gas / Marine",
-        "description": "Trusted across refineries, petrochemical plants, vessels, and wastewater sites."
+        "title": "Timber & Wood Pallet Inspections",
+        "description": "Monitors methyl bromide concentrations applied for ISPM-15 quarantine pest compliance."
       },
       {
-        "title": "Easy Operation",
-        "description": "Intuitive design enables rapid deployment with minimal training."
+        "title": "Post-Fumigation Aeration Audits",
+        "description": "Confirms whether ventilation fans have successfully cleared residual toxic gas from sealed chambers."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Ex-stock availability and technical guidance from Al Ghwasa Dubai."
+        "title": "Rail Freight & Intermodal Terminals",
+        "description": "Conducts rapid spot checks on rail boxcars and intermodal reefers before yard handling."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for GASTEC Fumigation Probe 380.",
+    "specsCalloutSubtitle": "Proven parameters engineered for maritime cargo and container fumigant screening.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "GASTEC Fumigation Pr…",
-        "description": "Product Model: GASTEC Fumigation Probe 380 (Part No. 380)"
+        "value": "Zero Opening",
+        "description": "allows atmospheric testing while container doors remain 100% locked and sealed"
       },
       {
         "badge": "Did you know?",
-        "value": "Phosphine (PH₃)",
-        "description": "Compatible Gases: Phosphine (PH₃), Methyl Bromide (CH₃Br), Sulfuryl Fluoride (SO₂F₂), CO₂, HCN"
+        "value": "316 Stainless",
+        "description": "marine-grade alloy resists corrosive salt spray, high humidity, and aggressive fumigant vapors"
       },
       {
         "badge": "Did you know?",
-        "value": "Marine-grade 316 Sta…",
-        "description": "Probe Needle Material: Marine-grade 316 Stainless Steel"
+        "value": "Side Ports",
+        "description": "radial sampling intake ports eliminate coring and clogging from rubber gasket material"
       }
     ],
-    "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for GASTEC Fumigation Probe 380.",
+    "specsTableTitle": "GASTEC Fumigation Probe 380 Technical Specifications",
+    "specsTableSubtitle": "Probe dimensions, material compositions, and pump compatibility.",
     "specifications": [
       {
         "parameter": "Product Model",
@@ -1793,155 +1880,164 @@ export const GASTEC_PRODUCTS: ProductItem[] = [
     ],
     "faqs": [
       {
-        "question": "What is the GASTEC Fumigation Probe 380 used for?",
-        "answer": "The GASTEC Fumigation Probe 380 is a specialized sampling probe engineered for port authorities, customs officers, terminal stevedores, and cargo fumigators. It features a rigid, slender stainless steel needle tube designed to slip between the closed rubber door gaskets of shipping containers, allowing operators to measure residual phosphine, methyl bromide, and sulfuryl fluoride before opening the doors and exposing workers to lethal gas clouds."
+        "question": "How does the probe pass through the container door gasket?",
+        "answer": "The probe has a slender 4 mm stainless steel shaft that slips between the flexible overlapping rubber gasket lips located at the joint between the two container doors without cutting or damaging the seal."
       },
       {
-        "question": "Is Al Ghwasa an authorised GASTEC distributor in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised GASTEC Japan distributor supplying genuine detectors, tubes, and accessories across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "Which fumigant gases can be tested?",
+        "answer": "It can be used with any GASTEC detector tube suitable for container fumigation, including Phosphine (Tubes 7J, 7L, 7LA), Methyl Bromide (Tubes 136L, 136LA), and Carbon Dioxide (Tube 2LL)."
+      },
+      {
+        "question": "Does inserting the probe damage the rubber door seal?",
+        "answer": "No. The probe has a smooth, rounded tip with side intake holes that pushes gently past the rubber gasket without puncturing or tearing the elastomeric material."
+      },
+      {
+        "question": "At what height on the container door should I insert the probe?",
+        "answer": "For heavier-than-air gases (like Methyl Bromide), sampling near the lower third of the door is recommended. For lighter or evenly dispersed gases (like Phosphine), sampling at mid-height is standard."
+      },
+      {
+        "question": "Can it be used on refrigerated reefers?",
+        "answer": "Yes, the probe works on standard dry containers, high-cube containers, and insulated reefer box gaskets."
       }
     ]
   },
   {
     "slug": "pyrotec-pyrolyzer-860",
     "name": "Pyrotec Pyrolyzer 860",
-    "model": "Pyrotec Pyrolyzer 860",
+    "model": "GASTEC Pyrotec Pyrolyzer 860 for Fluorocarbons & Fumigants",
     "brand": "Gastec",
     "brandSlug": "gastec",
     "categoryLabel": "Accessories",
-    "heroBannerTitle": "GASTEC Accessories — Pyrotec Pyrolyzer 860",
+    "heroBannerTitle": "GASTEC Pyrotec Pyrolyzer 860 for Fluorocarbons & Fumigants",
     "images": [
-      "/images/gastec-products/pyrotec-pyrolyzer-860-1.png",
-      "/images/gastec-products/pyrotec-pyrolyzer-860-1.png",
-      "/images/gastec-products/pyrotec-pyrolyzer-860-1.png",
-      "/images/gastec-products/pyrotec-pyrolyzer-860-1.png"
+      "/images/gastec-products/pyrotec-pyrolyzer-860.png"
     ],
-    "overviewTitle": "Pyrotec Pyrolyzer 860.\nBuilt for Precision.",
+    "overviewTitle": "Thermal Cleavage. Precise.\nDetect Inert Halocarbons On-Site.",
     "overviewDescription": "The GASTEC Pyrotec Pyrolyzer 860 is a portable, battery-powered thermal conversion instrument engineered to crack chemically inert halogenated hydrocarbons—such as chlorofluorocarbons (CFCs), hydrofluorocarbons (HFCs), anesthetic fluorinated gases, and sulfuryl fluoride—into reactive inorganic compounds. By thermally cracking the inert gas molecule right before it enters a GASTEC detector tube, it enables simple, direct-reading field measurement of gases that otherwise cannot be detected colorimetrically.",
     "statCircles": [
       {
-        "value": "GASTEC Pyro…",
-        "label": "Product Model"
+        "value": "Thermal",
+        "label": "Catalytic Pyrolysis"
       },
       {
-        "value": "CFCs",
-        "label": "Target Chemica…"
+        "value": "CFC / HFC",
+        "label": "Halocarbons & Fumigants"
       },
       {
-        "value": "Catalytic t…",
-        "label": "Pyrolysis Prin…"
+        "value": "Battery",
+        "label": "Portable Field Operation"
       },
       {
-        "value": "Approx. 2 m…",
-        "label": "Warm-Up Time"
+        "value": "GV-100S",
+        "label": "In-Line Pump Coupling"
       }
     ],
     "highlights": [
       {
-        "title": "Product Model",
-        "description": "GASTEC Pyrotec Pyrolyzer 860 (Part No. 860)"
+        "title": "Catalytic Thermal Decomposition",
+        "description": "Internal high-temperature heating element cleanly splits inert C-F and C-Cl molecular bonds."
       },
       {
-        "title": "Target Chemical Gases",
-        "description": "CFCs, HCFCs, HFCs, Halogenated Hydrocarbons, Sulfuryl Fluoride (SO₂F₂)"
+        "title": "Battery-Powered Field Portability",
+        "description": "Runs on standard dry-cell or rechargeable batteries for complete freedom across field sites."
       },
       {
-        "title": "Pyrolysis Principle",
-        "description": "Catalytic thermal decomposition via internal filament"
+        "title": "Rapid Heating Warm-Up",
+        "description": "Reaches target catalytic pyrolysis temperature in approximately 2 minutes with LED ready indicator."
       },
       {
-        "title": "Warm-Up Time",
-        "description": "Approx. 2 minutes"
+        "title": "Measures Difficult Halogenated Gases",
+        "description": "Enables detector tube measurement for R-134a, R-22, R-123, Halon replacements, and Sulfuryl Fluoride."
       },
       {
-        "title": "Operating Indicator",
-        "description": "Power LED & Ready LED with low battery warning"
+        "title": "Direct In-Line Assembly",
+        "description": "Mounts seamlessly between the air intake and the GASTEC GV-100S manual sampling pump."
       },
       {
-        "title": "Power Source",
-        "description": "4 × AA alkaline dry-cell batteries (or Ni-MH rechargeable)"
+        "title": "Heat-Shielded Safe Casing",
+        "description": "Thermal insulation protects operator hands while maintaining concentrated internal filament heat."
       }
     ],
-    "diagramTitle": "Simple to Use.\nBuilt to Measure.",
+    "diagramTitle": "Thermal Cleavage Workflow.\nMaking the Undetectable Measurable.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Product Model",
-        "description": "GASTEC Pyrotec Pyrolyzer 860 (Part No. 860)"
+        "title": "Power On & Pre-Heat",
+        "description": "Switch on the Pyrotec 860; wait approximately 2 minutes until the green Ready LED illuminates."
       },
       {
         "num": "02",
-        "title": "Target Chemical Gases",
-        "description": "CFCs, HCFCs, HFCs, Halogenated Hydrocarbons, Sulfuryl Fluoride (SO₂F₂)"
+        "title": "Attach Tube & Pump",
+        "description": "Connect the appropriate GASTEC detector tube to the Pyrotec outlet and connect the GV-100S pump to tube rear."
       },
       {
         "num": "03",
-        "title": "Pyrolysis Principle",
-        "description": "Catalytic thermal decomposition via internal filament"
+        "title": "Draw Sample & Read",
+        "description": "Pull the pump handle; inert target vapor is drawn through the heater, pyrolyzed into reactive gas, and read on tube."
       },
       {
         "num": "04",
-        "title": "Warm-Up Time",
-        "description": "Approx. 2 minutes"
+        "title": "Catalytic Quartz Chamber",
+        "description": "Concentrates high thermal energy within a corrosion-resistant quartz glass pyrolyzing filament."
       },
       {
         "num": "05",
-        "title": "Operating Indicator",
-        "description": "Power LED & Ready LED with low battery warning"
+        "title": "Stoichiometric Conversion",
+        "description": "Guarantees a highly consistent, reproducible conversion ratio for precise direct scale interpretation."
       },
       {
         "num": "06",
-        "title": "Power Source",
-        "description": "4 × AA alkaline dry-cell batteries (or Ni-MH rechargeable)"
+        "title": "In-Line Safety Filter",
+        "description": "Integral thermal baffle cools the gas stream before it reaches the reagent bed to protect chemistry."
       }
     ],
     "benefitCards": [
       {
-        "title": "Precision Gas Detection",
-        "description": "Reliable Japanese-engineered measurement for industrial workplace safety."
+        "title": "Structural & Commodity Fumigation",
+        "description": "Monitors Sulfuryl Fluoride (Vikane / ProFume) concentrations during termite and pest quarantine treatments."
       },
       {
-        "title": "Field Ready Design",
-        "description": "Built for confined spaces, plant walkdowns, and emergency gas checks."
+        "title": "HVAC & Refrigeration Leak Audits",
+        "description": "Locates and quantifies refrigerant gas leaks (R-134a, R-22, R-410A) in industrial chillers and cold stores."
       },
       {
-        "title": "Traceable Calibration",
-        "description": "Lot-tested GASTEC quality supporting international safety compliance."
+        "title": "Fire Extinguishing Halon Alternatives",
+        "description": "Tests total flooding fire suppression gaseous systems (HFC-227ea, FM-200, Novec 1230) post-discharge."
       },
       {
-        "title": "Oil & Gas / Marine",
-        "description": "Trusted across refineries, petrochemical plants, vessels, and wastewater sites."
+        "title": "Semiconductor Wafer Etching",
+        "description": "Detects exhaust duct leakage of fluorinated greenhouse gases (CF₄, C₂F₆, SF₆) in fab cleanrooms."
       },
       {
-        "title": "Easy Operation",
-        "description": "Intuitive design enables rapid deployment with minimal training."
+        "title": "Hospital Operating Theaters",
+        "description": "Measures waste anesthetic fluorinated gases (Sevoflurane, Isoflurane, Desflurane) in surgical suites."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Ex-stock availability and technical guidance from Al Ghwasa Dubai."
+        "title": "Chemical Recycling & Reclamation",
+        "description": "Verifies purity and recovery efficiency of reclaimed fluorinated solvent drums."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for GASTEC Pyrotec Pyrolyzer 860.",
+    "specsCalloutSubtitle": "Thermal performance benchmarks of the GASTEC Pyrotec Pyrolyzer 860.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "GASTEC Pyrotec Pyrol…",
-        "description": "Product Model: GASTEC Pyrotec Pyrolyzer 860 (Part No. 860)"
+        "value": "~2 Minutes",
+        "description": "rapid electrical preheat time ensures minimal waiting when responding to field leaks"
       },
       {
         "badge": "Did you know?",
-        "value": "CFCs",
-        "description": "Target Chemical Gases: CFCs, HCFCs, HFCs, Halogenated Hydrocarbons, Sulfuryl Fluoride (SO₂F₂)"
+        "value": "99%+ Cleavage",
+        "description": "catalytic heating element completely breaks ultra-stable fluorocarbon molecular bonds"
       },
       {
         "badge": "Did you know?",
-        "value": "Catalytic thermal de…",
-        "description": "Pyrolysis Principle: Catalytic thermal decomposition via internal filament"
+        "value": "Battery Operated",
+        "description": "completely cordless architecture allows technicians to climb catwalks and roofs freely"
       }
     ],
-    "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for GASTEC Pyrotec Pyrolyzer 860.",
+    "specsTableTitle": "GASTEC Pyrotec Pyrolyzer 860 Technical Specifications",
+    "specsTableSubtitle": "Heating parameters, power supply, dimensions, and operational characteristics.",
     "specifications": [
       {
         "parameter": "Product Model",
@@ -1986,155 +2082,164 @@ export const GASTEC_PRODUCTS: ProductItem[] = [
     ],
     "faqs": [
       {
-        "question": "What is the GASTEC Pyrotec Pyrolyzer 860 used for?",
-        "answer": "The GASTEC Pyrotec Pyrolyzer 860 is a portable, battery-powered thermal conversion instrument engineered to crack chemically inert halogenated hydrocarbons—such as chlorofluorocarbons (CFCs), hydrofluorocarbons (HFCs), anesthetic fluorinated gases, and sulfuryl fluoride—into reactive inorganic compounds. By thermally cracking the inert gas molecule right before it enters a GASTEC detector tube, it enables simple, direct-reading field measurement of gases that otherwise cannot be detected colorimetrically."
+        "question": "Why is a pyrolyzer needed for fluorocarbons?",
+        "answer": "Fluorocarbons and sulfuryl fluoride are chemically inert and will not react with standard colorimetric indicator chemicals at room temperature. The Pyrotec 860 thermally cracks them into reactive HF or chlorine, which the detector tube measures instantly."
       },
       {
-        "question": "Is Al Ghwasa an authorised GASTEC distributor in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised GASTEC Japan distributor supplying genuine detectors, tubes, and accessories across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "How long does the unit take to heat up?",
+        "answer": "It takes approximately two minutes from turning on the power switch until the green Ready LED turns on, signaling that the filament has reached the required catalytic temperature."
+      },
+      {
+        "question": "Can the Pyrotec 860 burn the technician's hands?",
+        "answer": "No. The heating filament is enclosed within an internal ceramic/quartz thermal insulator, while the outer plastic housing remains safe to hold during operation."
+      },
+      {
+        "question": "Which detector tubes are used with the Pyrotec 860?",
+        "answer": "GASTEC produces dedicated pyrolyzer detector tubes, such as Tube 51 (for chlorofluorocarbons) and Tube 231 (for sulfuryl fluoride)."
+      },
+      {
+        "question": "What batteries does the Pyrotec 860 use?",
+        "answer": "It operates on 4 standard AA alkaline batteries, easily replaceable in the field without special tools."
       }
     ]
   },
   {
     "slug": "extension-pole-350bp2",
     "name": "Extension Pole 350BP-2",
-    "model": "Extension Pole 350BP-2",
+    "model": "GASTEC Extension Pole 350BP-2 Telescopic Fiberglass Sampler",
     "brand": "Gastec",
     "brandSlug": "gastec",
     "categoryLabel": "Accessories",
-    "heroBannerTitle": "GASTEC Accessories — Extension Pole 350BP-2",
+    "heroBannerTitle": "GASTEC Extension Pole 350BP-2 Telescopic Fiberglass Sampler",
     "images": [
-      "/images/gastec-products/extension-pole-350bp2-1.png",
-      "/images/gastec-products/extension-pole-350bp2-1.png",
-      "/images/gastec-products/extension-pole-350bp2-1.png",
-      "/images/gastec-products/extension-pole-350bp2-1.png"
+      "/images/gastec-products/extension-pole-350bp2.png"
     ],
-    "overviewTitle": "Extension Pole 350BP-2.\nBuilt for Precision.",
+    "overviewTitle": "High Reach. Ground Level.\nElevated Sampling Without Ladders.",
     "overviewDescription": "The GASTEC Extension Pole 350BP-2 is a heavy-duty, ultra-lightweight telescopic fiberglass sampling pole engineered to reach high ceilings, elevated ventilation ducts, industrial flue stacks, and overhead pipe flanges up to 2.8 meters high. Designed to position GASTEC detector tubes and sampling lines precisely at the emission source while the operator remains safely on the ground, it eliminates the fall hazards, permits, and costs of setting up ladders or scaffolding.",
     "statCircles": [
       {
-        "value": "GASTEC Exte…",
-        "label": "Product Model"
+        "value": "2.8 m",
+        "label": "Max Telescopic Reach"
       },
       {
-        "value": "Approx. 2.8…",
-        "label": "Maximum Extend…"
+        "value": "Fiberglass",
+        "label": "Light & Non-Conductive"
       },
       {
-        "value": "Approx. 1.0…",
-        "label": "Collapsed Stor…"
+        "value": "No Scaffolding",
+        "label": "Eliminates Ladder Risks"
       },
       {
-        "value": "High-streng…",
-        "label": "Pole Material"
+        "value": "< 1.5 kg",
+        "label": "Single-Operator Weight"
       }
     ],
     "highlights": [
       {
-        "title": "Product Model",
-        "description": "GASTEC Extension Pole 350BP-2 (Part No. 350BP-2)"
+        "title": "2.8 Meter Telescopic Reach",
+        "description": "Smooth multi-stage telescopic fiberglass sections extend and lock securely at any intermediate height."
       },
       {
-        "title": "Maximum Extended Length",
-        "description": "Approx. 2.8 meters"
+        "title": "Non-Conductive Dielectric Construction",
+        "description": "High-grade fiberglass composite protects operators near overhead electrical conduits and machinery."
       },
       {
-        "title": "Collapsed Storage Length",
-        "description": "Approx. 1.0 meter"
+        "title": "Zero Ladders or Scaffolding Required",
+        "description": "Samples elevated gas emissions directly from ground level, dramatically improving site safety compliance."
       },
       {
-        "title": "Pole Material",
-        "description": "High-strength non-conductive dielectric fiberglass composite"
+        "title": "Secure Clamp-Lock Collars",
+        "description": "Twist-lock cam collars hold extended sections rigid without slipping, bending, or wobbling."
       },
       {
-        "title": "Locking Mechanism",
-        "description": "Ergonomic compression twist-lock collars"
+        "title": "Dedicated Tube / Probe Tip Mount",
+        "description": "Engineered tip fixture firmly holds the detector tube intake or sampling line at the target source."
       },
       {
-        "title": "Total Weight",
-        "description": "Approx. 1.3 kg (ultra-lightweight for single-operator use)"
+        "title": "Compact Collapsible Transport",
+        "description": "Collapses down to a compact carrying length that fits easily into standard vehicle trunks."
       }
     ],
-    "diagramTitle": "Simple to Use.\nBuilt to Measure.",
+    "diagramTitle": "Elevated Reach Workflow.\nGround-Level Safety for High-Level Sampling.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Product Model",
-        "description": "GASTEC Extension Pole 350BP-2 (Part No. 350BP-2)"
+        "title": "Mount Tube or Line",
+        "description": "Attach the detector tube or remote sampling line securely into the pole head rubber clamping sleeve."
       },
       {
         "num": "02",
-        "title": "Maximum Extended Length",
-        "description": "Approx. 2.8 meters"
+        "title": "Extend to Emission Source",
+        "description": "Release the twist-lock collar collars, extend the fiberglass sections to the target duct height, and lock firmly."
       },
       {
         "num": "03",
-        "title": "Collapsed Storage Length",
-        "description": "Approx. 1.0 meter"
+        "title": "Draw Sample from Ground",
+        "description": "Operate the sampling pump from the ground end; once the draw is complete, lower the pole to read the tube."
       },
       {
         "num": "04",
-        "title": "Pole Material",
-        "description": "High-strength non-conductive dielectric fiberglass composite"
+        "title": "Multi-Stage Rigidity",
+        "description": "Precision fiberglass wall thickness prevents excessive pole flexing when fully extended horizontally or vertically."
       },
       {
         "num": "05",
-        "title": "Locking Mechanism",
-        "description": "Ergonomic compression twist-lock collars"
+        "title": "Chemical-Resistant Hardware",
+        "description": "Anodized fittings and composite clamps withstand acid fumes and industrial atmospheric exposure."
       },
       {
         "num": "06",
-        "title": "Total Weight",
-        "description": "Approx. 1.3 kg (ultra-lightweight for single-operator use)"
+        "title": "Quick-Connect Ground Adapter",
+        "description": "Permits direct coupling of the GASTEC GV-100S pump or automated air sampler at the bottom end."
       }
     ],
     "benefitCards": [
       {
-        "title": "Precision Gas Detection",
-        "description": "Reliable Japanese-engineered measurement for industrial workplace safety."
+        "title": "Overhead HVAC Exhaust & Ductwork",
+        "description": "Samples fumes, VOCs, and airflow contaminants directly at ceiling diffusers and exhaust hoods."
       },
       {
-        "title": "Field Ready Design",
-        "description": "Built for confined spaces, plant walkdowns, and emergency gas checks."
+        "title": "Industrial Pipe Flanges & Valves",
+        "description": "Reaches elevated pipe bridges and overhead chemical headers to check for hazardous fugitive emissions."
       },
       {
-        "title": "Traceable Calibration",
-        "description": "Lot-tested GASTEC quality supporting international safety compliance."
+        "title": "Boiler Flues & Stack Breaches",
+        "description": "Samples combustion gases (CO, CO₂, SO₂, NOₓ) through sampling ports located high above the boiler room floor."
       },
       {
-        "title": "Oil & Gas / Marine",
-        "description": "Trusted across refineries, petrochemical plants, vessels, and wastewater sites."
+        "title": "Warehouse Ceiling Gas Stratification",
+        "description": "Profiles lighter-than-air toxic gas pockets (such as Ammonia or Methane) trapped under facility rooflines."
       },
       {
-        "title": "Easy Operation",
-        "description": "Intuitive design enables rapid deployment with minimal training."
+        "title": "Overhead Crane & Catwalk Audits",
+        "description": "Tests air quality around hot manufacturing bays and metal smelting areas before maintenance crews ascend."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Ex-stock availability and technical guidance from Al Ghwasa Dubai."
+        "title": "Deep Pits & Manholes from Above",
+        "description": "Can also be oriented vertically downward to position detector tubes inside drainage trenches and sumps."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for GASTEC Extension Pole 350BP-2.",
+    "specsCalloutSubtitle": "Structural benchmarks of the GASTEC 350BP-2 Telescopic Extension Pole.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "GASTEC Extension Pol…",
-        "description": "Product Model: GASTEC Extension Pole 350BP-2 (Part No. 350BP-2)"
+        "value": "2.8 Meters",
+        "description": "full telescopic reach allows workers to sample ceiling ducts up to 4.5 meters high from ground"
       },
       {
         "badge": "Did you know?",
-        "value": "Approx. 2.8 meters",
-        "description": "Maximum Extended Length: Approx. 2.8 meters"
+        "value": "Non-Conductive",
+        "description": "fiberglass construction ensures electrical isolation near overhead factory lighting and wiring"
       },
       {
         "badge": "Did you know?",
-        "value": "Approx. 1.0 meter",
-        "description": "Collapsed Storage Length: Approx. 1.0 meter"
+        "value": "Zero Fall Risk",
+        "description": "keeps workers firmly planted on the floor, eliminating working-at-height permits and ladder falls"
       }
     ],
-    "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for GASTEC Extension Pole 350BP-2.",
+    "specsTableTitle": "GASTEC Extension Pole 350BP-2 Technical Specifications",
+    "specsTableSubtitle": "Telescopic lengths, construction materials, weight, and mechanical compatibility.",
     "specifications": [
       {
         "parameter": "Product Model",
@@ -2175,155 +2280,164 @@ export const GASTEC_PRODUCTS: ProductItem[] = [
     ],
     "faqs": [
       {
-        "question": "What is the GASTEC Extension Pole 350BP-2 used for?",
-        "answer": "The GASTEC Extension Pole 350BP-2 is a heavy-duty, ultra-lightweight telescopic fiberglass sampling pole engineered to reach high ceilings, elevated ventilation ducts, industrial flue stacks, and overhead pipe flanges up to 2.8 meters high. Designed to position GASTEC detector tubes and sampling lines precisely at the emission source while the operator remains safely on the ground, it eliminates the fall hazards, permits, and costs of setting up ladders or scaffolding."
+        "question": "What is the maximum working height of the 350BP-2 pole?",
+        "answer": "The pole extends to 2.8 meters. When held by an operator standing at ground level, it easily reaches sampling points located 4.5 meters (15 feet) above the floor."
       },
       {
-        "question": "Is Al Ghwasa an authorised GASTEC distributor in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised GASTEC Japan distributor supplying genuine detectors, tubes, and accessories across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "Is the pole safe to use near electrical equipment?",
+        "answer": "Yes. The pole is manufactured from high-dielectric non-conductive fiberglass composite, reducing electrical hazard risks when working around overhead cables and industrial busbars."
+      },
+      {
+        "question": "How is the detector tube read after sampling?",
+        "answer": "After drawing the sample using the connected line and pump, the operator simply collapses the pole downward to inspect the stained detector tube at eye level."
+      },
+      {
+        "question": "Can it be used to sample downward into deep trenches?",
+        "answer": "Yes! The 350BP-2 can be pointed downward into open trenches, sumps, and basins just as easily as upward toward ceilings."
+      },
+      {
+        "question": "Does the pole flex or bow when fully extended horizontally?",
+        "answer": "The reinforced multi-ply fiberglass walls provide exceptional rigidity, keeping horizontal sag minimal during duct inspections."
       }
     ]
   },
   {
     "slug": "twin-tube-holder-gv500",
     "name": "Twin Tube Holder GV500",
-    "model": "Twin Tube Holder GV500",
+    "model": "GASTEC Twin Tube Holder GV500 Dual Channel Protector",
     "brand": "Gastec",
     "brandSlug": "gastec",
     "categoryLabel": "Accessories",
-    "heroBannerTitle": "GASTEC Accessories — Twin Tube Holder GV500",
+    "heroBannerTitle": "GASTEC Twin Tube Holder GV500 Dual Channel Protector",
     "images": [
-      "/images/gastec-products/twin-tube-holder-gv500-1.png",
-      "/images/gastec-products/twin-tube-holder-gv500-1.png",
-      "/images/gastec-products/twin-tube-holder-gv500-1.png",
-      "/images/gastec-products/twin-tube-holder-gv500-1.png"
+      "/images/gastec-products/twin-tube-holder-gv500.png"
     ],
-    "overviewTitle": "Twin Tube Holder GV500.\nBuilt for Precision.",
+    "overviewTitle": "Rigid. Shockproof.\nProtect Twin-Tube Sampling Pairs.",
     "overviewDescription": "The GASTEC Twin Tube Holder GV500 is an engineered protective accessory designed for GASTEC twin-tube chemical detection systems. Certain chemical compounds (such as Vinyl Chloride, Nitric Acid, or specific Chlorinated Hydrocarbons) require a two-tube combination where the air first passes through a pre-treatment or drying tube before entering the primary indicator tube. The GV500 encases both fragile glass tubes in a shock-resistant cradle, preventing inter-tube buckling, air leaks, or accidental breakage during sampling.",
     "statCircles": [
       {
-        "value": "GASTEC Twin…",
-        "label": "Product Model"
+        "value": "Dual",
+        "label": "Tube Pair Support"
       },
       {
-        "value": "All GASTEC …",
-        "label": "Compatible Tub…"
+        "value": "Shockproof",
+        "label": "Elastomer Outer Armor"
       },
       {
-        "value": "High-impact…",
-        "label": "Construction M…"
+        "value": "Series",
+        "label": "Zero-Leak Coupling"
       },
       {
-        "value": "Precision m…",
-        "label": "Inter-Tube Con…"
+        "value": "Zero Spark",
+        "label": "ATEX Zone 0 Safe"
       }
     ],
     "highlights": [
       {
-        "title": "Product Model",
-        "description": "GASTEC Twin Tube Holder GV500 (Part No. GV500)"
+        "title": "Rigid Dual-Tube Cradle",
+        "description": "Securely locks both the pre-treatment and indicator tubes in perfect linear alignment."
       },
       {
-        "title": "Compatible Tubes",
-        "description": "All GASTEC Twin Tube series (two tubes connected in series)"
+        "title": "Airtight Silicone Inter-Tube Coupler",
+        "description": "Precision-molded flexible connector creates a leak-proof bridge between the two tube ends."
       },
       {
-        "title": "Construction Material",
-        "description": "High-impact chemical-resistant thermoplastic elastomer"
+        "title": "Shock-Absorbing Rubber Armor",
+        "description": "Thick outer elastomer bumper cushions the glass tubes against dropped tools and heavy field knocks."
       },
       {
-        "title": "Inter-Tube Connector",
-        "description": "Precision medical-grade silicone airtight connecting sleeve"
+        "title": "Unobstructed Scale Inspection Windows",
+        "description": "Dual elongated viewing slots allow complete visibility of reagent color stain lines at all times."
       },
       {
-        "title": "Compatible Pumps",
-        "description": "GASTEC GV-100S, GV-100LS, GV-110S"
+        "title": "Direct GV-100S Pump Coupling",
+        "description": "Locks directly into the inlet of GASTEC manual sampling pumps (GV-100S / GV-110S) with zero play."
       },
       {
-        "title": "Dimensions",
-        "description": "Approx. 260 (L) × 28 (W) × 25 (H) mm"
+        "title": "Intrinsically Safe & Spark-Free",
+        "description": "Manufactured with non-conductive, anti-static polymers safe in hazardous petrochemical environments."
       }
     ],
-    "diagramTitle": "Simple to Use.\nBuilt to Measure.",
+    "diagramTitle": "Twin-Tube Alignment.\nSecure Pre-Treatment for Critical Gas Detection.",
     "diagramFeatures": [
       {
         "num": "01",
-        "title": "Product Model",
-        "description": "GASTEC Twin Tube Holder GV500 (Part No. GV500)"
+        "title": "Break Tube Tips",
+        "description": "Break all 4 glass tips of the pre-treatment tube and reagent tube pair using the pump tip breaker."
       },
       {
         "num": "02",
-        "title": "Compatible Tubes",
-        "description": "All GASTEC Twin Tube series (two tubes connected in series)"
+        "title": "Connect with Rubber Sleeve",
+        "description": "Join the two tubes in series using the airtight silicone connecting sleeve, observing directional airflow arrows."
       },
       {
         "num": "03",
-        "title": "Construction Material",
-        "description": "High-impact chemical-resistant thermoplastic elastomer"
+        "title": "Encase in GV500 & Sample",
+        "description": "Snap the connected tube pair into the GV500 cradle, attach to GV-100S pump, and perform normal sampling strokes."
       },
       {
         "num": "04",
-        "title": "Inter-Tube Connector",
-        "description": "Precision medical-grade silicone airtight connecting sleeve"
+        "title": "Linear Axis Stabilization",
+        "description": "Prevents the flexible rubber joint from bending under vacuum tension, ensuring constant flow geometry."
       },
       {
         "num": "05",
-        "title": "Compatible Pumps",
-        "description": "GASTEC GV-100S, GV-100LS, GV-110S"
+        "title": "Reagent Layer Shielding",
+        "description": "Provides 360-degree impact defense around delicate chemical conversion layers."
       },
       {
         "num": "06",
-        "title": "Dimensions",
-        "description": "Approx. 260 (L) × 28 (W) × 25 (H) mm"
+        "title": "Quick Release Thumb Latch",
+        "description": "Allows rapid single-handed ejection of spent tube pairs when moving to the next sampling location."
       }
     ],
     "benefitCards": [
       {
-        "title": "Precision Gas Detection",
-        "description": "Reliable Japanese-engineered measurement for industrial workplace safety."
+        "title": "Vinyl Chloride & Polymer Production",
+        "description": "Enables reliable two-stage sampling (Tube 131 series) to eliminate interfering chlorinated solvents."
       },
       {
-        "title": "Field Ready Design",
-        "description": "Built for confined spaces, plant walkdowns, and emergency gas checks."
+        "title": "Nitric Acid & Nitrogen Dioxide Pairs",
+        "description": "Uses pre-scrubber tubes to remove moisture and sulfur dioxide before measuring acid mists."
       },
       {
-        "title": "Traceable Calibration",
-        "description": "Lot-tested GASTEC quality supporting international safety compliance."
+        "title": "Fumigant Analysis in Complex Cargo",
+        "description": "Houses pre-filter tubes that scrub out moisture and heavy organic vapors during container testing."
       },
       {
-        "title": "Oil & Gas / Marine",
-        "description": "Trusted across refineries, petrochemical plants, vessels, and wastewater sites."
+        "title": "Combustion Flue Gas Interference Removal",
+        "description": "Allows pre-cleansing of soot, particulates, and high humidity in industrial boiler exhaust tests."
       },
       {
-        "title": "Easy Operation",
-        "description": "Intuitive design enables rapid deployment with minimal training."
+        "title": "Petrochemical Aromatic Profiling",
+        "description": "Separates Benzene from complex background aliphatic hydrocarbons using selective pre-treatment beds."
       },
       {
-        "title": "GCC Technical Support",
-        "description": "Ex-stock availability and technical guidance from Al Ghwasa Dubai."
+        "title": "Wastewater Treatment Plant Gas Audits",
+        "description": "Protects dual-tube setups when analyzing trace sulfides in heavily saturated bio-gas streams."
       }
     ],
     "specsCalloutTitle": "The Specs Speak for Themselves",
-    "specsCalloutSubtitle": "Official performance specifications for GASTEC Twin Tube Holder GV500.",
+    "specsCalloutSubtitle": "Mechanical features that guarantee reliable multi-tube measurements.",
     "statCards": [
       {
         "badge": "Did you know?",
-        "value": "GASTEC Twin Tube Hol…",
-        "description": "Product Model: GASTEC Twin Tube Holder GV500 (Part No. GV500)"
+        "value": "Zero Joint Bend",
+        "description": "prevents flexible rubber connector kinking during pump stroke pulling suction"
       },
       {
         "badge": "Did you know?",
-        "value": "All GASTEC Twin Tube…",
-        "description": "Compatible Tubes: All GASTEC Twin Tube series (two tubes connected in series)"
+        "value": "100% Impact Proof",
+        "description": "elastomer outer armor protects delicate glass tubes against sudden drops onto concrete floors"
       },
       {
         "badge": "Did you know?",
-        "value": "High-impact chemical…",
-        "description": "Construction Material: High-impact chemical-resistant thermoplastic elastomer"
+        "value": "Dual Window",
+        "description": "elongated scale windows allow simultaneous observation of both pre-treatment and indicator tubes"
       }
     ],
-    "specsTableTitle": "The Specifications",
-    "specsTableSubtitle": "Complete technical specifications for GASTEC Twin Tube Holder GV500.",
+    "specsTableTitle": "GASTEC Twin Tube Holder GV500 Technical Specifications",
+    "specsTableSubtitle": "Compatibility, construction materials, and physical dimensions.",
     "specifications": [
       {
         "parameter": "Product Model",
@@ -2360,12 +2474,24 @@ export const GASTEC_PRODUCTS: ProductItem[] = [
     ],
     "faqs": [
       {
-        "question": "What is the GASTEC Twin Tube Holder GV500 used for?",
-        "answer": "The GASTEC Twin Tube Holder GV500 is an engineered protective accessory designed for GASTEC twin-tube chemical detection systems. Certain chemical compounds (such as Vinyl Chloride, Nitric Acid, or specific Chlorinated Hydrocarbons) require a two-tube combination where the air first passes through a pre-treatment or drying tube before entering the primary indicator tube. The GV500 encases both fragile glass tubes in a shock-resistant cradle, preventing inter-tube buckling, air leaks, or accidental breakage during sampling."
+        "question": "What is a GASTEC twin tube?",
+        "answer": "A twin tube consists of two separate glass tubes—a pre-treatment tube (which absorbs humidity or interfering gases) and an indicator tube (which produces the color stain). They are connected in series with a rubber sleeve before sampling."
       },
       {
-        "question": "Is Al Ghwasa an authorised GASTEC distributor in the UAE and GCC?",
-        "answer": "Yes, Al Ghwasa is an authorised GASTEC Japan distributor supplying genuine detectors, tubes, and accessories across the UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain."
+        "question": "Why can't I just use the twin tube without the GV500 holder?",
+        "answer": "While you can physically connect them with a rubber sleeve, the long assembly easily bends or snaps when you pull the pump handle. The GV500 keeps both tubes rigidly aligned and protected from breakage."
+      },
+      {
+        "question": "How do I know which tube goes in front?",
+        "answer": "Each tube has a printed directional arrow and is clearly marked as 'Pre-treatment tube' or 'Primary tube'. The pre-treatment tube always faces the air intake, and the primary tube connects to the pump."
+      },
+      {
+        "question": "Is the GV500 reusable?",
+        "answer": "Yes, the GV500 holder is completely reusable for years. Only the glass detector tubes and inter-tube sleeves are consumable items."
+      },
+      {
+        "question": "Can I use the GV500 in flammable petrochemical areas?",
+        "answer": "Yes. The holder is made of spark-resistant non-metallic materials, making it intrinsically safe for ATEX Zone 0 applications."
       }
     ]
   },

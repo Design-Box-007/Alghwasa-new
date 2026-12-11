@@ -125,7 +125,7 @@ export function IncomingCallScreen({ onReopen, isCompact = false }: IncomingCall
 
           {/* Email Action */}
           <a
-            href="mailto:sales@alghwasa.com"
+            href="mailto:Sales@ghwasa.com"
             className="flex flex-col items-center gap-1 group"
           >
             <div

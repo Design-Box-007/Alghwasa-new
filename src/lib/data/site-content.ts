@@ -9,7 +9,7 @@ export const SITE_METADATA = {
   productsCount: "500+",
   countriesServed: "40+",
   phone: "+971-4-3968037",
-  email: "sales@ghwasa.com",
+  email: "Sales@ghwasa.com",
   address: "Unit# M08/09, Al Shraifi-1, Zabeel Road, Dubai, UAE",
   poBox: "P.O. Box 52084",
   socialLinks: {

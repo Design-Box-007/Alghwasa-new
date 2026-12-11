@@ -102,6 +102,13 @@ export default async function GastecCategoryPage({ params }: GastecCategoryPageP
     },
   ];
 
+  const statCircles = cat.statCircles ?? [
+    { value: "600+", label: "Gases Detected" },
+    { value: "880+", label: "Tube Range" },
+    { value: "Japan", label: "GASTEC Made" },
+    { value: "Ex-Stock", label: "Dubai Ready" },
+  ];
+
   return (
     <div className="w-full min-h-screen bg-white text-[#0F2E53] flex flex-col">
       <SiteHeader />
@@ -141,12 +148,12 @@ export default async function GastecCategoryPage({ params }: GastecCategoryPageP
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-3 flex flex-row lg:flex-col items-center justify-center gap-5 sm:gap-6">
                 <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-[#0F2E53] text-white flex flex-col items-center justify-center text-center p-3 shadow-[0_12px_28px_rgba(15,46,83,0.28)] lg:self-end">
-                  <span className="text-sm sm:text-base font-bold leading-tight">600+</span>
-                  <span className="text-[10px] sm:text-[11px] text-blue-100/85 mt-0.5 leading-tight">Gases Detected</span>
+                  <span className="text-sm sm:text-base font-bold leading-tight">{statCircles[0].value}</span>
+                  <span className="text-[10px] sm:text-[11px] text-blue-100/85 mt-0.5 leading-tight">{statCircles[0].label}</span>
                 </div>
                 <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-[#0F2E53] text-white flex flex-col items-center justify-center text-center p-3 shadow-[0_12px_28px_rgba(15,46,83,0.28)] lg:self-start lg:-mt-2">
-                  <span className="text-sm sm:text-base font-bold leading-tight">880+</span>
-                  <span className="text-[10px] sm:text-[11px] text-blue-100/85 mt-0.5 leading-tight">Tube Range</span>
+                  <span className="text-sm sm:text-base font-bold leading-tight">{statCircles[1].value}</span>
+                  <span className="text-[10px] sm:text-[11px] text-blue-100/85 mt-0.5 leading-tight">{statCircles[1].label}</span>
                 </div>
               </div>
 
@@ -163,12 +170,12 @@ export default async function GastecCategoryPage({ params }: GastecCategoryPageP
 
               <div className="lg:col-span-3 flex flex-row lg:flex-col items-center justify-center gap-5 sm:gap-6">
                 <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-[#0F2E53] text-white flex flex-col items-center justify-center text-center p-3 shadow-[0_12px_28px_rgba(15,46,83,0.28)] lg:self-start">
-                  <span className="text-sm sm:text-base font-bold leading-tight">Japan</span>
-                  <span className="text-[10px] sm:text-[11px] text-blue-100/85 mt-0.5 leading-tight">GASTEC Made</span>
+                  <span className="text-sm sm:text-base font-bold leading-tight">{statCircles[2].value}</span>
+                  <span className="text-[10px] sm:text-[11px] text-blue-100/85 mt-0.5 leading-tight">{statCircles[2].label}</span>
                 </div>
                 <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-[#0F2E53] text-white flex flex-col items-center justify-center text-center p-3 shadow-[0_12px_28px_rgba(15,46,83,0.28)] lg:self-end lg:-mt-2">
-                  <span className="text-sm sm:text-base font-bold leading-tight">Ex-Stock</span>
-                  <span className="text-[10px] sm:text-[11px] text-blue-100/85 mt-0.5 leading-tight">Dubai Ready</span>
+                  <span className="text-sm sm:text-base font-bold leading-tight">{statCircles[3].value}</span>
+                  <span className="text-[10px] sm:text-[11px] text-blue-100/85 mt-0.5 leading-tight">{statCircles[3].label}</span>
                 </div>
               </div>
             </div>
@@ -178,7 +185,14 @@ export default async function GastecCategoryPage({ params }: GastecCategoryPageP
               <div className="lg:col-span-4 space-y-5">
                 {diagramFeatures.slice(0, 2).map((feat, idx) => {
                   const Icon = diagramIcons[idx];
-                  return (
+                  const statCircles = cat.statCircles ?? [
+    { value: "600+", label: "Gases Detected" },
+    { value: "880+", label: "Tube Range" },
+    { value: "Japan", label: "GASTEC Made" },
+    { value: "Ex-Stock", label: "Dubai Ready" },
+  ];
+
+  return (
                     <div key={feat.title} className="relative flex items-center">
                       <div className="w-full rounded-xl bg-[#0F2E53] text-white p-4 sm:p-5 shadow-lg">
                         <div className="w-7 h-7 rounded-md bg-white/10 flex items-center justify-center mb-2.5">
@@ -210,7 +224,14 @@ export default async function GastecCategoryPage({ params }: GastecCategoryPageP
               <div className="lg:col-span-4 space-y-5">
                 {diagramFeatures.slice(2, 4).map((feat, idx) => {
                   const Icon = diagramIcons[idx + 2];
-                  return (
+                  const statCircles = cat.statCircles ?? [
+    { value: "600+", label: "Gases Detected" },
+    { value: "880+", label: "Tube Range" },
+    { value: "Japan", label: "GASTEC Made" },
+    { value: "Ex-Stock", label: "Dubai Ready" },
+  ];
+
+  return (
                     <div key={feat.title} className="relative flex items-center">
                       <div className="hidden lg:block w-8 h-[1.5px] bg-[#0F2E53]/35 shrink-0" />
                       <div className="w-full rounded-xl bg-[#0F2E53] text-white p-4 sm:p-5 shadow-lg">
@@ -256,7 +277,8 @@ export default async function GastecCategoryPage({ params }: GastecCategoryPageP
                     Inside the {cat.name} Range
                   </h2>
                   <p className="mt-2.5 text-xs sm:text-sm text-blue-100/80 leading-relaxed">
-                    Explore genuine GASTEC {cat.name.toLowerCase()} supplied across the UAE &amp; GCC.
+                    {cat.rangeSubtitle ??
+                      `Explore genuine GASTEC ${cat.name.toLowerCase()} supplied across the UAE & GCC.`}
                   </p>
                 </div>
               </RevealAnimation>

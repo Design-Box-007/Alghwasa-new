@@ -537,8 +537,8 @@ export function MobileNavigation({ transparent = false }: { transparent?: boolea
                   </div>
                   <div className="flex items-center gap-1.5">
                     <Mail className="w-3.5 h-3.5 text-[#0F2E53]" />
-                    <a href="mailto:Sales@alghwasa.com" className="hover:text-[#0F2E53] font-medium">
-                      Sales@alghwasa.com
+                    <a href="mailto:Sales@ghwasa.com" className="hover:text-[#0F2E53] font-medium">
+                      Sales@ghwasa.com
                     </a>
                   </div>
                   <div className="flex items-center gap-1.5 text-[11px] text-slate-400">

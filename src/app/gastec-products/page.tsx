@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 };
 
 export default function GastecProductsOverviewPage() {
-  const heroImage = "/images/gastec-products/gas-sampling-pump-gv100sgv100lsgv110s-1.jpg";
+  const heroImage = "/images/gastec-products/gas-sampling-pump-gv100s.webp";
   const diagramIcons = [Factory, ShieldAlert, Zap, Wrench];
 
   const diagramFeatures = [

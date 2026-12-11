@@ -157,6 +157,8 @@ export function ContactSection({
 }: ContactSectionProps) {
   const bannerRef = useRef<HTMLDivElement>(null);
   const [submitted, setSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
   const [formData, setFormData] = useState({
     fullName: "",
     companyName: "",
@@ -186,9 +188,30 @@ export function ContactSection({
   // and smoothly reverses in reverse order when scrolling down vs up
   const x = useTransform(smoothProgress, [0, 1], [80, -80]);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setIsSubmitting(true);
+    setSubmitError(null);
+
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
+      });
+      const result = (await response.json()) as { success?: boolean; error?: string };
+
+      if (!response.ok || !result.success) {
+        setSubmitError(result.error || "Failed to submit your request. Please try again.");
+        return;
+      }
+
+      setSubmitted(true);
+    } catch {
+      setSubmitError("Network error while submitting your request. Please try again.");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -408,13 +431,20 @@ export function ContactSection({
                 />
               </div>
 
+              {submitError && (
+                <div className="rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-xs sm:text-sm text-red-700">
+                  {submitError}
+                </div>
+              )}
+
               {/* Submit Button */}
               <div className="flex justify-center sm:justify-start">
                 <button
                   type="submit"
-                  className="px-8 py-3.5 rounded-md bg-[#0F2E53] text-white font-semibold text-sm shadow-sm hover:bg-[#163f70] transition-colors cursor-pointer"
+                  disabled={isSubmitting}
+                  className="px-8 py-3.5 rounded-md bg-[#0F2E53] text-white font-semibold text-sm shadow-sm hover:bg-[#163f70] disabled:opacity-60 disabled:cursor-not-allowed transition-colors cursor-pointer"
                 >
-                  Request a Quote
+                  {isSubmitting ? "Sending..." : "Request a Quote"}
                 </button>
               </div>
             </form>
@@ -427,9 +457,9 @@ export function ContactSection({
             <div className="grid grid-cols-3 divide-x divide-gray-200 items-center">
               {/* Email */}
               <a
-                href="mailto:sales@alghwasa.com"
-                title="sales@alghwasa.com"
-                aria-label="Email: sales@alghwasa.com"
+                href="mailto:Sales@ghwasa.com"
+                title="Sales@ghwasa.com"
+                aria-label="Email: Sales@ghwasa.com"
                 className="flex flex-col items-center justify-center gap-2 py-2 px-1 sm:px-4 group cursor-pointer transition-transform duration-200 active:scale-95"
               >
                 <div className="w-11 h-11 sm:w-14 sm:h-14 rounded-xl sm:rounded-2xl bg-[#0F2E53] text-white flex items-center justify-center shadow-sm group-hover:bg-[#163f70] group-hover:scale-105 transition-all duration-200">

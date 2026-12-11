@@ -107,10 +107,10 @@ export function SiteFooter() {
             <div className="space-y-2.5 text-xs sm:text-[13px] text-white/70">
               <p>
                 <a
-                  href="mailto:Sales@alghwasa.com"
+                  href="mailto:Sales@ghwasa.com"
                   className="hover:text-white transition-colors block"
                 >
-                  Sales@alghwasa.com
+                  Sales@ghwasa.com
                 </a>
               </p>
               <p>
@@ -141,7 +141,7 @@ export function SiteFooter() {
                 aria-label="LinkedIn"
                 className="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-colors"
               >
-                <svg className="w-4 h-4 fill-currentColor" viewBox="0 0 24 24">
+                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76c.99 0 1.8-.81 1.8-1.8 0-.99-.81-1.8-1.8-1.8-.99 0-1.8.81-1.8 1.8 0 .99.81 1.8 1.8 1.8m1.4 9.74v-8.37H5.06v8.37h2.8z" />
                 </svg>
               </a>
@@ -154,19 +154,21 @@ export function SiteFooter() {
                 aria-label="YouTube"
                 className="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-colors"
               >
-                <svg className="w-4 h-4 fill-currentColor" viewBox="0 0 24 24">
+                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M21.58 7.19a2.76 2.76 0 0 0-1.95-1.96C17.9 4.75 12 4.75 12 4.75s-5.9 0-7.63.48A2.76 2.76 0 0 0 2.42 7.19 29.07 29.07 0 0 0 2 12c0 1.62.14 3.23.42 4.81a2.76 2.76 0 0 0 1.95 1.96c1.73.48 7.63.48 7.63.48s5.9 0 7.63-.48a2.76 2.76 0 0 0 1.95-1.96c.28-1.58.42-3.19.42-4.81 0-1.62-.14-3.23-.42-4.81zM9.75 15.02V8.98l5.53 3.02-5.53 3.02z" />
                 </svg>
               </a>
 
               {/* Medium / Blog */}
-              <a
+              <Link
                 href="/blogs"
                 aria-label="Technical Articles"
-                className="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white font-serif font-black text-sm transition-colors"
+                className="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-colors"
               >
-                M
-              </a>
+                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4.285 7.269a.733.733 0 0 0-.24-.619l-1.77-2.133v-.32h5.498l4.25 9.32 3.736-9.32H21v.319l-1.515 1.451a.45.45 0 0 0-.168.425v10.666a.448.448 0 0 0 .168.425l1.479 1.451v.319h-7.436v-.319l1.529-1.487c.152-.15.152-.195.152-.424V8.401L10.95 19.218h-.575L5.417 8.401v7.249c-.041.305.06.612.275.833l1.995 2.417v.319H2v-.319l1.995-2.417a.96.96 0 0 0 .257-.833V7.269z" />
+                </svg>
+              </Link>
             </div>
           </div>
 
